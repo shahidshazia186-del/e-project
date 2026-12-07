@@ -1,0 +1,248 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TIMECRAFT | Premium Watches</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#f8f7f3;color:#202020}
+header{background:#111;color:white;padding:18px 7%;display:flex;
+justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
+.logo{font-size:27px;font-weight:bold;letter-spacing:3px;color:#d4b477}
+nav{display:flex;gap:25px}
+nav a{color:white;text-decoration:none;font-size:14px}
+nav a:hover{color:#d4b477}
+.menu{display:none;font-size:25px;cursor:pointer}
+.hero{min-height:510px;display:flex;align-items:center;padding:70px 9%;
+background:linear-gradient(90deg,#101010 20%,#2229),
+url('https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=1600')
+center/cover;color:white}
+.hero-content{max-width:570px}
+.hero h1{font-size:55px;line-height:1.15;margin:18px 0}
+.hero p{color:#ddd;line-height:1.8;margin-bottom:28px}
+.btn{background:#c9a76b;color:#111;padding:14px 25px;
+border:0;text-decoration:none;display:inline-block;cursor:pointer;font-weight:bold}
+.btn:hover{background:#e4c993}
+.section{padding:75px 8%;text-align:center}
+.heading{font-size:34px;margin-bottom:12px}
+.sub{color:#777;margin-bottom:38px}
+.categories,.products,.gallery{display:grid;
+grid-template-columns:repeat(4,1fr);gap:22px}
+.category,.product{background:white;padding:12px;
+box-shadow:0 4px 18px #0000000b;transition:.3s}
+.category:hover,.product:hover{transform:translateY(-7px)}
+.category img,.product img{width:100%;height:210px;object-fit:cover}
+.category h3,.product h3{margin:15px 0}
+.category{cursor:pointer}
+.product p{color:#a98a54;margin:10px}
+.product button{margin:10px}
+.products{margin-top:20px}
+.price{font-weight:bold;color:#9b7940}
+.technology{background:#171717;color:white;padding:75px 9%;
+text-align:center}
+.technology p{max-width:750px;margin:20px auto;line-height:1.8;color:#ccc}
+.gallery img{width:100%;height:220px;object-fit:cover;cursor:pointer}
+.about{background:#eeeae1}
+footer{background:#111;color:white;padding:45px 8%;
+display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
+footer h3{color:#d4b477;margin-bottom:17px}
+footer p,footer a{color:#bbb;line-height:2;text-decoration:none}
+footer a:hover{color:#d4b477}
+.modal{display:none;position:fixed;inset:0;background:#000b;
+z-index:20;align-items:center;justify-content:center;padding:20px}
+.modal-box{background:white;max-width:650px;width:100%;padding:25px;
+position:relative;border-radius:5px}
+.modal-box img{width:100%;height:250px;object-fit:cover}
+.close{position:absolute;right:15px;top:10px;font-size:28px;cursor:pointer}
+@media(max-width:850px){
+.categories,.products,.gallery{grid-template-columns:repeat(2,1fr)}
+nav{display:none;position:absolute;top:65px;left:0;width:100%;
+background:#111;padding:25px;flex-direction:column}
+nav.active{display:flex}
+.menu{display:block}
+.hero h1{font-size:40px}
+}
+@media(max-width:550px){
+.categories,.products,.gallery{grid-template-columns:1fr}
+footer{grid-template-columns:1fr}
+.hero{min-height:430px}
+.hero h1{font-size:35px}
+.section{padding:55px 6%}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">TIMECRAFT.</div>
+<div class="menu" onclick="document.querySelector('nav').classList.toggle('active')">☰</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#products">Products</a>
+<a href="#technology">Technology</a>
+<a href="#gallery">Gallery</a>
+<a href="#about">About Us</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<div class="hero-content">
+<p style="color:#d4b477;letter-spacing:4px">TIMELESS ELEGANCE</p>
+<h1>Every Second<br>Defines Your Style.</h1>
+<p>Discover our exclusive collection of premium watches and clocks.
+Where traditional craftsmanship meets modern technology.</p>
+<a href="#products" class="btn">EXPLORE COLLECTION</a>
+</div>
+</section>
+
+<section class="section" id="products">
+<h2 class="heading">Our Collections</h2>
+<p class="sub">Find the perfect timepiece for every moment.</p>
+<div class="categories">
+<div class="category" onclick="filterProducts('Vintage')">
+<img src="https://images.unsplash.com/photo-1524805444758-089113d48a6d?w=600">
+<h3>Vintage</h3></div>
+<div class="category" onclick="filterProducts('Luxury')">
+<img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=600">
+<h3>Luxury</h3></div>
+<div class="category" onclick="filterProducts('Smart')">
+<img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600">
+<h3>Smart Watches</h3></div>
+<div class="category" onclick="filterProducts('Clocks')">
+<img src="https://images.unsplash.com/photo-1508057198894-247b23fe5ade?w=600">
+<h3>Clocks</h3></div>
+</div>
+
+<h2 class="heading" style="margin-top:65px">Featured Products</h2>
+<p class="sub">Explore our handpicked timepieces.</p>
+<div style="margin-bottom:25px">
+<button class="btn" onclick="filterProducts('All')">All</button>
+<button class="btn" onclick="filterProducts('Vintage')">Vintage</button>
+<button class="btn" onclick="filterProducts('Luxury')">Luxury</button>
+<button class="btn" onclick="filterProducts('Smart')">Smart</button>
+<button class="btn" onclick="filterProducts('Clocks')">Clocks</button>
+</div>
+<div class="products" id="productList"></div>
+</section>
+
+<section class="technology" id="technology">
+<h2 class="heading">Innovation Meets Tradition</h2>
+<p>Our watches combine precision engineering, advanced smart technology,
+premium materials and timeless design. Every TIMECRAFT product is
+created to deliver style, reliability and exceptional performance.</p>
+</section>
+
+<section class="section" id="gallery">
+<h2 class="heading">Our Gallery</h2>
+<p class="sub">A closer look at our exclusive collection.</p>
+<div class="gallery">
+<img onclick="showImage(this.src)" src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=600">
+<img onclick="showImage(this.src)" src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=600">
+<img onclick="showImage(this.src)" src="https://images.unsplash.com/photo-1524805444758-089113d48a6d?w=600">
+<img onclick="showImage(this.src)" src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600">
+</div>
+</section>
+
+<section class="section about" id="about">
+<h2 class="heading">About TIMECRAFT</h2>
+<p style="max-width:750px;margin:20px auto;line-height:2;color:#555">
+TIMECRAFT is dedicated to bringing timeless elegance and modern
+innovation together. Our collection features vintage watches,
+luxury timepieces, smart watches and elegant clocks.
+Our mission is to make every moment memorable.
+</p>
+</section>
+
+<section class="section" id="contact">
+<h2 class="heading">Contact Us</h2>
+<p class="sub">We would love to hear from you.</p>
+<p>Email: info@timecraft.com</p>
+<p>Phone: +92 300 1234567</p>
+<p>Address: Karachi, Pakistan</p>
+</section>
+
+<footer>
+<div><h3>TIMECRAFT.</h3>
+<p>Timeless design. Modern lifestyle.</p></div>
+<div><h3>Quick Links</h3>
+<p><a href="#home">Home</a></p>
+<p><a href="#products">Products & Price List</a></p>
+<p><a href="#gallery">Gallery</a></p>
+<p><a href="#about">About Us</a></p></div>
+<div><h3>Contact Information</h3>
+<p>info@timecraft.com</p>
+<p>+92 300 1234567</p>
+<p>Karachi, Pakistan</p>
+<p><a href="#home">Sitemap</a></p></div>
+</footer>
+
+<div class="modal" id="modal" onclick="if(event.target===this)this.style.display='none'">
+<div class="modal-box">
+<span class="close" onclick="document.getElementById('modal').style.display='none'">&times;</span>
+<div id="modalContent"></div>
+</div>
+</div>
+
+<script>
+const products=[
+{name:'Classic Vintage',cat:'Vintage',price:'Rs. 12,500',
+img:'https://images.unsplash.com/photo-1524805444758-089113d48a6d?w=600',
+desc:'Classic vintage design with elegant detailing.'},
+{name:'Royal Gold',cat:'Luxury',price:'Rs. 35,000',
+img:'https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=600',
+desc:'Premium luxury watch with a sophisticated finish.'},
+{name:'Modern Smart',cat:'Smart',price:'Rs. 18,500',
+img:'https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600',
+desc:'Modern technology with smart lifestyle features.'},
+{name:'Elegant Clock',cat:'Clocks',price:'Rs. 8,500',
+img:'https://images.unsplash.com/photo-1508057198894-247b23fe5ade?w=600',
+desc:'Elegant clock design for your home and office.'},
+{name:'Heritage Classic',cat:'Vintage',price:'Rs. 15,000',
+img:'https://images.unsplash.com/photo-1539874754764-5a96559165b0?w=600',
+desc:'A timeless design inspired by heritage.'},
+{name:'Premium Elite',cat:'Luxury',price:'Rs. 48,000',
+img:'https://images.unsplash.com/photo-1547996160-81dfa63595aa?w=600',
+desc:'An exclusive luxury timepiece.'},
+{name:'Digital Pro',cat:'Smart',price:'Rs. 22,000',
+img:'https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=600',
+desc:'Smart features for everyday convenience.'},
+{name:'Wall Clock',cat:'Clocks',price:'Rs. 6,500',
+img:'https://images.unsplash.com/photo-1563861826100-9cb868fdbe1c?w=600',
+desc:'Beautiful clock for modern interiors.'}
+];
+
+function render(list){
+document.getElementById('productList').innerHTML=list.map((p,i)=>`
+<div class="product">
+<img src="${p.img}" alt="${p.name}">
+<h3>${p.name}</h3>
+<p class="price">${p.price}</p>
+<button class="btn" onclick="details('${p.name}')">View Details</button>
+</div>`).join('');
+}
+function filterProducts(cat){
+render(cat==='All'?products:products.filter(p=>p.cat===cat));
+document.getElementById('productList').scrollIntoView({behavior:'smooth',block:'center'});
+}
+function details(name){
+let p=products.find(x=>x.name===name);
+document.getElementById('modalContent').innerHTML=`
+<img src="${p.img}">
+<h2 style="margin:15px 0">${p.name}</h2>
+<p>Category: ${p.cat}</p>
+<p style="margin:12px 0">${p.desc}</p>
+<h3 style="color:#a98a54">${p.price}</h3>`;
+document.getElementById('modal').style.display='flex';
+}
+function showImage(src){
+document.getElementById('modalContent').innerHTML=`<img src="${src}">`;
+document.getElementById('modal').style.display='flex';
+}
+render(products);
+</script>
+</body>
+</html>
