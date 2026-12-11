@@ -1,248 +1,256 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>TIMECRAFT | Premium Watches</title>
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{font-family:Arial,sans-serif;background:#f8f7f3;color:#202020}
-header{background:#111;color:white;padding:18px 7%;display:flex;
-justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
-.logo{font-size:27px;font-weight:bold;letter-spacing:3px;color:#d4b477}
-nav{display:flex;gap:25px}
-nav a{color:white;text-decoration:none;font-size:14px}
-nav a:hover{color:#d4b477}
-.menu{display:none;font-size:25px;cursor:pointer}
-.hero{min-height:510px;display:flex;align-items:center;padding:70px 9%;
-background:linear-gradient(90deg,#101010 20%,#2229),
-url('https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=1600')
-center/cover;color:white}
-.hero-content{max-width:570px}
-.hero h1{font-size:55px;line-height:1.15;margin:18px 0}
-.hero p{color:#ddd;line-height:1.8;margin-bottom:28px}
-.btn{background:#c9a76b;color:#111;padding:14px 25px;
-border:0;text-decoration:none;display:inline-block;cursor:pointer;font-weight:bold}
-.btn:hover{background:#e4c993}
-.section{padding:75px 8%;text-align:center}
-.heading{font-size:34px;margin-bottom:12px}
-.sub{color:#777;margin-bottom:38px}
-.categories,.products,.gallery{display:grid;
-grid-template-columns:repeat(4,1fr);gap:22px}
-.category,.product{background:white;padding:12px;
-box-shadow:0 4px 18px #0000000b;transition:.3s}
-.category:hover,.product:hover{transform:translateY(-7px)}
-.category img,.product img{width:100%;height:210px;object-fit:cover}
-.category h3,.product h3{margin:15px 0}
-.category{cursor:pointer}
-.product p{color:#a98a54;margin:10px}
-.product button{margin:10px}
-.products{margin-top:20px}
-.price{font-weight:bold;color:#9b7940}
-.technology{background:#171717;color:white;padding:75px 9%;
-text-align:center}
-.technology p{max-width:750px;margin:20px auto;line-height:1.8;color:#ccc}
-.gallery img{width:100%;height:220px;object-fit:cover;cursor:pointer}
-.about{background:#eeeae1}
-footer{background:#111;color:white;padding:45px 8%;
-display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
-footer h3{color:#d4b477;margin-bottom:17px}
-footer p,footer a{color:#bbb;line-height:2;text-decoration:none}
-footer a:hover{color:#d4b477}
-.modal{display:none;position:fixed;inset:0;background:#000b;
-z-index:20;align-items:center;justify-content:center;padding:20px}
-.modal-box{background:white;max-width:650px;width:100%;padding:25px;
-position:relative;border-radius:5px}
-.modal-box img{width:100%;height:250px;object-fit:cover}
-.close{position:absolute;right:15px;top:10px;font-size:28px;cursor:pointer}
-@media(max-width:850px){
-.categories,.products,.gallery{grid-template-columns:repeat(2,1fr)}
-nav{display:none;position:absolute;top:65px;left:0;width:100%;
-background:#111;padding:25px;flex-direction:column}
-nav.active{display:flex}
-.menu{display:block}
-.hero h1{font-size:40px}
-}
-@media(max-width:550px){
-.categories,.products,.gallery{grid-template-columns:1fr}
-footer{grid-template-columns:1fr}
-.hero{min-height:430px}
-.hero h1{font-size:35px}
-.section{padding:55px 6%}
-}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d3154">
+  <title>[Your Store Name] — Watch Collections</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <!-- TOP STRIP: edit the store benefits and currency here -->
+  <div class="top-strip">
+    <span>✦ Free Worldwide Shipping</span>
+    <span>✓ 100% Authentic Products</span>
+    <span>◷ Easy 30-Day Returns</span>
+    <span>◇ 2-Year International Warranty</span>
+    <button class="currency">USD⌄</button>
+  </div>
 
-<header>
-<div class="logo">TIMECRAFT.</div>
-<div class="menu" onclick="document.querySelector('nav').classList.toggle('active')">☰</div>
-<nav>
-<a href="#home">Home</a>
-<a href="#products">Products</a>
-<a href="#technology">Technology</a>
-<a href="#gallery">Gallery</a>
-<a href="#about">About Us</a>
-<a href="#contact">Contact</a>
-</nav>
-</header>
+  <header class="header" id="top">
+    <a class="logo" href="#top">
+      <span class="logo-name">[STORE NAME]</span>
+      <small>A WATCH DESTINATION</small>
+    </a>
+    <button class="menu-button" aria-expanded="false" aria-label="Open navigation">☰</button>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#collections">Collections</a>
+      <a href="#men">Men</a>
+      <a href="#women">Women</a>
+      <a href="#about">About</a>
+      <a href="#journal">Journal</a>
+    </nav>
+    <div class="header-icons" aria-label="Store tools">
+      <button aria-label="Search">⌕</button>
+      <button aria-label="Account">♙</button>
+      <button aria-label="Favorites">♡</button>
+      <button aria-label="Shopping bag">♧</button>
+    </div>
+  </header>
 
-<section class="hero" id="home">
-<div class="hero-content">
-<p style="color:#d4b477;letter-spacing:4px">TIMELESS ELEGANCE</p>
-<h1>Every Second<br>Defines Your Style.</h1>
-<p>Discover our exclusive collection of premium watches and clocks.
-Where traditional craftsmanship meets modern technology.</p>
-<a href="#products" class="btn">EXPLORE COLLECTION</a>
-</div>
-</section>
+  <main>
+    <!-- HERO: replace the image, headline, copy and button with your own content -->
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">TIME LIVES FOREVER</p>
+        <h1>[Your headline]<br><em>[A short second line]</em></h1>
+        <p>[Add one or two sentences introducing your store and the watches you carry.]</p>
+        <a class="button" href="#collections">SHOP NOW <span>→</span></a>
+        <div class="slider-dots">
+          <span class="selected">01</span>
+          <span>02</span>
+          <span>03</span>
+        </div>
+      </div>
+      <div class="hero-image">
+        <span class="image-note">HERO IMAGE<br><small>Replace with your banner image</small></span>
+        <div class="hero-controls">
+          <button aria-label="Previous slide">←</button>
+          <button aria-label="Next slide">→</button>
+        </div>
+      </div>
+    </section>
 
-<section class="section" id="products">
-<h2 class="heading">Our Collections</h2>
-<p class="sub">Find the perfect timepiece for every moment.</p>
-<div class="categories">
-<div class="category" onclick="filterProducts('Vintage')">
-<img src="https://images.unsplash.com/photo-1524805444758-089113d48a6d?w=600">
-<h3>Vintage</h3></div>
-<div class="category" onclick="filterProducts('Luxury')">
-<img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=600">
-<h3>Luxury</h3></div>
-<div class="category" onclick="filterProducts('Smart')">
-<img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600">
-<h3>Smart Watches</h3></div>
-<div class="category" onclick="filterProducts('Clocks')">
-<img src="https://images.unsplash.com/photo-1508057198894-247b23fe5ade?w=600">
-<h3>Clocks</h3></div>
-</div>
+    <!-- TRUST BAR: keep, remove or edit these four benefit blocks -->
+    <section class="trust-row" aria-label="Store highlights">
+      <article><b>♟</b><strong>[250K+]</strong><small>Trusted Customers</small></article>
+      <article><b>◇</b><strong>[100%]</strong><small>Original Products</small></article>
+      <article><b>☆</b><strong>[4.9/5]</strong><small>Average Rating</small></article>
+      <article><b>◎</b><strong>[50+]</strong><small>Countries Worldwide</small></article>
+    </section>
 
-<h2 class="heading" style="margin-top:65px">Featured Products</h2>
-<p class="sub">Explore our handpicked timepieces.</p>
-<div style="margin-bottom:25px">
-<button class="btn" onclick="filterProducts('All')">All</button>
-<button class="btn" onclick="filterProducts('Vintage')">Vintage</button>
-<button class="btn" onclick="filterProducts('Luxury')">Luxury</button>
-<button class="btn" onclick="filterProducts('Smart')">Smart</button>
-<button class="btn" onclick="filterProducts('Clocks')">Clocks</button>
-</div>
-<div class="products" id="productList"></div>
-</section>
+    <section class="benefit-row">
+      <span>◉ &nbsp; Free Worldwide Shipping <small>On all orders</small></span>
+      <span>♙ &nbsp; Secure Payments <small>Your data is safe</small></span>
+      <span>⚙ &nbsp; 100% Authentic <small>Guaranteed original</small></span>
+      <span>▣ &nbsp; Easy 30-Day Returns <small>Hassle-free process</small></span>
+    </section>
 
-<section class="technology" id="technology">
-<h2 class="heading">Innovation Meets Tradition</h2>
-<p>Our watches combine precision engineering, advanced smart technology,
-premium materials and timeless design. Every TIMECRAFT product is
-created to deliver style, reliability and exceptional performance.</p>
-</section>
+    <!-- FOUR BRAND COLLECTIONS: replace Brand 1–4 with your chosen brands -->
+    <section class="collections section" id="collections">
+      <div class="section-title">
+        <div>
+          <p class="eyebrow">EXPLORE OUR COLLECTIONS</p>
+          <h2>Four brands. Find your timepiece.</h2>
+          <p>[A short introduction to the collections.]</p>
+        </div>
+        <a href="#all-products">View all collections →</a>
+      </div>
 
-<section class="section" id="gallery">
-<h2 class="heading">Our Gallery</h2>
-<p class="sub">A closer look at our exclusive collection.</p>
-<div class="gallery">
-<img onclick="showImage(this.src)" src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=600">
-<img onclick="showImage(this.src)" src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=600">
-<img onclick="showImage(this.src)" src="https://images.unsplash.com/photo-1524805444758-089113d48a6d?w=600">
-<img onclick="showImage(this.src)" src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600">
-</div>
-</section>
+      <div class="brand-grid">
+        <a class="brand-card" href="#brand-1">
+          <div class="image-placeholder"><span>ADD BRAND 1 IMAGE</span></div>
+          <h3>[Brand 1]</h3>
+          <small>DISCOVER →</small>
+        </a>
+        <a class="brand-card" href="#brand-2">
+          <div class="image-placeholder"><span>ADD BRAND 2 IMAGE</span></div>
+          <h3>[Brand 2]</h3>
+          <small>DISCOVER →</small>
+        </a>
+        <a class="brand-card" href="#brand-3">
+          <div class="image-placeholder"><span>ADD BRAND 3 IMAGE</span></div>
+          <h3>[Brand 3]</h3>
+          <small>DISCOVER →</small>
+        </a>
+        <a class="brand-card" href="#brand-4">
+          <div class="image-placeholder"><span>ADD BRAND 4 IMAGE</span></div>
+          <h3>[Brand 4]</h3>
+          <small>DISCOVER →</small>
+        </a>
+      </div>
+    </section>
 
-<section class="section about" id="about">
-<h2 class="heading">About TIMECRAFT</h2>
-<p style="max-width:750px;margin:20px auto;line-height:2;color:#555">
-TIMECRAFT is dedicated to bringing timeless elegance and modern
-innovation together. Our collection features vintage watches,
-luxury timepieces, smart watches and elegant clocks.
-Our mission is to make every moment memorable.
-</p>
-</section>
+    <!-- BRAND COLLECTION AREAS: duplicate a section if one brand needs more space -->
+    <section class="brand-collections section" id="all-products">
+      <div class="section-title">
+        <div>
+          <p class="eyebrow">THE WATCH EDIT</p>
+          <h2>Collections by brand</h2>
+          <p>[Use this area for featured products or brand descriptions.]</p>
+        </div>
+        <a href="#price-list">View price list →</a>
+      </div>
 
-<section class="section" id="contact">
-<h2 class="heading">Contact Us</h2>
-<p class="sub">We would love to hear from you.</p>
-<p>Email: info@timecraft.com</p>
-<p>Phone: +92 300 1234567</p>
-<p>Address: Karachi, Pakistan</p>
-</section>
+      <div class="brand-block" id="brand-1">
+        <div class="brand-heading">
+          <span>01</span>
+          <h3>[Brand 1 Collection]</h3>
+          <a href="#brand-1-products">Browse collection →</a>
+        </div>
+        <div class="product-placeholder-grid">
+          <article>
+            <div class="product-image-placeholder">ADD WATCH PHOTO</div>
+            <p>[Watch name]<small>[Model / details]</small></p>
+            <b>[Price]</b>
+          </article>
+          <article>
+            <div class="product-image-placeholder">ADD WATCH PHOTO</div>
+            <p>[Watch name]<small>[Model / details]</small></p>
+            <b>[Price]</b>
+          </article>
+          <article>
+            <div class="product-image-placeholder">ADD WATCH PHOTO</div>
+            <p>[Watch name]<small>[Model / details]</small></p>
+            <b>[Price]</b>
+          </article>
+          <article>
+            <div class="product-image-placeholder">ADD WATCH PHOTO</div>
+            <p>[Watch name]<small>[Model / details]</small></p>
+            <b>[Price]</b>
+          </article>
+        </div>
+      </div>
 
-<footer>
-<div><h3>TIMECRAFT.</h3>
-<p>Timeless design. Modern lifestyle.</p></div>
-<div><h3>Quick Links</h3>
-<p><a href="#home">Home</a></p>
-<p><a href="#products">Products & Price List</a></p>
-<p><a href="#gallery">Gallery</a></p>
-<p><a href="#about">About Us</a></p></div>
-<div><h3>Contact Information</h3>
-<p>info@timecraft.com</p>
-<p>+92 300 1234567</p>
-<p>Karachi, Pakistan</p>
-<p><a href="#home">Sitemap</a></p></div>
-</footer>
+      <div class="brand-block" id="brand-2">
+        <div class="brand-heading">
+          <span>02</span>
+          <h3>[Brand 2 Collection]</h3>
+          <a href="#brand-2">Browse collection →</a>
+        </div>
+        <div class="empty-note">[Add this brand's watches, images, prices, and descriptions here.]</div>
+      </div>
 
-<div class="modal" id="modal" onclick="if(event.target===this)this.style.display='none'">
-<div class="modal-box">
-<span class="close" onclick="document.getElementById('modal').style.display='none'">&times;</span>
-<div id="modalContent"></div>
-</div>
-</div>
+      <div class="brand-block" id="brand-3">
+        <div class="brand-heading">
+          <span>03</span>
+          <h3>[Brand 3 Collection]</h3>
+          <a href="#brand-3">Browse collection →</a>
+        </div>
+        <div class="empty-note">[Add this brand's watches, images, prices, and descriptions here.]</div>
+      </div>
 
-<script>
-const products=[
-{name:'Classic Vintage',cat:'Vintage',price:'Rs. 12,500',
-img:'https://images.unsplash.com/photo-1524805444758-089113d48a6d?w=600',
-desc:'Classic vintage design with elegant detailing.'},
-{name:'Royal Gold',cat:'Luxury',price:'Rs. 35,000',
-img:'https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=600',
-desc:'Premium luxury watch with a sophisticated finish.'},
-{name:'Modern Smart',cat:'Smart',price:'Rs. 18,500',
-img:'https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600',
-desc:'Modern technology with smart lifestyle features.'},
-{name:'Elegant Clock',cat:'Clocks',price:'Rs. 8,500',
-img:'https://images.unsplash.com/photo-1508057198894-247b23fe5ade?w=600',
-desc:'Elegant clock design for your home and office.'},
-{name:'Heritage Classic',cat:'Vintage',price:'Rs. 15,000',
-img:'https://images.unsplash.com/photo-1539874754764-5a96559165b0?w=600',
-desc:'A timeless design inspired by heritage.'},
-{name:'Premium Elite',cat:'Luxury',price:'Rs. 48,000',
-img:'https://images.unsplash.com/photo-1547996160-81dfa63595aa?w=600',
-desc:'An exclusive luxury timepiece.'},
-{name:'Digital Pro',cat:'Smart',price:'Rs. 22,000',
-img:'https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=600',
-desc:'Smart features for everyday convenience.'},
-{name:'Wall Clock',cat:'Clocks',price:'Rs. 6,500',
-img:'https://images.unsplash.com/photo-1563861826100-9cb868fdbe1c?w=600',
-desc:'Beautiful clock for modern interiors.'}
-];
+      <div class="brand-block" id="brand-4">
+        <div class="brand-heading">
+          <span>04</span>
+          <h3>[Brand 4 Collection]</h3>
+          <a href="#brand-4">Browse collection →</a>
+        </div>
+        <div class="empty-note">[Add this brand's watches, images, prices, and descriptions here.]</div>
+      </div>
+    </section>
 
-function render(list){
-document.getElementById('productList').innerHTML=list.map((p,i)=>`
-<div class="product">
-<img src="${p.img}" alt="${p.name}">
-<h3>${p.name}</h3>
-<p class="price">${p.price}</p>
-<button class="btn" onclick="details('${p.name}')">View Details</button>
-</div>`).join('');
-}
-function filterProducts(cat){
-render(cat==='All'?products:products.filter(p=>p.cat===cat));
-document.getElementById('productList').scrollIntoView({behavior:'smooth',block:'center'});
-}
-function details(name){
-let p=products.find(x=>x.name===name);
-document.getElementById('modalContent').innerHTML=`
-<img src="${p.img}">
-<h2 style="margin:15px 0">${p.name}</h2>
-<p>Category: ${p.cat}</p>
-<p style="margin:12px 0">${p.desc}</p>
-<h3 style="color:#a98a54">${p.price}</h3>`;
-document.getElementById('modal').style.display='flex';
-}
-function showImage(src){
-document.getElementById('modalContent').innerHTML=`<img src="${src}">`;
-document.getElementById('modal').style.display='flex';
-}
-render(products);
-</script>
+    <!-- STORY / ABOUT: replace the image and text with your own story -->
+    <section class="story" id="about">
+      <div class="story-image"><span>ADD YOUR STORY IMAGE</span></div>
+      <div class="story-copy">
+        <p class="eyebrow">OUR STORY</p>
+        <h2>[A story worth<br>sharing.]</h2>
+        <p>[Write a short introduction to your business, its history, and what makes your collections special.]</p>
+        <a class="button" href="#contact">DISCOVER OUR STORY <span>→</span></a>
+      </div>
+    </section>
+
+    <section class="section product-area" id="men">
+      <div class="section-title">
+        <div>
+          <p class="eyebrow">[OPTIONAL CATEGORY]</p>
+          <h2>[Featured watches or category title]</h2>
+        </div>
+        <a href="#women">View all products →</a>
+      </div>
+      <div class="empty-note">[Duplicate this section for men's, women's, smart watches, luxury watches, or any categories you want.]</div>
+    </section>
+
+    <section class="price-section section" id="price-list">
+      <p class="eyebrow">PRICE LIST</p>
+      <h2>[Add a price list or remove this section]</h2>
+      <div class="empty-note">[Add product name, brand, model, and price when ready.]</div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <p class="eyebrow">CONTACT & STORE DETAILS</p>
+      <h2>[Come visit us]</h2>
+      <p>[Business address] · [Phone number] · [Email address]</p>
+      <div class="empty-note">[Add store hours, map, contact form, or store locator here.]</div>
+    </section>
+
+    <section class="journal section" id="journal">
+      <p class="eyebrow">JOURNAL</p>
+      <h2>[Optional news, guides, and stories]</h2>
+      <div class="empty-note">[Add journal cards or remove this section.]</div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="logo" href="#top">
+      <span class="logo-name">[STORE NAME]</span>
+      <small>A WATCH DESTINATION</small>
+    </a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#collections">Collections</a>
+      <a href="#contact">Contact</a>
+      <a href="#price-list">Price list</a>
+      <a href="#site-map">Site map</a>
+    </nav>
+    <div class="footer-bottom" id="site-map">
+      <span>© [Year] [Store Name]</span>
+      <span>[Social media links]</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <div class="ticker">
+    <strong>[STORE NAME]</strong>
+    <span id="clock">Local date and time</span>
+    <span>[City / Location]</span>
+  </div>
+
+  <script src="script.js"></script>
 </body>
 </html>
