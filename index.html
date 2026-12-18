@@ -4,251 +4,224 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0d3154">
-  <title>[Your Store Name] — Watch Collections</title>
+  <title>ALBERTO CLOCK | ONLINE STORE</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- TOP STRIP: edit the store benefits and currency here -->
   <div class="top-strip">
     <span>✦ Free Worldwide Shipping</span>
     <span>✓ 100% Authentic Products</span>
     <span>◷ Easy 30-Day Returns</span>
     <span>◇ 2-Year International Warranty</span>
-    <button class="currency">USD⌄</button>
+    <span class="currency">USD</span>
   </div>
 
   <header class="header" id="top">
-    <a class="logo" href="#top">
-      <span class="logo-name">[STORE NAME]</span>
-      <small>A WATCH DESTINATION</small>
+    <a class="logo" href="#home" aria-label="Alberto Clock home">
+      <img src="logo.png" alt="Alberto Clock">
     </a>
-    <button class="menu-button" aria-expanded="false" aria-label="Open navigation">☰</button>
-    <nav class="nav" aria-label="Main navigation">
-      <a href="#home">Home</a>
-      <a href="#collections">Collections</a>
-      <a href="#men">Men</a>
-      <a href="#women">Women</a>
-      <a href="#about">About</a>
-      <a href="#journal">Journal</a>
+
+    <button class="menu-button" id="menu-button" aria-expanded="false" aria-label="Open navigation">☰</button>
+
+    <nav class="nav" id="main-nav" aria-label="Main navigation">
+      <a href="#home" data-route="home">Home</a>
+      <a href="#products" data-route="products">Products</a>
+      <a href="#technology">Technology</a>
+      <a href="#store-locator">Store Locator</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#about">About Us</a>
+      <a href="#contact">Contact Us</a>
+      <a href="#site-map">Site Map</a>
     </nav>
+
     <div class="header-icons" aria-label="Store tools">
-      <button aria-label="Search">⌕</button>
-      <button aria-label="Account">♙</button>
-      <button aria-label="Favorites">♡</button>
-      <button aria-label="Shopping bag">♧</button>
+      <button id="search-open" type="button" aria-label="Search products">⌕</button>
+      <button id="favorites-open" type="button" aria-label="Favorites">♡</button>
+      <button id="cart-open" type="button" aria-label="Shopping bag">
+        ♧ <span class="cart-count" id="cart-count">0</span>
+      </button>
     </div>
   </header>
 
   <main>
-    <!-- HERO: replace the image, headline, copy and button with your own content -->
-    <section class="hero" id="home">
-      <div class="hero-copy">
-        <p class="eyebrow">TIME LIVES FOREVER</p>
-        <h1>[Your headline]<br><em>[A short second line]</em></h1>
-        <p>[Add one or two sentences introducing your store and the watches you carry.]</p>
-        <a class="button" href="#collections">SHOP NOW <span>→</span></a>
-        <div class="slider-dots">
-          <span class="selected">01</span>
-          <span>02</span>
-          <span>03</span>
+    <div id="home-page">
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow">CRAFTED FOR EXCELLENCE</p>
+          <h1>TIMELESS ELEGANCE<br>ON YOUR WRIST</h1>
+          <p>Explore our curated collection of authentic luxury, vintage, smart, and sports watches designed to match every moment of your life.</p>
+          <button class="button" type="button" data-open-products>SHOP NOW <span>→</span></button>
         </div>
-      </div>
-      <div class="hero-image">
-        <span class="image-note">HERO IMAGE<br><small>Replace with your banner image</small></span>
-        <div class="hero-controls">
-          <button aria-label="Previous slide">←</button>
-          <button aria-label="Next slide">→</button>
+        <div class="hero-image">
+          <img src="banner.png" alt="Luxury watch collection">
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- TRUST BAR: keep, remove or edit these four benefit blocks -->
-    <section class="trust-row" aria-label="Store highlights">
-      <article><b>♟</b><strong>[250K+]</strong><small>Trusted Customers</small></article>
-      <article><b>◇</b><strong>[100%]</strong><small>Original Products</small></article>
-      <article><b>☆</b><strong>[4.9/5]</strong><small>Average Rating</small></article>
-      <article><b>◎</b><strong>[50+]</strong><small>Countries Worldwide</small></article>
-    </section>
+      <section class="trust-row" aria-label="Store highlights">
+        <article><b>♟</b><strong>250K+</strong><small>Trusted Customers</small></article>
+        <article><b>◇</b><strong>100%</strong><small>Original Products</small></article>
+        <article><b>☆</b><strong>4.9/5</strong><small>Average Rating</small></article>
+        <article><b>◎</b><strong>50+</strong><small>Countries Worldwide</small></article>
+      </section>
 
-    <section class="benefit-row">
-      <span>◉ &nbsp; Free Worldwide Shipping <small>On all orders</small></span>
-      <span>♙ &nbsp; Secure Payments <small>Your data is safe</small></span>
-      <span>⚙ &nbsp; 100% Authentic <small>Guaranteed original</small></span>
-      <span>▣ &nbsp; Easy 30-Day Returns <small>Hassle-free process</small></span>
-    </section>
+      <section class="benefit-row">
+        <span>◉ &nbsp; Free Worldwide Shipping <small>On all orders</small></span>
+        <span>♙ &nbsp; Secure Payments <small>Your data is safe</small></span>
+        <span>⚙ &nbsp; 100% Authentic <small>Guaranteed original</small></span>
+        <span>▣ &nbsp; Easy 30-Day Returns <small>Hassle-free process</small></span>
+      </section>
 
-    <!-- FOUR BRAND COLLECTIONS: replace Brand 1–4 with your chosen brands -->
-    <section class="collections section" id="collections">
-      <div class="section-title">
-        <div>
-          <p class="eyebrow">EXPLORE OUR COLLECTIONS</p>
-          <h2>Four brands. Find your timepiece.</h2>
-          <p>[A short introduction to the collections.]</p>
+      <section class="collections section" id="collections">
+        <div class="section-title centered-title">
+          <p class="collection">EXPLORE OUR COLLECTIONS</p>
+          <h2>Collections. Find your timepiece.</h2>
+          <p>Choose a collection to explore its brands.</p>
         </div>
-        <a href="#all-products">View all collections →</a>
-      </div>
+        <div class="collection-grid" id="collection-grid"></div>
+      </section>
 
-      <div class="brand-grid">
-        <a class="brand-card" href="#brand-1">
-          <div class="image-placeholder"><span>ADD BRAND 1 IMAGE</span></div>
-          <h3>[Brand 1]</h3>
-          <small>DISCOVER →</small>
-        </a>
-        <a class="brand-card" href="#brand-2">
-          <div class="image-placeholder"><span>ADD BRAND 2 IMAGE</span></div>
-          <h3>[Brand 2]</h3>
-          <small>DISCOVER →</small>
-        </a>
-        <a class="brand-card" href="#brand-3">
-          <div class="image-placeholder"><span>ADD BRAND 3 IMAGE</span></div>
-          <h3>[Brand 3]</h3>
-          <small>DISCOVER →</small>
-        </a>
-        <a class="brand-card" href="#brand-4">
-          <div class="image-placeholder"><span>ADD BRAND 4 IMAGE</span></div>
-          <h3>[Brand 4]</h3>
-          <small>DISCOVER →</small>
-        </a>
-      </div>
-    </section>
-
-    <!-- BRAND COLLECTION AREAS: duplicate a section if one brand needs more space -->
-    <section class="brand-collections section" id="all-products">
-      <div class="section-title">
-        <div>
-          <p class="eyebrow">THE WATCH EDIT</p>
-          <h2>Collections by brand</h2>
-          <p>[Use this area for featured products or brand descriptions.]</p>
+      <section class="section pale-section" id="collection-brands" hidden>
+        <div class="section-title centered-title">
+          <p class="collection" id="active-collection-label"></p>
+          <h2 id="active-collection-title"></h2>
+          <p>Select one of the four brands in this collection.</p>
         </div>
-        <a href="#price-list">View price list →</a>
-      </div>
+        <div class="brand-grid" id="brand-grid"></div>
+      </section>
 
-      <div class="brand-block" id="brand-1">
-        <div class="brand-heading">
-          <span>01</span>
-          <h3>[Brand 1 Collection]</h3>
-          <a href="#brand-1-products">Browse collection →</a>
+      <section class="section" id="brand-products" hidden>
+        <div class="section-title centered-title">
+          <p class="collection" id="active-brand-label"></p>
+          <h2 id="active-brand-title"></h2>
+          <p>Select a watch to see its details.</p>
         </div>
-        <div class="product-placeholder-grid">
-          <article>
-            <div class="product-image-placeholder">ADD WATCH PHOTO</div>
-            <p>[Watch name]<small>[Model / details]</small></p>
-            <b>[Price]</b>
-          </article>
-          <article>
-            <div class="product-image-placeholder">ADD WATCH PHOTO</div>
-            <p>[Watch name]<small>[Model / details]</small></p>
-            <b>[Price]</b>
-          </article>
-          <article>
-            <div class="product-image-placeholder">ADD WATCH PHOTO</div>
-            <p>[Watch name]<small>[Model / details]</small></p>
-            <b>[Price]</b>
-          </article>
-          <article>
-            <div class="product-image-placeholder">ADD WATCH PHOTO</div>
-            <p>[Watch name]<small>[Model / details]</small></p>
-            <b>[Price]</b>
-          </article>
+        <div class="product-grid" id="home-product-grid"></div>
+      </section>
+
+      <section class="story" id="technology">
+        <div class="story-image" id="gallery"><span>ADD YOUR STORY IMAGE</span></div>
+        <div class="story-copy" id="about">
+          <p class="eyebrow">OUR STORY</p>
+          <h2>[A story worth sharing.]</h2>
+          <p>Write a short introduction to your business, its history, and what makes your collections special.</p>
+          <button class="button" type="button" data-open-products>DISCOVER OUR COLLECTION <span>→</span></button>
         </div>
+      </section>
+    </div>
+
+    <section class="section products-page" id="products-page" hidden>
+      <div class="section-title centered-title">
+        <p class="collection">THE WATCH EDIT</p>
+        <h2>Shop all watches</h2>
+        <p>Browse products from all collections and brands.</p>
       </div>
-
-      <div class="brand-block" id="brand-2">
-        <div class="brand-heading">
-          <span>02</span>
-          <h3>[Brand 2 Collection]</h3>
-          <a href="#brand-2">Browse collection →</a>
-        </div>
-        <div class="empty-note">[Add this brand's watches, images, prices, and descriptions here.]</div>
-      </div>
-
-      <div class="brand-block" id="brand-3">
-        <div class="brand-heading">
-          <span>03</span>
-          <h3>[Brand 3 Collection]</h3>
-          <a href="#brand-3">Browse collection →</a>
-        </div>
-        <div class="empty-note">[Add this brand's watches, images, prices, and descriptions here.]</div>
-      </div>
-
-      <div class="brand-block" id="brand-4">
-        <div class="brand-heading">
-          <span>04</span>
-          <h3>[Brand 4 Collection]</h3>
-          <a href="#brand-4">Browse collection →</a>
-        </div>
-        <div class="empty-note">[Add this brand's watches, images, prices, and descriptions here.]</div>
-      </div>
-    </section>
-
-    <!-- STORY / ABOUT: replace the image and text with your own story -->
-    <section class="story" id="about">
-      <div class="story-image"><span>ADD YOUR STORY IMAGE</span></div>
-      <div class="story-copy">
-        <p class="eyebrow">OUR STORY</p>
-        <h2>[A story worth<br>sharing.]</h2>
-        <p>[Write a short introduction to your business, its history, and what makes your collections special.]</p>
-        <a class="button" href="#contact">DISCOVER OUR STORY <span>→</span></a>
-      </div>
-    </section>
-
-    <section class="section product-area" id="men">
-      <div class="section-title">
-        <div>
-          <p class="eyebrow">[OPTIONAL CATEGORY]</p>
-          <h2>[Featured watches or category title]</h2>
-        </div>
-        <a href="#women">View all products →</a>
-      </div>
-      <div class="empty-note">[Duplicate this section for men's, women's, smart watches, luxury watches, or any categories you want.]</div>
-    </section>
-
-    <section class="price-section section" id="price-list">
-      <p class="eyebrow">PRICE LIST</p>
-      <h2>[Add a price list or remove this section]</h2>
-      <div class="empty-note">[Add product name, brand, model, and price when ready.]</div>
-    </section>
-
-    <section class="contact section" id="contact">
-      <p class="eyebrow">CONTACT & STORE DETAILS</p>
-      <h2>[Come visit us]</h2>
-      <p>[Business address] · [Phone number] · [Email address]</p>
-      <div class="empty-note">[Add store hours, map, contact form, or store locator here.]</div>
-    </section>
-
-    <section class="journal section" id="journal">
-      <p class="eyebrow">JOURNAL</p>
-      <h2>[Optional news, guides, and stories]</h2>
-      <div class="empty-note">[Add journal cards or remove this section.]</div>
+      <div class="product-grid" id="all-product-grid"></div>
     </section>
   </main>
 
   <footer class="footer">
-    <a class="logo" href="#top">
-      <span class="logo-name">[STORE NAME]</span>
-      <small>A WATCH DESTINATION</small>
+    <a class="logo footer-logo" href="#home">
+      <img src="logo.png" alt="Alberto Clock">
     </a>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#collections">Collections</a>
-      <a href="#contact">Contact</a>
-      <a href="#price-list">Price list</a>
-      <a href="#site-map">Site map</a>
+    <nav aria-label="Footer navigation">
+      <a href="#home" data-route="home">Home</a>
+      <a href="#products" data-route="products">Products</a>
+      <a href="#technology">Technology</a>
+      <a href="#store-locator">Store Locator</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#about">About Us</a>
+      <a href="#contact">Contact Us</a>
+      <a href="#site-map">Site Map</a>
     </nav>
-    <div class="footer-bottom" id="site-map">
-      <span>© [Year] [Store Name]</span>
-      <span>[Social media links]</span>
-      <a href="#top">Back to top ↑</a>
+    <div class="footer-info">
+      <span id="store-locator">Store Locator: Karachi, Pakistan</span>
+      <span id="contact">Contact: Add your phone or email here</span>
+      <span id="site-map">Site Map: Home · Products · Collections · Our Story</span>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Alberto Clock. All rights reserved.</span>
+      <span>Authentic watches, timeless style.</span>
     </div>
   </footer>
 
   <div class="ticker">
-    <strong>[STORE NAME]</strong>
-    <span id="clock">Local date and time</span>
-    <span>[City / Location]</span>
+    <strong>ALBERTO CLOCK</strong><span id="clock"></span><span>Karachi</span>
+  </div>
+
+  <!-- Product details -->
+  <div class="modal-backdrop" id="product-modal" aria-hidden="true">
+    <section class="modal product-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" type="button" aria-label="Close">×</button>
+      <img class="modal-image" id="modal-image" src="" alt="">
+      <div class="modal-info">
+        <p class="eyebrow" id="modal-brand"></p>
+        <h2 id="modal-title"></h2>
+        <p class="modal-price" id="modal-price"></p>
+        <p id="modal-description"></p>
+        <dl class="product-details">
+          <div><dt>Model</dt><dd id="modal-model"></dd></div>
+          <div><dt>Movement</dt><dd id="modal-movement"></dd></div>
+          <div><dt>Material</dt><dd id="modal-material"></dd></div>
+          <div><dt>Warranty</dt><dd>2 years</dd></div>
+        </dl>
+        <button class="button" id="add-to-cart" type="button">ADD TO SHOPPING BAG <span>→</span></button>
+      </div>
+    </section>
+  </div>
+
+  <!-- Search -->
+  <div class="modal-backdrop" id="search-modal" aria-hidden="true">
+    <section class="modal small-modal" role="dialog" aria-modal="true" aria-labelledby="search-title">
+      <button class="modal-close" type="button" aria-label="Close">×</button>
+      <p class="eyebrow">FIND YOUR WATCH</p>
+      <h2 id="search-title">Search products</h2>
+      <input id="search-input" class="wide-input" type="search" placeholder="Search by watch or brand name">
+      <div class="search-results" id="search-results"></div>
+    </section>
+  </div>
+
+  <!-- Shopping bag -->
+  <div class="modal-backdrop" id="cart-modal" aria-hidden="true">
+    <section class="modal small-modal" role="dialog" aria-modal="true" aria-labelledby="cart-title">
+      <button class="modal-close" type="button" aria-label="Close">×</button>
+      <p class="eyebrow">YOUR SELECTION</p>
+      <h2 id="cart-title">Shopping bag</h2>
+      <div id="cart-items"></div>
+      <p class="cart-total" id="cart-total"></p>
+      <button class="button" id="checkout-open" type="button">CONTINUE TO ORDER <span>→</span></button>
+    </section>
+  </div>
+
+  <!-- Checkout form -->
+  <div class="modal-backdrop" id="order-modal" aria-hidden="true">
+    <section class="modal small-modal" role="dialog" aria-modal="true" aria-labelledby="order-title">
+      <button class="modal-close" type="button" aria-label="Close">×</button>
+      <p class="eyebrow">DEMO CHECKOUT</p>
+      <h2 id="order-title">Complete your order</h2>
+      <div id="order-summary" class="order-summary"></div>
+      <form id="order-form">
+        <label>Your name<input name="name" required placeholder="Enter your name"></label>
+        <label>Phone number<input name="phone" type="tel" required placeholder="Enter your phone number"></label>
+        <label>Email address<input name="email" type="email" placeholder="Enter your email"></label>
+        <label>Delivery address<textarea name="address" rows="3" required placeholder="Enter your complete address"></textarea></label>
+        <button class="button" type="submit">PLACE ORDER <span>→</span></button>
+      </form>
+      <p class="form-note">Demo only: order information appears on this page and is not sent to a server.</p>
+    </section>
+  </div>
+
+  <!-- Confirmation -->
+  <div class="modal-backdrop" id="confirmation-modal" aria-hidden="true">
+    <section class="modal small-modal" role="dialog" aria-modal="true" aria-labelledby="confirmation-title">
+      <button class="modal-close" type="button" aria-label="Close">×</button>
+      <p class="eyebrow">ORDER DETAILS</p>
+      <h2 id="confirmation-title">Your order is ready</h2>
+      <div id="order-confirmation" class="order-summary"></div>
+      <button class="button" type="button" data-close-modal>DONE</button>
+    </section>
   </div>
 
   <script src="script.js"></script>
