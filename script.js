@@ -1,224 +1,289 @@
-const collections = {
-  luxury: {
-    title: "Luxury Collection",
-    image: "images/collections/luxury.jpg",
-    brands: ["Rolex", "Omega", "Cartier", "Tag Heuer"]
-  },
-  vintage: {
-    title: "Vintage Collection",
-    image: "images/collections/vintage.jpg",
-    brands: ["Seiko", "Tissot", "Longines", "Rado"]
-  },
-  smart: {
-    title: "Smart & Sports Collection",
-    image: "images/collections/smart.jpg",
-    brands: ["Casio", "Garmin", "Apple Watch", "Fossil"]
-  }
-};
-
-let allProducts = [];
-let cart = [];
-let selectedProduct = null;
-
 const $ = id => document.getElementById(id);
 
-function slug(text) {
-  return text.toLowerCase().replaceAll(" ", "-").replaceAll("&", "and");
+const homePage = $("home-page");
+const productsPage = $("products-page");
+
+const groups = [...document.querySelectorAll(".product-grid[data-group]")];
+const productCards = [...document.querySelectorAll(".product")];
+
+let selected = null;
+let cart = [];
+let favorites = [];
+
+const brandNames = {
+  rolex: "Rolex",
+  omega: "Omega",
+  cartier: "Cartier",
+  "tag-heuer": "Tag Heuer",
+  seiko: "Seiko",
+  tissot: "Tissot",
+  longines: "Longines",
+  rado: "Rado",
+  samsung: "Samsung Watch",
+  garmin: "Garmin",
+  "apple-watch": "Apple Watch",
+  huawei: "Huawei Watch"
+};
+
+function navigate() {
+  const path = (location.hash.slice(1) || "home").toLowerCase();
+  const parts = path.split("/");
+
+  if (parts[0] === "products") {
+    homePage.hidden = true;
+    productsPage.hidden = false;
+
+    const groupPath = parts.slice(1).join("/");
+    const brand = parts[2];
+
+    let found = false;
+
+    groups.forEach(group => {
+      const visible = !groupPath || group.dataset.group.trim().toLowerCase() === groupPath;
+      group.hidden = !visible;
+
+      if (visible) found = true;
+    });
+
+    $("products-title").textContent =
+      brandNames[brand]
+        ? brandNames[brand] + " Watches"
+        : "Shop All Watches";
+
+    $("products-label").textContent =
+      parts[1]
+        ? parts[1].toUpperCase() + " COLLECTION"
+        : "THE WATCH EDIT";
+
+    if (!found) {
+      $("products-title").textContent = "Collection Not Found";
+    }
+
+    window.scrollTo({ top: 0, behavior: "instant" });
+  } else {
+    homePage.hidden = false;
+    productsPage.hidden = true;
+
+    requestAnimationFrame(() => {
+      if (path === "home") {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      } else {
+        const target = $(path);
+
+        if (target) {
+          target.scrollIntoView({ behavior: "smooth" });
+        }
+      }
+    });
+  }
+
+  $("main-nav").classList.remove("menu-open");
+  $("menu-button").setAttribute("aria-expanded", "false");
 }
 
-function createProduct(collectionKey, brand, number) {
-  const n = String(number).padStart(2, "0");
-  return {
-    id: `${collectionKey}-${slug(brand)}-${n}`,
-    collection: collections[collectionKey].title,
-    brand,
-    name: `${brand} Watch ${number}`,
-    model: `${slug(brand).toUpperCase()}-${n}`,
-    price: 0, // Yahan product ki price number mein likhein, misaal: 250
-    image: `images/${collectionKey}/${slug(brand)}-${n}.jpg`,
-    description: "Add this watch's description here.",
-    movement: "Add movement details",
-    material: "Add material details"
-  };
-}
+window.addEventListener("hashchange", navigate);
 
-Object.entries(collections).forEach(([key, collection]) => {
-  collection.brands.forEach(brand => {
-    for (let number = 1; number <= 15; number++) {
-      allProducts.push(createProduct(key, brand, number));
+document.querySelectorAll('a[href^="#"]').forEach(link => {
+  link.addEventListener("click", event => {
+    if (link.getAttribute("href") === location.hash) {
+      event.preventDefault();
+      navigate();
     }
   });
 });
 
-function priceText(product) {
-  return product.price > 0
-    ? `USD ${product.price.toLocaleString()}`
-    : "Price to be added";
-}
+$("menu-button").addEventListener("click", () => {
+  const open = $("main-nav").classList.toggle("menu-open");
 
-function makeProductCard(product) {
-  const card = document.createElement("article");
-  card.className = "product-card";
-
-  const photoButton = document.createElement("button");
-  photoButton.type = "button";
-  photoButton.className = "product-photo-button";
-  photoButton.setAttribute("aria-label", `View ${product.name}`);
-
-  const image = document.createElement("img");
-  image.src = product.image;
-  image.alt = `${product.brand} ${product.name}`;
-  image.loading = "lazy";
-  photoButton.appendChild(image);
-  photoButton.addEventListener("click", () => openProduct(product));
-
-  const title = document.createElement("h3");
-  title.textContent = product.name;
-
-  const model = document.createElement("p");
-  model.textContent = product.model;
-
-  const price = document.createElement("strong");
-  price.textContent = priceText(product);
-
-  card.append(photoButton, title, model, price);
-  return card;
-}
-
-/* Home: show three collections */
-const collectionGrid = $("collection-grid");
-
-Object.entries(collections).forEach(([key, collection]) => {
-  const card = document.createElement("button");
-  card.type = "button";
-  card.className = "collection-card";
-  card.innerHTML = `
-    <span class="collection-photo">ADD COLLECTION IMAGE</span>
-    <strong>${collection.title}</strong>
-    <small>EXPLORE COLLECTION →</small>
-  `;
-  card.addEventListener("click", () => showCollectionBrands(key));
-  collectionGrid.appendChild(card);
+  $("menu-button").setAttribute("aria-expanded", String(open));
 });
 
-function showCollectionBrands(key) {
-  const collection = collections[key];
-  $("active-collection-label").textContent = "EXPLORE THE COLLECTION";
-  $("active-collection-title").textContent = collection.title;
-
-  const grid = $("brand-grid");
-  grid.replaceChildren();
-
-  collection.brands.forEach((brand, index) => {
-    const button = document.createElement("button");
-    button.type = "button";
-    button.className = "brand-card";
-    button.textContent = `${String(index + 1).padStart(2, "0")}  ${brand}`;
-    button.addEventListener("click", () => showBrandProducts(key, brand));
-    grid.appendChild(button);
+function openDialog(id) {
+  document.querySelectorAll("dialog[open]").forEach(dialog => {
+    dialog.close();
   });
 
-  $("collection-brands").hidden = false;
-  $("brand-products").hidden = true;
-  $("collection-brands").scrollIntoView({ behavior: "smooth", block: "start" });
+  $(id).showModal();
+  document.body.classList.add("modal-open");
 }
 
-function showBrandProducts(key, brand) {
-  $("active-brand-label").textContent = collections[key].title.toUpperCase();
-  $("active-brand-title").textContent = `${brand} Collection`;
+function closeDialog() {
+  document.querySelectorAll("dialog[open]").forEach(dialog => {
+    dialog.close();
+  });
 
-  const products = allProducts.filter(product =>
-    product.brand === brand && product.collection === collections[key].title
+  document.body.classList.remove("modal-open");
+}
+
+document.querySelectorAll(".close").forEach(button => {
+  button.addEventListener("click", closeDialog);
+});
+
+document.querySelectorAll("dialog").forEach(dialog => {
+  dialog.addEventListener("close", () => {
+    if (!document.querySelector("dialog[open]")) {
+      document.body.classList.remove("modal-open");
+    }
+  });
+
+  dialog.addEventListener("click", event => {
+    if (event.target === dialog) {
+      const rect = dialog.getBoundingClientRect();
+
+      if (
+        event.clientX < rect.left ||
+        event.clientX > rect.right ||
+        event.clientY < rect.top ||
+        event.clientY > rect.bottom
+      ) {
+        dialog.close();
+      }
+    }
+  });
+});
+
+function getProduct(card) {
+  return {
+    card: card,
+    name: card.dataset.name,
+    image: card.querySelector("img").getAttribute("src"),
+    price: card.querySelector("small").textContent.trim(),
+    amount: Number(
+      card.querySelector("small").textContent.replace(/[^0-9.]/g, "")
+    ),
+    description: card.dataset.description || "Explore this watch from our collection.",
+    movement: card.dataset.movement || "Add movement details",
+    material: card.dataset.material || "Add material details",
+    warranty: card.dataset.warranty || "Add warranty details"
+  };
+}
+
+function showProduct(card) {
+  selected = getProduct(card);
+
+  $("detail-image").src = selected.image;
+  $("detail-image").alt = selected.name;
+
+  $("detail-name").textContent = selected.name;
+  $("detail-price").textContent = selected.price;
+
+  $("detail-description").textContent = selected.description;
+  $("detail-movement").textContent = "Movement: " + selected.movement;
+  $("detail-material").textContent = "Material: " + selected.material;
+  $("detail-warranty").textContent = "Warranty: " + selected.warranty;
+
+  updateFavoriteButton();
+  openDialog("product-dialog");
+}
+
+productCards.forEach(card => {
+  card.addEventListener("click", () => showProduct(card));
+});
+
+function updateFavoriteButton() {
+  const saved = selected && favorites.includes(selected.card);
+
+  $("save-favorite").textContent =
+    saved ? "♥ SAVED TO FAVORITES" : "♡ ADD TO FAVORITES";
+}
+
+$("save-favorite").addEventListener("click", () => {
+  if (!selected) return;
+
+  const index = favorites.indexOf(selected.card);
+
+  if (index >= 0) {
+    favorites.splice(index, 1);
+  } else {
+    favorites.push(selected.card);
+  }
+
+  updateFavoriteButton();
+});
+
+function addResult(container, card) {
+  const row = document.createElement("div");
+
+  const name = document.createElement("span");
+  name.textContent = card.dataset.name;
+
+  const button = document.createElement("button");
+  button.type = "button";
+  button.textContent = "View →";
+
+  button.addEventListener("click", () => {
+    showProduct(card);
+  });
+
+  row.append(name, button);
+  container.appendChild(row);
+}
+
+$("favorites-open").addEventListener("click", () => {
+  const list = $("favorites-list");
+  list.replaceChildren();
+
+  if (!favorites.length) {
+    list.textContent = "No favorite watches yet.";
+  }
+
+  favorites.forEach(card => addResult(list, card));
+
+  openDialog("favorites-dialog");
+});
+
+$("search-open").addEventListener("click", () => {
+  $("search-input").value = "";
+  $("search-results").textContent = "Search by brand or watch name.";
+
+  openDialog("search-dialog");
+  $("search-input").focus();
+});
+
+$("search-input").addEventListener("input", event => {
+  const term = event.target.value.trim().toLowerCase();
+  const results = $("search-results");
+
+  results.replaceChildren();
+
+  if (!term) {
+    results.textContent = "Search by brand or watch name.";
+    return;
+  }
+
+  const matches = productCards.filter(card =>
+    card.dataset.name.toLowerCase().includes(term)
   );
 
-  const grid = $("home-product-grid");
-  grid.replaceChildren(...products.map(makeProductCard));
-
-  $("brand-products").hidden = false;
-  $("brand-products").scrollIntoView({ behavior: "smooth", block: "start" });
-}
-
-/* Separate Products page view, showing all products */
-function showPage(page, updateHistory = true) {
-  const isProducts = page === "products";
-  $("home-page").hidden = isProducts;
-  $("products-page").hidden = !isProducts;
-
-  if (isProducts) {
-    const grid = $("all-product-grid");
-    grid.replaceChildren(...allProducts.map(makeProductCard));
+  if (!matches.length) {
+    results.textContent = "No matching watches found.";
+    return;
   }
 
-  if (updateHistory) {
-    history.pushState({ page }, "", isProducts ? "#products" : "#home");
-  }
-
-  window.scrollTo({ top: 0, behavior: "smooth" });
-}
-
-document.querySelectorAll('[data-route="products"], [data-open-products]').forEach(link => {
-  link.addEventListener("click", event => {
-    event.preventDefault();
-    showPage("products");
-  });
-});
-
-document.querySelectorAll('[data-route="home"], .logo').forEach(link => {
-  link.addEventListener("click", event => {
-    event.preventDefault();
-    showPage("home");
-  });
-});
-
-window.addEventListener("popstate", () => {
-  showPage(location.hash === "#products" ? "products" : "home", false);
-});
-
-/* Product details popup */
-function openProduct(product) {
-  selectedProduct = product;
-  $("modal-brand").textContent = `${product.collection} · ${product.brand}`;
-  $("modal-title").textContent = product.name;
-  $("modal-price").textContent = priceText(product);
-  $("modal-description").textContent = product.description;
-  $("modal-model").textContent = product.model;
-  $("modal-movement").textContent = product.movement;
-  $("modal-material").textContent = product.material;
-  $("modal-image").src = product.image;
-  $("modal-image").alt = product.name;
-  openModal("product-modal");
-}
-
-/* Add selected product to navbar shopping bag */
-$("add-to-cart").addEventListener("click", () => {
-  if (!selectedProduct) return;
-  cart.push(selectedProduct);
-  updateCart();
-  closeModal("product-modal");
-  openModal("cart-modal");
+  matches.forEach(card => addResult(results, card));
 });
 
 function updateCart() {
   $("cart-count").textContent = cart.length;
+
   const area = $("cart-items");
   area.replaceChildren();
 
   if (!cart.length) {
     area.textContent = "Your shopping bag is empty.";
-    $("cart-total").textContent = "";
-    return;
   }
 
-  cart.forEach((product, index) => {
+  cart.forEach((card, index) => {
+    const product = getProduct(card);
     const row = document.createElement("div");
-    row.className = "cart-row";
 
     const name = document.createElement("span");
-    name.textContent = `${product.brand} — ${product.name} (${priceText(product)})`;
+    name.textContent = product.name + " — " + product.price;
 
     const remove = document.createElement("button");
     remove.type = "button";
     remove.textContent = "Remove";
+
     remove.addEventListener("click", () => {
       cart.splice(index, 1);
       updateCart();
@@ -228,155 +293,77 @@ function updateCart() {
     area.appendChild(row);
   });
 
-  const total = cart.reduce((sum, product) => sum + product.price, 0);
-  $("cart-total").textContent = total > 0
-    ? `Total: USD ${total.toLocaleString()}`
-    : "Total: Add product prices in script.js";
+  const total = cart.reduce((sum, card) => {
+    return sum + getProduct(card).amount;
+  }, 0);
+
+  $("cart-total").textContent =
+    cart.length ? "Total: USD " + total.toLocaleString() : "";
+
+  $("checkout").disabled = cart.length === 0;
 }
+
+$("add-cart").addEventListener("click", () => {
+  if (!selected) return;
+
+  cart.push(selected.card);
+
+  updateCart();
+  openDialog("cart-dialog");
+});
 
 $("cart-open").addEventListener("click", () => {
   updateCart();
-  openModal("cart-modal");
+  openDialog("cart-dialog");
 });
 
-$("checkout-open").addEventListener("click", () => {
-  if (!cart.length) {
-    $("cart-items").textContent = "Add a product before checkout.";
-    return;
-  }
+$("checkout").addEventListener("click", () => {
+  if (!cart.length) return;
 
-  $("order-summary").textContent = cart
-    .map(product => `${product.brand} — ${product.name} — ${priceText(product)}`)
-    .join("\n");
+  $("order-summary").textContent = cart.map(card => {
+    const product = getProduct(card);
 
-  closeModal("cart-modal");
-  openModal("order-modal");
+    return product.name + " — " + product.price;
+  }).join("\n");
+
+  openDialog("order-dialog");
 });
 
-/* Search all brands and products */
-$("search-open").addEventListener("click", () => {
-  $("search-input").value = "";
-  renderSearchResults("");
-  openModal("search-modal");
-  $("search-input").focus();
-});
-
-$("search-input").addEventListener("input", event => {
-  renderSearchResults(event.target.value);
-});
-
-function renderSearchResults(query) {
-  const resultArea = $("search-results");
-  resultArea.replaceChildren();
-
-  const term = query.trim().toLowerCase();
-  if (!term) {
-    resultArea.textContent = "Type a brand or watch name to search.";
-    return;
-  }
-
-  const matches = allProducts
-    .filter(product =>
-      `${product.brand} ${product.name} ${product.model} ${product.collection}`
-        .toLowerCase().includes(term)
-    )
-    .slice(0, 20);
-
-  if (!matches.length) {
-    resultArea.textContent = "No matching watches found.";
-    return;
-  }
-
-  matches.forEach(product => {
-    const row = document.createElement("div");
-    row.className = "search-result";
-
-    const label = document.createElement("span");
-    label.textContent = `${product.brand} — ${product.name}`;
-
-    const view = document.createElement("button");
-    view.type = "button";
-    view.textContent = "View";
-    view.addEventListener("click", () => {
-      closeModal("search-modal");
-      openProduct(product);
-    });
-
-    row.append(label, view);
-    resultArea.appendChild(row);
-  });
-}
-
-/* Order form and on-page confirmation */
 $("order-form").addEventListener("submit", event => {
   event.preventDefault();
 
-  const data = Object.fromEntries(new FormData(event.currentTarget).entries());
-  const productsText = cart
-    .map(product => `${product.brand} — ${product.name} — ${priceText(product)}`)
-    .join("\n");
+  if (!cart.length) return;
 
-  $("order-confirmation").textContent =
-    `Items:\n${productsText}\n\nName: ${data.name}\nPhone: ${data.phone}\nEmail: ${data.email || "Not provided"}\nDelivery address: ${data.address}`;
+  const data = Object.fromEntries(
+    new FormData(event.currentTarget).entries()
+  );
+
+  const items = cart.map(card => {
+    const product = getProduct(card);
+
+    return product.name + " — " + product.price;
+  }).join("\n");
+
+  const total = cart.reduce((sum, card) => {
+    return sum + getProduct(card).amount;
+  }, 0);
+
+  $("confirmation").textContent =
+    "Items:\n" + items +
+    "\n\nName: " + data.name +
+    "\nPhone: " + data.phone +
+    "\nEmail: " + (data.email || "Not provided") +
+    "\nAddress: " + data.address +
+    "\nTotal: USD " + total.toLocaleString() +
+    "\n\nDemo order summary. No order was sent to a server.";
 
   cart = [];
   updateCart();
+
   event.currentTarget.reset();
-  closeModal("order-modal");
-  openModal("confirmation-modal");
+
+  openDialog("confirmation-dialog");
 });
 
-/* Modal controls */
-function openModal(id) {
-  const modal = $(id);
-  modal.classList.add("is-open");
-  modal.setAttribute("aria-hidden", "false");
-  document.body.classList.add("modal-open");
-}
-
-function closeModal(id) {
-  const modal = $(id);
-  modal.classList.remove("is-open");
-  modal.setAttribute("aria-hidden", "true");
-
-  if (!document.querySelector(".modal-backdrop.is-open")) {
-    document.body.classList.remove("modal-open");
-  }
-}
-
-document.querySelectorAll(".modal-close, [data-close-modal]").forEach(button => {
-  button.addEventListener("click", () => {
-    const modal = button.closest(".modal-backdrop");
-    if (modal) closeModal(modal.id);
-  });
-});
-
-document.querySelectorAll(".modal-backdrop").forEach(modal => {
-  modal.addEventListener("click", event => {
-    if (event.target === modal) closeModal(modal.id);
-  });
-});
-
-document.addEventListener("keydown", event => {
-  if (event.key === "Escape") {
-    document.querySelectorAll(".modal-backdrop.is-open").forEach(modal => closeModal(modal.id));
-  }
-});
-
-/* Mobile navigation */
-$("menu-button").addEventListener("click", () => {
-  const nav = $("main-nav");
-  const isOpen = nav.classList.toggle("menu-open");
-  $("menu-button").setAttribute("aria-expanded", String(isOpen));
-});
-
-/* Close mobile nav after choosing a link */
-$("main-nav").addEventListener("click", event => {
-  if (event.target.closest("a")) {
-    $("main-nav").classList.remove("menu-open");
-    $("menu-button").setAttribute("aria-expanded", "false");
-  }
-});
-
-/* Date in the bottom ticker */
-$("clock").textContent = new Intl.DateTimeFormat("en-GB").format(new Date());
+updateCart();
+navigate();

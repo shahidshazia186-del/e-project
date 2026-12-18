@@ -1,66 +1,66 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0d3154">
-  <title>ALBERTO CLOCK | ONLINE STORE</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ALBERTO CLOCK | Online Store</title>
   <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
 </head>
+
 <body>
   <div class="top-strip">
     <span>✦ Free Worldwide Shipping</span>
     <span>✓ 100% Authentic Products</span>
     <span>◷ Easy 30-Day Returns</span>
-    <span>◇ 2-Year International Warranty</span>
-    <span class="currency">USD</span>
+    <span>◇ 2-Year Warranty</span>
+    <span>PKR</span>
   </div>
 
-  <header class="header" id="top">
-    <a class="logo" href="#home" aria-label="Alberto Clock home">
+  <header class="header">
+    <a class="logo" href="#home">
       <img src="logo.png" alt="Alberto Clock">
     </a>
 
-    <button class="menu-button" id="menu-button" aria-expanded="false" aria-label="Open navigation">☰</button>
+    <button id="menu-button" class="menu-button" type="button"
+      aria-label="Open menu" aria-expanded="false">☰</button>
 
-    <nav class="nav" id="main-nav" aria-label="Main navigation">
-      <a href="#home" data-route="home">Home</a>
-      <a href="#products" data-route="products">Products</a>
+    <nav id="main-nav" class="nav">
+      <a href="#home">Home</a>
+      <a href="#products">Products</a>
       <a href="#technology">Technology</a>
       <a href="#store-locator">Store Locator</a>
       <a href="#gallery">Gallery</a>
       <a href="#about">About Us</a>
       <a href="#contact">Contact Us</a>
-      <a href="#site-map">Site Map</a>
     </nav>
 
-    <div class="header-icons" aria-label="Store tools">
-      <button id="search-open" type="button" aria-label="Search products">⌕</button>
+    <div class="header-icons">
+      <button id="search-open" type="button" aria-label="Search">⌕</button>
       <button id="favorites-open" type="button" aria-label="Favorites">♡</button>
       <button id="cart-open" type="button" aria-label="Shopping bag">
-        ♧ <span class="cart-count" id="cart-count">0</span>
+        🛍 <span id="cart-count">0</span>
       </button>
     </div>
   </header>
 
   <main>
+    
     <div id="home-page">
       <section class="hero" id="home">
         <div class="hero-copy">
           <p class="eyebrow">CRAFTED FOR EXCELLENCE</p>
           <h1>TIMELESS ELEGANCE<br>ON YOUR WRIST</h1>
-          <p>Explore our curated collection of authentic luxury, vintage, smart, and sports watches designed to match every moment of your life.</p>
-          <button class="button" type="button" data-open-products>SHOP NOW <span>→</span></button>
+          <p>Explore our collection of luxury, vintage, smart and sports watches.</p>
+          <a class="button" href="#collections">SHOP NOW →</a>
         </div>
+
         <div class="hero-image">
-          <img src="banner.png" alt="Luxury watch collection">
+          <img src="banner.png" alt="Alberto Clock watch collection">
         </div>
       </section>
 
-      <section class="trust-row" aria-label="Store highlights">
+      <section class="trust-row">
         <article><b>♟</b><strong>250K+</strong><small>Trusted Customers</small></article>
         <article><b>◇</b><strong>100%</strong><small>Original Products</small></article>
         <article><b>☆</b><strong>4.9/5</strong><small>Average Rating</small></article>
@@ -68,161 +68,476 @@
       </section>
 
       <section class="benefit-row">
-        <span>◉ &nbsp; Free Worldwide Shipping <small>On all orders</small></span>
-        <span>♙ &nbsp; Secure Payments <small>Your data is safe</small></span>
-        <span>⚙ &nbsp; 100% Authentic <small>Guaranteed original</small></span>
-        <span>▣ &nbsp; Easy 30-Day Returns <small>Hassle-free process</small></span>
+        <span>Free Worldwide Shipping<small>On all orders</small></span>
+        <span>Secure Payments<small>Your data is safe</small></span>
+        <span>100% Authentic<small>Guaranteed original</small></span>
+        <span>Easy 30-Day Returns<small>Hassle-free process</small></span>
       </section>
 
-      <section class="collections section" id="collections">
-        <div class="section-title centered-title">
-          <p class="collection">EXPLORE OUR COLLECTIONS</p>
+      <section class="section" id="collections">
+        <div class="section-title">
+          <p class="eyebrow">EXPLORE OUR COLLECTIONS</p>
           <h2>Collections. Find your timepiece.</h2>
           <p>Choose a collection to explore its brands.</p>
         </div>
-        <div class="collection-grid" id="collection-grid"></div>
+
+        <div class="collection-grid">
+          <a class="collection-card" href="#brands-luxury">
+            <img src="luxury.png" alt="Luxury Collection">
+            <h3>Luxury Collection</h3>
+            <small>EXPLORE BRANDS ↓</small>
+          </a>
+
+          <a class="collection-card" href="#brands-vintage">
+            <img src="vintage.png" alt="Vintage Collection">
+            <h3>Vintage Collection</h3>
+            <small>EXPLORE BRANDS ↓</small>
+          </a>
+
+          <a class="collection-card" href="#brands-smart">
+            <img src="smart.png" alt="Smart Collection">
+            <h3>Smart Collection</h3>
+            <small>EXPLORE BRANDS ↓</small>
+          </a>
+        </div>
       </section>
 
-      <section class="section pale-section" id="collection-brands" hidden>
-        <div class="section-title centered-title">
-          <p class="collection" id="active-collection-label"></p>
-          <h2 id="active-collection-title"></h2>
-          <p>Select one of the four brands in this collection.</p>
+      <section class="section brands-section" id="collection-brands">
+        <div class="section-title">
+          <p class="eyebrow">OUR WATCH BRANDS</p>
+          <h2>Explore Our Brands</h2>
         </div>
-        <div class="brand-grid" id="brand-grid"></div>
-      </section>
 
-      <section class="section" id="brand-products" hidden>
-        <div class="section-title centered-title">
-          <p class="collection" id="active-brand-label"></p>
-          <h2 id="active-brand-title"></h2>
-          <p>Select a watch to see its details.</p>
-        </div>
-        <div class="product-grid" id="home-product-grid"></div>
+        <section class="brand-group" id="brands-luxury">
+          <div class="section-title">
+            <p class="eyebrow">LUXURY COLLECTION</p>
+            <h2>Luxury Brands</h2>
+          </div>
+
+          <div class="brand-grid">
+            <a class="brand-card" href="#products/luxury/rolex">
+              <strong>Rolex</strong><small>VIEW 15 WATCHES →</small>
+            </a>
+            <a class="brand-card" href="#products/luxury/omega">
+              <strong>Omega</strong><small>VIEW 15 WATCHES →</small>
+            </a>
+            <a class="brand-card" href="#products/luxury/cartier">
+              <strong>Cartier</strong><small>VIEW 15 WATCHES →</small>
+            </a>
+            <a class="brand-card" href="#products/luxury/tag-heuer">
+              <strong>Tag Heuer</strong><small>VIEW 15 WATCHES →</small>
+            </a>
+          </div>
+        </section>
+
+        <section class="brand-group" id="brands-vintage">
+          <div class="section-title">
+            <p class="eyebrow">VINTAGE COLLECTION</p>
+            <h2>Vintage Brands</h2>
+          </div>
+
+          <div class="brand-grid">
+            <a class="brand-card" href="#products/vintage/seiko">
+              <strong>Seiko</strong><small>VIEW 15 WATCHES →</small>
+            </a>
+            <a class="brand-card" href="#products/vintage/tissot">
+              <strong>Tissot</strong><small>VIEW 15 WATCHES →</small>
+            </a>
+            <a class="brand-card" href="#products/vintage/longines">
+              <strong>Longines</strong><small>VIEW 15 WATCHES →</small>
+            </a>
+            <a class="brand-card" href="#products/vintage/rado">
+              <strong>Rado</strong><small>VIEW 15 WATCHES →</small>
+            </a>
+          </div>
+        </section>
+
+        <section class="brand-group" id="brands-smart">
+          <div class="section-title">
+            <p class="eyebrow">SMART COLLECTION</p>
+            <h2>Smart Brands</h2>
+          </div>
+
+          <div class="brand-grid">
+            <a class="brand-card" href="#products/smart/samsung">
+              <strong>Samsung Watch</strong><small>VIEW 15 WATCHES →</small>
+            </a>
+            <a class="brand-card" href="#products/smart/garmin">
+              <strong>Garmin Watch</strong><small>VIEW 15 WATCHES →</small>
+            </a>
+            <a class="brand-card" href="#products/smart/apple-watch">
+              <strong>Apple Watch</strong><small>VIEW 15 WATCHES →</small>
+            </a>
+            <a class="brand-card" href="#products/smart/huawei">
+              <strong>Huawei Watch</strong><small>VIEW 15 WATCHES →</small>
+            </a>
+          </div>
+        </section>
       </section>
 
       <section class="story" id="technology">
-        <div class="story-image" id="gallery"><span>ADD YOUR STORY IMAGE</span></div>
+        <div class="story-image">
+          <img src="images/story.jpg" alt="technology">
+        </div>
+
         <div class="story-copy" id="about">
           <p class="eyebrow">OUR STORY</p>
-          <h2>[A story worth sharing.]</h2>
-          <p>Write a short introduction to your business, its history, and what makes your collections special.</p>
-          <button class="button" type="button" data-open-products>DISCOVER OUR COLLECTION <span>→</span></button>
+          <h2>A story worth sharing.</h2>
+          <p>Welcome to Alberto Clock. Explore our selection of watches, from classic designs to modern timepieces.</p>
+          <a href="#products" class="button">EXPLORE WATCHES →</a>
+        </div>
+      </section>
+
+      <section class="section" id="gallery">
+        <div class="section-title">
+          <p class="eyebrow">OUR GALLERY</p>
+          <h2>Watch Gallery</h2>
+        </div>
+        <div class="collection-grid">
+          <img class="gallery-image" src="luxury.png" alt="Luxury watches">
+          <img class="gallery-image" src="vintage.png" alt="Vintage watches">
+          <img class="gallery-image" src="smart.png" alt="Smart watches">
         </div>
       </section>
     </div>
 
     <section class="section products-page" id="products-page" hidden>
-      <div class="section-title centered-title">
-        <p class="collection">THE WATCH EDIT</p>
-        <h2>Shop all watches</h2>
-        <p>Browse products from all collections and brands.</p>
+      <a class="back-home" href="#home">← Back to Home</a>
+
+      <div class="section-title">
+        <p class="eyebrow" id="products-label">THE WATCH EDIT</p>
+        <h2 id="products-title">Shop All Watches</h2>
+        <p>Select a watch to view its details.</p>
       </div>
-      <div class="product-grid" id="all-product-grid"></div>
+
+      <!-- ROLEX: 15 PRODUCTS -->
+      <div class="product-grid" data-group="luxury/rolex">
+        <button class="product" data-name="Rolex Watch 1"><img src="images/luxury/rolex-01.jpg" alt="Rolex 1" loading="lazy"><strong>Rolex Watch 1</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Rolex Watch 2"><img src="images/luxury/rolex-02.jpg" alt="Rolex 2" loading="lazy"><strong>Rolex Watch 2</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Rolex Watch 3"><img src="images/luxury/rolex-03.jpg" alt="Rolex 3" loading="lazy"><strong>Rolex Watch 3</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Rolex Watch 4"><img src="images/luxury/rolex-04.jpg" alt="Rolex 4" loading="lazy"><strong>Rolex Watch 4</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Rolex Watch 5"><img src="images/luxury/rolex-05.jpg" alt="Rolex 5" loading="lazy"><strong>Rolex Watch 5</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Rolex Watch 6"><img src="images/luxury/rolex-06.jpg" alt="Rolex 6" loading="lazy"><strong>Rolex Watch 6</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Rolex Watch 7"><img src="images/luxury/rolex-07.jpg" alt="Rolex 7" loading="lazy"><strong>Rolex Watch 7</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Rolex Watch 8"><img src="images/luxury/rolex-08.jpg" alt="Rolex 8" loading="lazy"><strong>Rolex Watch 8</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Rolex Watch 9"><img src="images/luxury/rolex-09.jpg" alt="Rolex 9" loading="lazy"><strong>Rolex Watch 9</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Rolex Watch 10"><img src="images/luxury/rolex-10.jpg" alt="Rolex 10" loading="lazy"><strong>Rolex Watch 10</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Rolex Watch 11"><img src="images/luxury/rolex-11.jpg" alt="Rolex 11" loading="lazy"><strong>Rolex Watch 11</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Rolex Watch 12"><img src="images/luxury/rolex-12.jpg" alt="Rolex 12" loading="lazy"><strong>Rolex Watch 12</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Rolex Watch 13"><img src="images/luxury/rolex-13.jpg" alt="Rolex 13" loading="lazy"><strong>Rolex Watch 13</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Rolex Watch 14"><img src="images/luxury/rolex-14.jpg" alt="Rolex 14" loading="lazy"><strong>Rolex Watch 14</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Rolex Watch 15"><img src="images/luxury/rolex-15.jpg" alt="Rolex 15" loading="lazy"><strong>Rolex Watch 15</strong><small>PKR 0</small></button>
+      </div>
+
+      <!-- OMEGA: 15 PRODUCTS -->
+      <div class="product-grid" data-group="luxury/omega">
+        <button class="product" data-name="Omega Watch 1"><img src="images/luxury/omega-01.jpg" alt="Omega 1" loading="lazy"><strong>Omega Watch 1</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Omega Watch 2"><img src="images/luxury/omega-02.jpg" alt="Omega 2" loading="lazy"><strong>Omega Watch 2</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Omega Watch 3"><img src="images/luxury/omega-03.jpg" alt="Omega 3" loading="lazy"><strong>Omega Watch 3</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Omega Watch 4"><img src="images/luxury/omega-04.jpg" alt="Omega 4" loading="lazy"><strong>Omega Watch 4</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Omega Watch 5"><img src="images/luxury/omega-05.jpg" alt="Omega 5" loading="lazy"><strong>Omega Watch 5</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Omega Watch 6"><img src="images/luxury/omega-06.jpg" alt="Omega 6" loading="lazy"><strong>Omega Watch 6</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Omega Watch 7"><img src="images/luxury/omega-07.jpg" alt="Omega 7" loading="lazy"><strong>Omega Watch 7</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Omega Watch 8"><img src="images/luxury/omega-08.jpg" alt="Omega 8" loading="lazy"><strong>Omega Watch 8</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Omega Watch 9"><img src="images/luxury/omega-09.jpg" alt="Omega 9" loading="lazy"><strong>Omega Watch 9</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Omega Watch 10"><img src="images/luxury/omega-10.jpg" alt="Omega 10" loading="lazy"><strong>Omega Watch 10</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Omega Watch 11"><img src="images/luxury/omega-11.jpg" alt="Omega 11" loading="lazy"><strong>Omega Watch 11</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Omega Watch 12"><img src="images/luxury/omega-12.jpg" alt="Omega 12" loading="lazy"><strong>Omega Watch 12</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Omega Watch 13"><img src="images/luxury/omega-13.jpg" alt="Omega 13" loading="lazy"><strong>Omega Watch 13</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Omega Watch 14"><img src="images/luxury/omega-14.jpg" alt="Omega 14" loading="lazy"><strong>Omega Watch 14</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Omega Watch 15"><img src="images/luxury/omega-15.jpg" alt="Omega 15" loading="lazy"><strong>Omega Watch 15</strong><small>PKR 0</small></button>
+      </div>
+
+      <!-- CARTIER: 15 PRODUCTS -->
+      <div class="product-grid" data-group="luxury/cartier">
+        <button class="product" data-name="Cartier Watch 1"><img src="images/luxury/cartier-01.jpg" alt="Cartier 1" loading="lazy"><strong>Cartier Watch 1</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Cartier Watch 2"><img src="images/luxury/cartier-02.jpg" alt="Cartier 2" loading="lazy"><strong>Cartier Watch 2</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Cartier Watch 3"><img src="images/luxury/cartier-03.jpg" alt="Cartier 3" loading="lazy"><strong>Cartier Watch 3</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Cartier Watch 4"><img src="images/luxury/cartier-04.jpg" alt="Cartier 4" loading="lazy"><strong>Cartier Watch 4</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Cartier Watch 5"><img src="images/luxury/cartier-05.jpg" alt="Cartier 5" loading="lazy"><strong>Cartier Watch 5</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Cartier Watch 6"><img src="images/luxury/cartier-06.jpg" alt="Cartier 6" loading="lazy"><strong>Cartier Watch 6</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Cartier Watch 7"><img src="images/luxury/cartier-07.jpg" alt="Cartier 7" loading="lazy"><strong>Cartier Watch 7</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Cartier Watch 8"><img src="images/luxury/cartier-08.jpg" alt="Cartier 8" loading="lazy"><strong>Cartier Watch 8</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Cartier Watch 9"><img src="images/luxury/cartier-09.jpg" alt="Cartier 9" loading="lazy"><strong>Cartier Watch 9</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Cartier Watch 10"><img src="images/luxury/cartier-10.jpg" alt="Cartier 10" loading="lazy"><strong>Cartier Watch 10</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Cartier Watch 11"><img src="images/luxury/cartier-11.jpg" alt="Cartier 11" loading="lazy"><strong>Cartier Watch 11</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Cartier Watch 12"><img src="images/luxury/cartier-12.jpg" alt="Cartier 12" loading="lazy"><strong>Cartier Watch 12</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Cartier Watch 13"><img src="images/luxury/cartier-13.jpg" alt="Cartier 13" loading="lazy"><strong>Cartier Watch 13</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Cartier Watch 14"><img src="images/luxury/cartier-14.jpg" alt="Cartier 14" loading="lazy"><strong>Cartier Watch 14</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Cartier Watch 15"><img src="images/luxury/cartier-15.jpg" alt="Cartier 15" loading="lazy"><strong>Cartier Watch 15</strong><small>PKR 0</small></button>
+      </div>
+
+      <!-- TAG HEUER: 15 PRODUCTS -->
+      <div class="product-grid" data-group="luxury/tag-heuer">
+        <button class="product" data-name="Tag Heuer Watch 1"><img src="images/luxury/tag-heuer-01.jpg" alt="Tag Heuer 1" loading="lazy"><strong>Tag Heuer Watch 1</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Tag Heuer Watch 2"><img src="images/luxury/tag-heuer-02.jpg" alt="Tag Heuer 2" loading="lazy"><strong>Tag Heuer Watch 2</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Tag Heuer Watch 3"><img src="images/luxury/tag-heuer-03.jpg" alt="Tag Heuer 3" loading="lazy"><strong>Tag Heuer Watch 3</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Tag Heuer Watch 4"><img src="images/luxury/tag-heuer-04.jpg" alt="Tag Heuer 4" loading="lazy"><strong>Tag Heuer Watch 4</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Tag Heuer Watch 5"><img src="images/luxury/tag-heuer-05.jpg" alt="Tag Heuer 5" loading="lazy"><strong>Tag Heuer Watch 5</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Tag Heuer Watch 6"><img src="images/luxury/tag-heuer-06.jpg" alt="Tag Heuer 6" loading="lazy"><strong>Tag Heuer Watch 6</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Tag Heuer Watch 7"><img src="images/luxury/tag-heuer-07.jpg" alt="Tag Heuer 7" loading="lazy"><strong>Tag Heuer Watch 7</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Tag Heuer Watch 8"><img src="images/luxury/tag-heuer-08.jpg" alt="Tag Heuer 8" loading="lazy"><strong>Tag Heuer Watch 8</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Tag Heuer Watch 9"><img src="images/luxury/tag-heuer-09.jpg" alt="Tag Heuer 9" loading="lazy"><strong>Tag Heuer Watch 9</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Tag Heuer Watch 10"><img src="images/luxury/tag-heuer-10.jpg" alt="Tag Heuer 10" loading="lazy"><strong>Tag Heuer Watch 10</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Tag Heuer Watch 11"><img src="images/luxury/tag-heuer-11.jpg" alt="Tag Heuer 11" loading="lazy"><strong>Tag Heuer Watch 11</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Tag Heuer Watch 12"><img src="images/luxury/tag-heuer-12.jpg" alt="Tag Heuer 12" loading="lazy"><strong>Tag Heuer Watch 12</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Tag Heuer Watch 13"><img src="images/luxury/tag-heuer-13.jpg" alt="Tag Heuer 13" loading="lazy"><strong>Tag Heuer Watch 13</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Tag Heuer Watch 14"><img src="images/luxury/tag-heuer-14.jpg" alt="Tag Heuer 14" loading="lazy"><strong>Tag Heuer Watch 14</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Tag Heuer Watch 15"><img src="images/luxury/tag-heuer-15.jpg" alt="Tag Heuer 15" loading="lazy"><strong>Tag Heuer Watch 15</strong><small>PKR 0</small></button>
+      </div>
+
+      <!-- SEIKO: 15 PRODUCTS -->
+      <div class="product-grid" data-group="vintage/seiko">
+        <button class="product" data-name="Seiko Watch 1"><img src="images/vintage/seiko-01.jpg" alt="Seiko 1" loading="lazy"><strong>Seiko Watch 1</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Seiko Watch 2"><img src="images/vintage/seiko-02.jpg" alt="Seiko 2" loading="lazy"><strong>Seiko Watch 2</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Seiko Watch 3"><img src="images/vintage/seiko-03.jpg" alt="Seiko 3" loading="lazy"><strong>Seiko Watch 3</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Seiko Watch 4"><img src="images/vintage/seiko-04.jpg" alt="Seiko 4" loading="lazy"><strong>Seiko Watch 4</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Seiko Watch 5"><img src="images/vintage/seiko-05.jpg" alt="Seiko 5" loading="lazy"><strong>Seiko Watch 5</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Seiko Watch 6"><img src="images/vintage/seiko-06.jpg" alt="Seiko 6" loading="lazy"><strong>Seiko Watch 6</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Seiko Watch 7"><img src="images/vintage/seiko-07.jpg" alt="Seiko 7" loading="lazy"><strong>Seiko Watch 7</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Seiko Watch 8"><img src="images/vintage/seiko-08.jpg" alt="Seiko 8" loading="lazy"><strong>Seiko Watch 8</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Seiko Watch 9"><img src="images/vintage/seiko-09.jpg" alt="Seiko 9" loading="lazy"><strong>Seiko Watch 9</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Seiko Watch 10"><img src="images/vintage/seiko-10.jpg" alt="Seiko 10" loading="lazy"><strong>Seiko Watch 10</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Seiko Watch 11"><img src="images/vintage/seiko-11.jpg" alt="Seiko 11" loading="lazy"><strong>Seiko Watch 11</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Seiko Watch 12"><img src="images/vintage/seiko-12.jpg" alt="Seiko 12" loading="lazy"><strong>Seiko Watch 12</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Seiko Watch 13"><img src="images/vintage/seiko-13.jpg" alt="Seiko 13" loading="lazy"><strong>Seiko Watch 13</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Seiko Watch 14"><img src="images/vintage/seiko-14.jpg" alt="Seiko 14" loading="lazy"><strong>Seiko Watch 14</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Seiko Watch 15"><img src="images/vintage/seiko-15.jpg" alt="Seiko 15" loading="lazy"><strong>Seiko Watch 15</strong><small>PKR 0</small></button>
+      </div>
+
+      <!-- TISSOT: 15 PRODUCTS -->
+      <div class="product-grid" data-group="vintage/tissot">
+        <button class="product" data-name="Tissot Watch 1"><img src="images/vintage/tissot-01.jpg" alt="Tissot 1" loading="lazy"><strong>Tissot Watch 1</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Tissot Watch 2"><img src="images/vintage/tissot-02.jpg" alt="Tissot 2" loading="lazy"><strong>Tissot Watch 2</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Tissot Watch 3"><img src="images/vintage/tissot-03.jpg" alt="Tissot 3" loading="lazy"><strong>Tissot Watch 3</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Tissot Watch 4"><img src="images/vintage/tissot-04.jpg" alt="Tissot 4" loading="lazy"><strong>Tissot Watch 4</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Tissot Watch 5"><img src="images/vintage/tissot-05.jpg" alt="Tissot 5" loading="lazy"><strong>Tissot Watch 5</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Tissot Watch 6"><img src="images/vintage/tissot-06.jpg" alt="Tissot 6" loading="lazy"><strong>Tissot Watch 6</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Tissot Watch 7"><img src="images/vintage/tissot-07.jpg" alt="Tissot 7" loading="lazy"><strong>Tissot Watch 7</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Tissot Watch 8"><img src="images/vintage/tissot-08.jpg" alt="Tissot 8" loading="lazy"><strong>Tissot Watch 8</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Tissot Watch 9"><img src="images/vintage/tissot-09.jpg" alt="Tissot 9" loading="lazy"><strong>Tissot Watch 9</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Tissot Watch 10"><img src="images/vintage/tissot-10.jpg" alt="Tissot 10" loading="lazy"><strong>Tissot Watch 10</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Tissot Watch 11"><img src="images/vintage/tissot-11.jpg" alt="Tissot 11" loading="lazy"><strong>Tissot Watch 11</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Tissot Watch 12"><img src="images/vintage/tissot-12.jpg" alt="Tissot 12" loading="lazy"><strong>Tissot Watch 12</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Tissot Watch 13"><img src="images/vintage/tissot-13.jpg" alt="Tissot 13" loading="lazy"><strong>Tissot Watch 13</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Tissot Watch 14"><img src="images/vintage/tissot-14.jpg" alt="Tissot 14" loading="lazy"><strong>Tissot Watch 14</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Tissot Watch 15"><img src="images/vintage/tissot-15.jpg" alt="Tissot 15" loading="lazy"><strong>Tissot Watch 15</strong><small>PKR 0</small></button>
+      </div>
+
+      <!-- LONGINES: 15 PRODUCTS -->
+      <div class="product-grid" data-group="vintage/longines">
+        <button class="product" data-name="Longines Watch 1"><img src="images/vintage/longines-01.jpg" alt="Longines 1" loading="lazy"><strong>Longines Watch 1</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Longines Watch 2"><img src="images/vintage/longines-02.jpg" alt="Longines 2" loading="lazy"><strong>Longines Watch 2</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Longines Watch 3"><img src="images/vintage/longines-03.jpg" alt="Longines 3" loading="lazy"><strong>Longines Watch 3</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Longines Watch 4"><img src="images/vintage/longines-04.jpg" alt="Longines 4" loading="lazy"><strong>Longines Watch 4</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Longines Watch 5"><img src="images/vintage/longines-05.jpg" alt="Longines 5" loading="lazy"><strong>Longines Watch 5</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Longines Watch 6"><img src="images/vintage/longines-06.jpg" alt="Longines 6" loading="lazy"><strong>Longines Watch 6</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Longines Watch 7"><img src="images/vintage/longines-07.jpg" alt="Longines 7" loading="lazy"><strong>Longines Watch 7</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Longines Watch 8"><img src="images/vintage/longines-08.jpg" alt="Longines 8" loading="lazy"><strong>Longines Watch 8</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Longines Watch 9"><img src="images/vintage/longines-09.jpg" alt="Longines 9" loading="lazy"><strong>Longines Watch 9</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Longines Watch 10"><img src="images/vintage/longines-10.jpg" alt="Longines 10" loading="lazy"><strong>Longines Watch 10</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Longines Watch 11"><img src="images/vintage/longines-11.jpg" alt="Longines 11" loading="lazy"><strong>Longines Watch 11</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Longines Watch 12"><img src="images/vintage/longines-12.jpg" alt="Longines 12" loading="lazy"><strong>Longines Watch 12</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Longines Watch 13"><img src="images/vintage/longines-13.jpg" alt="Longines 13" loading="lazy"><strong>Longines Watch 13</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Longines Watch 14"><img src="images/vintage/longines-14.jpg" alt="Longines 14" loading="lazy"><strong>Longines Watch 14</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Longines Watch 15"><img src="images/vintage/longines-15.jpg" alt="Longines 15" loading="lazy"><strong>Longines Watch 15</strong><small>PKR 0</small></button>
+      </div>
+
+      <!-- RADO: 15 PRODUCTS -->
+      <div class="product-grid" data-group="vintage/rado">
+        <button class="product" data-name="Rado Watch 1"><img src="images/vintage/rado-01.jpg" alt="Rado 1" loading="lazy"><strong>Rado Watch 1</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Rado Watch 2"><img src="images/vintage/rado-02.jpg" alt="Rado 2" loading="lazy"><strong>Rado Watch 2</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Rado Watch 3"><img src="images/vintage/rado-03.jpg" alt="Rado 3" loading="lazy"><strong>Rado Watch 3</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Rado Watch 4"><img src="images/vintage/rado-04.jpg" alt="Rado 4" loading="lazy"><strong>Rado Watch 4</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Rado Watch 5"><img src="images/vintage/rado-05.jpg" alt="Rado 5" loading="lazy"><strong>Rado Watch 5</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Rado Watch 6"><img src="images/vintage/rado-06.jpg" alt="Rado 6" loading="lazy"><strong>Rado Watch 6</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Rado Watch 7"><img src="images/vintage/rado-07.jpg" alt="Rado 7" loading="lazy"><strong>Rado Watch 7</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Rado Watch 8"><img src="images/vintage/rado-08.jpg" alt="Rado 8" loading="lazy"><strong>Rado Watch 8</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Rado Watch 9"><img src="images/vintage/rado-09.jpg" alt="Rado 9" loading="lazy"><strong>Rado Watch 9</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Rado Watch 10"><img src="images/vintage/rado-10.jpg" alt="Rado 10" loading="lazy"><strong>Rado Watch 10</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Rado Watch 11"><img src="images/vintage/rado-11.jpg" alt="Rado 11" loading="lazy"><strong>Rado Watch 11</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Rado Watch 12"><img src="images/vintage/rado-12.jpg" alt="Rado 12" loading="lazy"><strong>Rado Watch 12</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Rado Watch 13"><img src="images/vintage/rado-13.jpg" alt="Rado 13" loading="lazy"><strong>Rado Watch 13</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Rado Watch 14"><img src="images/vintage/rado-14.jpg" alt="Rado 14" loading="lazy"><strong>Rado Watch 14</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Rado Watch 15"><img src="images/vintage/rado-15.jpg" alt="Rado 15" loading="lazy"><strong>Rado Watch 15</strong><small>PKR 0</small></button>
+      </div>
+
+      <!-- CASIO: 15 PRODUCTS -->
+      <div class="product-grid" data-group="smart/samsung">
+        <button class="product" data-name="Samsung Watch 1"><img src="SAMS smart 1.png" alt="Samsung 1" loading="lazy"><strong>Samsung Watch 1</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Samsung Watch 2"><img src="SAMS smart 2.png" alt="Samsung 2" loading="lazy"><strong>Samsung Watch 2</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Samsung Watch 3"><img src="SAMS smart 3.png" alt="Samsung 3" loading="lazy"><strong>Samsung Watch 3</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Samsung Watch 4"><img src="SAMS smart 4.png" alt="Samsung 4" loading="lazy"><strong>Samsung Watch 4</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Samsung Watch 5"><img src="SAMS smart 5.png" alt="Samsung 5" loading="lazy"><strong>Samsung Watch 5</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Samsung Watch 6"><img src="SAMS smart 6.png" alt="Samsung 6" loading="lazy"><strong>Samsung Watch 6</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Samsung Watch 7"><img src="SAMS smart 7.png" alt="Samsung 7" loading="lazy"><strong>Samsung Watch 7</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Samsung Watch 8"><img src="SAMS smart 8.png" alt="Samsung 8" loading="lazy"><strong>Samsung Watch 8</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Samsung Watch 9"><img src="SAMS smart 9.png" alt="Samsung 9" loading="lazy"><strong>Samsung Watch 9</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Samsung Watch 10"><img src="SAMS smart 10.png" alt="Samsung 10" loading="lazy"><strong>Samsung Watch 10</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Samsung Watch 11"><img src="SAMS smart 11.png" alt="Samsung 11" loading="lazy"><strong>Samsung Watch 11</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Samsung Watch 12"><img src="SAMS smart 12.png" alt="Samsung 12" loading="lazy"><strong>Samsung Watch 12</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Samsung Watch 13"><img src="SAMS smart 13.png" alt="Samsung 13" loading="lazy"><strong>Samsung Watch 13</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Samsung Watch 14"><img src="SAMS smart 14.png" alt="Samsung 14" loading="lazy"><strong>Samsung Watch 14</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Samsung Watch 15"><img src="SAMS smart 15.png" alt="Samsung 15" loading="lazy"><strong>Samsung Watch_15</strong><small>PKR_0</small></button>
+      </div>
+
+      <!-- GARMIN: 15 PRODUCTS -->
+      <div class="product-grid" data-group="smart/garmin">
+        <button class="product" data-name="Garmin Watch 1"><img src="GARMIN SMART (1).jpg" alt="Garmin 1" loading="lazy"><strong>Garmin Watch 1</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Garmin Watch 2"><img src="GARMIN SMART (2).jpg" alt="Garmin 2" loading="lazy"><strong>Garmin Watch 2</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Garmin Watch 3"><img src="GARMIN SMART (3).jpg" alt="Garmin 3" loading="lazy"><strong>Garmin Watch 3</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Garmin Watch 4"><img src="GARMIN SMART (4).jpg" alt="Garmin 4" loading="lazy"><strong>Garmin Watch 4</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Garmin Watch 5"><img src="GARMIN SMART (5).jpg" alt="Garmin 5" loading="lazy"><strong>Garmin Watch 5</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Garmin Watch 6"><img src="GARMIN SMART (6).jpg" alt="Garmin 6" loading="lazy"><strong>Garmin Watch 6</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Garmin Watch 7"><img src="GARMIN SMART (7).jpg" alt="Garmin 7" loading="lazy"><strong>Garmin Watch 7</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Garmin Watch 8"><img src="GARMIN SMART (8).jpg" alt="Garmin 8" loading="lazy"><strong>Garmin Watch 8</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Garmin Watch 9"><img src="GARMIN SMART (9).jpg" alt="Garmin 9" loading="lazy"><strong>Garmin Watch 9</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Garmin Watch 10"><img src="GARMIN SMART (10).jpg" alt="Garmin 10" loading="lazy"><strong>Garmin Watch 10</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Garmin Watch 11"><img src="GARMIN SMART (11).jpg" alt="Garmin 11" loading="lazy"><strong>Garmin Watch 11</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Garmin Watch 12"><img src="GARMIN SMART (12).jpg" alt="Garmin 12" loading="lazy"><strong>Garmin Watch 12</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Garmin Watch 13"><img src="GARMIN SMART (13).jpg" alt="Garmin 13" loading="lazy"><strong>Garmin Watch 13</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Garmin Watch 14"><img src="GARMIN SMART (14).jpg" alt="Garmin 14" loading="lazy"><strong>Garmin Watch 14</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Garmin Watch 15"><img src="GARMIN SMART (15).jpg" alt="Garmin 15" loading="lazy"><strong>Garmin Watch 15</strong><small>PKR 0</small></button>
+      </div>
+
+      <!-- APPLE WATCH: 15 PRODUCTS -->
+      <div class="product-grid" data-group="smart/apple-watch">
+        <button class="product" data-name="Apple Watch 1"><img src="APPLE SMART 1 (1).jpg" alt="Apple Watch 1" loading="lazy"><strong>Apple Watch 1</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Apple Watch 2"><img src="APPLE SMART 1 (2).jpg" alt="Apple Watch 2" loading="lazy"><strong>Apple Watch 2</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Apple Watch 3"><img src="APPLE SMART 1 (3).jpg" alt="Apple Watch 3" loading="lazy"><strong>Apple Watch 3</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Apple Watch 4"><img src="APPLE SMART 1 (4).jpg" alt="Apple Watch 4" loading="lazy"><strong>Apple Watch 4</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Apple Watch 5"><img src="APPLE SMART 1 (5).jpg" alt="Apple Watch 5" loading="lazy"><strong>Apple Watch 5</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Apple Watch 6"><img src="APPLE SMART 1 (6).jpg" alt="Apple Watch 6" loading="lazy"><strong>Apple Watch 6</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Apple Watch 7"><img src="APPLE SMART 1 (7).jpg" alt="Apple Watch 7" loading="lazy"><strong>Apple Watch 7</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Apple Watch 8"><img src="APPLE SMART 1 (8).jpg" alt="Apple Watch 8" loading="lazy"><strong>Apple Watch 8</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Apple Watch 9"><img src="APPLE SMART 1 (9).jpg" alt="Apple Watch 9" loading="lazy"><strong>Apple Watch 9</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Apple Watch 10"><img src="APPLE SMART 1 (10).jpg" alt="Apple Watch 10" loading="lazy"><strong>Apple Watch 10</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Apple Watch 11"><img src="APPLE SMART 1 (11).jpg" alt="Apple Watch 11" loading="lazy"><strong>Apple Watch 11</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Apple Watch 12"><img src="APPLE SMART 1 (12).jpg" alt="Apple Watch 12" loading="lazy"><strong>Apple Watch 12</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Apple Watch 13"><img src="APPLE SMART 1 (13).jpg" alt="Apple Watch 13" loading="lazy"><strong>Apple Watch 13</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Apple Watch 14"><img src="APPLE SMART 1 (14).jpg" alt="Apple Watch 14" loading="lazy"><strong>Apple Watch 14</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Apple Watch 15"><img src="APPLE SMART 1 (15).jpg" alt="Apple Watch 15" loading="lazy"><strong>Apple Watch 15</strong><small>PKR 0</small></button>
+      </div>
+
+      <!-- h: 15 PRODUCTS -->
+      <div class="product-grid" data-group="smart/huawei">
+        <button class="product" data-name="Huawei Watch 1"><img src="HUAWEI SMART  (1).jpg" alt="h 1" loading="lazy"><strong>h Watch 1</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Huawei Watch 2"><img src="HUAWEI SMART  (2).jpg" alt="h 2" loading="lazy"><strong>h Watch 2</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Huawei Watch 3"><img src="HUAWEI SMART  (3).jpg" alt="h 3" loading="lazy"><strong>h Watch 3</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Huawei Watch 4"><img src="HUAWEI SMART  (4).jpg" alt="h 4" loading="lazy"><strong>h Watch 4</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Huawei Watch 5"><img src="HUAWEI SMART  (5).jpg" alt="h 5" loading="lazy"><strong>h Watch 5</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Huawei Watch 6"><img src="HUAWEI SMART  (6).jpg" alt="h 6" loading="lazy"><strong>h Watch 6</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Huawei Watch 7"><img src="HUAWEI SMART  (7).jpg" alt="h 7" loading="lazy"><strong>h Watch 7</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Huawei Watch 8"><img src="HUAWEI SMART  (8).jpg" alt="h 8" loading="lazy"><strong>h Watch 8</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Huawei Watch 9"><img src="HUAWEI SMART  (9).jpg" alt="h 9" loading="lazy"><strong>h Watch 9</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Huawei Watch 10"><img src="HUAWEI SMART  (10).jpg" alt="h 10" loading="lazy"><strong>h Watch 10</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Huawei Watch 11"><img src="HUAWEI SMART  (11).jpg" alt="h 11" loading="lazy"><strong>h Watch 11</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Huawei Watch 12"><img src="HUAWEI SMART  (12).jpg" alt="h 12" loading="lazy"><strong>h Watch 12</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Huawei Watch 13"><img src="HUAWEI SMART  (13).jpg" alt="h 13" loading="lazy"><strong>h Watch 13</strong><small>PKR 0</small></button>
+        <button class="product" data-name="Huawei Watch 14"><img src="HUAWEI SMART  (14).jpg" alt="h 14" loading="lazy"><strong>h Watch_14</strong><small>PKR_0</small></button>
+        <button class="product" data-name="Huawei Watch 15"><img src="HUAWEI SMART  (15).jpg" alt="h 15" loading="lazy"><strong>h Watch_15</strong><small>PKR_0</small></button>
+      </div>
+
+      <div class="bottom-back">
+        <a class="back-home" href="#home">← Back to Home</a>
+      </div>
     </section>
   </main>
 
+  <!-- FOOTER -->
   <footer class="footer">
-    <a class="logo footer-logo" href="#home">
-      <img src="logo.png" alt="Alberto Clock">
-    </a>
-    <nav aria-label="Footer navigation">
-      <a href="#home" data-route="home">Home</a>
-      <a href="#products" data-route="products">Products</a>
-      <a href="#technology">Technology</a>
-      <a href="#store-locator">Store Locator</a>
-      <a href="#gallery">Gallery</a>
+    <a class="logo" href="#home"><img src="logo.png" alt="Alberto Clock"></a>
+    <nav id="site-map">
+      <a href="#home">Home</a>
+      <a href="#products">Products</a>
+      <a href="#collections">Collections</a>
       <a href="#about">About Us</a>
       <a href="#contact">Contact Us</a>
-      <a href="#site-map">Site Map</a>
     </nav>
-    <div class="footer-info">
-      <span id="store-locator">Store Locator: Karachi, Pakistan</span>
-      <span id="contact">Contact: Add your phone or email here</span>
-      <span id="site-map">Site Map: Home · Products · Collections · Our Story</span>
-    </div>
-    <div class="footer-bottom">
-      <span>© 2026 Alberto Clock. All rights reserved.</span>
-      <span>Authentic watches, timeless style.</span>
-    </div>
+    <p id="store-locator">Store Locator · Karachi, Pakistan</p>
+    <p id="contact">Contact Us · Add your phone and email here</p>
+    <p>© 2026 Alberto Clock. All rights reserved.</p>
   </footer>
 
-  <div class="ticker">
-    <strong>ALBERTO CLOCK</strong><span id="clock"></span><span>Karachi</span>
-  </div>
-
-  <!-- Product details -->
-  <div class="modal-backdrop" id="product-modal" aria-hidden="true">
-    <section class="modal product-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-      <button class="modal-close" type="button" aria-label="Close">×</button>
-      <img class="modal-image" id="modal-image" src="" alt="">
-      <div class="modal-info">
-        <p class="eyebrow" id="modal-brand"></p>
-        <h2 id="modal-title"></h2>
-        <p class="modal-price" id="modal-price"></p>
-        <p id="modal-description"></p>
-        <dl class="product-details">
-          <div><dt>Model</dt><dd id="modal-model"></dd></div>
-          <div><dt>Movement</dt><dd id="modal-movement"></dd></div>
-          <div><dt>Material</dt><dd id="modal-material"></dd></div>
-          <div><dt>Warranty</dt><dd>2 years</dd></div>
-        </dl>
-        <button class="button" id="add-to-cart" type="button">ADD TO SHOPPING BAG <span>→</span></button>
+  <!-- PRODUCT POPUP -->
+  <dialog id="product-dialog">
+    <button class="close" type="button" aria-label="Close">×</button>
+    <div class="detail-layout">
+      <img id="detail-image" alt="">
+      <div>
+        <p class="eyebrow">WATCH DETAILS</p>
+        <h2 id="detail-name"></h2>
+        <p id="detail-price"></p>
+        <p id="detail-description"></p>
+        <p id="detail-material"></p>
+        <p id="detail-movement"></p>
+        <p id="detail-warranty"></p>
+        <button class="button" id="add-cart" type="button">ADD TO SHOPPING BAG →</button>
+        <button class="button secondary" id="save-favorite" type="button">♡ FAVORITE</button>
       </div>
-    </section>
-  </div>
+    </div>
+  </dialog>
 
-  <!-- Search -->
-  <div class="modal-backdrop" id="search-modal" aria-hidden="true">
-    <section class="modal small-modal" role="dialog" aria-modal="true" aria-labelledby="search-title">
-      <button class="modal-close" type="button" aria-label="Close">×</button>
-      <p class="eyebrow">FIND YOUR WATCH</p>
-      <h2 id="search-title">Search products</h2>
-      <input id="search-input" class="wide-input" type="search" placeholder="Search by watch or brand name">
-      <div class="search-results" id="search-results"></div>
-    </section>
-  </div>
+  <!-- SEARCH POPUP -->
+  <dialog id="search-dialog">
+    <button class="close" type="button" aria-label="Close">×</button>
+    <h2>Search Watches</h2>
+    <input id="search-input" type="search" placeholder="Search brand or watch">
+    <div id="search-results"></div>
+  </dialog>
 
-  <!-- Shopping bag -->
-  <div class="modal-backdrop" id="cart-modal" aria-hidden="true">
-    <section class="modal small-modal" role="dialog" aria-modal="true" aria-labelledby="cart-title">
-      <button class="modal-close" type="button" aria-label="Close">×</button>
-      <p class="eyebrow">YOUR SELECTION</p>
-      <h2 id="cart-title">Shopping bag</h2>
-      <div id="cart-items"></div>
-      <p class="cart-total" id="cart-total"></p>
-      <button class="button" id="checkout-open" type="button">CONTINUE TO ORDER <span>→</span></button>
-    </section>
-  </div>
+  <!-- FAVORITES POPUP -->
+  <dialog id="favorites-dialog">
+    <button class="close" type="button" aria-label="Close">×</button>
+    <h2>Favorites</h2>
+    <div id="favorites-list"></div>
+  </dialog>
 
-  <!-- Checkout form -->
-  <div class="modal-backdrop" id="order-modal" aria-hidden="true">
-    <section class="modal small-modal" role="dialog" aria-modal="true" aria-labelledby="order-title">
-      <button class="modal-close" type="button" aria-label="Close">×</button>
-      <p class="eyebrow">DEMO CHECKOUT</p>
-      <h2 id="order-title">Complete your order</h2>
-      <div id="order-summary" class="order-summary"></div>
-      <form id="order-form">
-        <label>Your name<input name="name" required placeholder="Enter your name"></label>
-        <label>Phone number<input name="phone" type="tel" required placeholder="Enter your phone number"></label>
-        <label>Email address<input name="email" type="email" placeholder="Enter your email"></label>
-        <label>Delivery address<textarea name="address" rows="3" required placeholder="Enter your complete address"></textarea></label>
-        <button class="button" type="submit">PLACE ORDER <span>→</span></button>
-      </form>
-      <p class="form-note">Demo only: order information appears on this page and is not sent to a server.</p>
-    </section>
-  </div>
+  <!-- CART POPUP -->
+  <dialog id="cart-dialog">
+    <button class="close" type="button" aria-label="Close">×</button>
+    <h2>Shopping Bag</h2>
+    <div id="cart-items"></div>
+    <p id="cart-total"></p>
+    <button class="button" id="checkout" type="button">CONTINUE TO ORDER →</button>
+  </dialog>
 
-  <!-- Confirmation -->
-  <div class="modal-backdrop" id="confirmation-modal" aria-hidden="true">
-    <section class="modal small-modal" role="dialog" aria-modal="true" aria-labelledby="confirmation-title">
-      <button class="modal-close" type="button" aria-label="Close">×</button>
-      <p class="eyebrow">ORDER DETAILS</p>
-      <h2 id="confirmation-title">Your order is ready</h2>
-      <div id="order-confirmation" class="order-summary"></div>
-      <button class="button" type="button" data-close-modal>DONE</button>
-    </section>
-  </div>
+  <!-- ORDER FORM -->
+  <dialog id="order-dialog">
+    <button class="close" type="button" aria-label="Close">×</button>
+    <h2>Complete Your Order</h2>
+    <div id="order-summary"></div>
+
+    <form id="order-form">
+      <label>Your Name
+        <input name="name" required placeholder="Enter your name">
+      </label>
+
+      <label>Phone Number
+        <input name="phone" type="tel" required placeholder="Enter phone number">
+      </label>
+
+      <label>Email
+        <input name="email" type="email" placeholder="Enter email">
+      </label>
+
+      <label>Delivery Address
+        <textarea name="address" required placeholder="Enter address"></textarea>
+      </label>
+
+      <button class="button" type="submit">CONFIRM ORDER →</button>
+    </form>
+
+    <p class="note">Demo checkout. Orders are displayed on this device only.</p>
+  </dialog>
+
+  <!-- CONFIRMATION -->
+  <dialog id="confirmation-dialog">
+    <button class="close" type="button" aria-label="Close">×</button>
+    <h2>Your Order Summary</h2>
+    <div id="confirmation"></div>
+    <button class="button close" type="button">DONE</button>
+  </dialog>
 
   <script src="script.js"></script>
 </body>
