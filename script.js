@@ -29,7 +29,13 @@ function navigate() {
   const path = (location.hash.slice(1) || "home").toLowerCase();
   const parts = path.split("/");
 
-  if (parts[0] === "products") {
+  const technologyPage = $("technology-page");
+  technologyPage.hidden = path !== "technology";
+  if (path === "technology") {
+    homePage.hidden = true;
+    productsPage.hidden = true;
+    window.scrollTo(0, 0);
+  } else if (parts[0] === "products") {
     homePage.hidden = true;
     productsPage.hidden = false;
 
@@ -146,15 +152,18 @@ function getProduct(card) {
   return {
     card: card,
     name: card.dataset.name,
+    model: card.dataset.model || "",
     image: card.querySelector("img").getAttribute("src"),
     price: card.querySelector("small").textContent.trim(),
     amount: Number(
       card.querySelector("small").textContent.replace(/[^0-9.]/g, "")
     ),
-    description: card.dataset.description || "Explore this watch from our collection.",
-    movement: card.dataset.movement || "Add movement details",
-    material: card.dataset.material || "Add material details",
-    warranty: card.dataset.warranty || "Add warranty details"
+    description: card.dataset.description || "",
+    caseSize: card.dataset.case || "",
+    water: card.dataset.water || "",
+    movement: card.dataset.movement || "",
+    material: card.dataset.material || "",
+    warranty: card.dataset.warranty || ""
   };
 }
 
@@ -167,10 +176,24 @@ function showProduct(card) {
   $("detail-name").textContent = selected.name;
   $("detail-price").textContent = selected.price;
 
+  $("detail-model").textContent = selected.model ? "Model: " + selected.model : "";
   $("detail-description").textContent = selected.description;
-  $("detail-movement").textContent = "Movement: " + selected.movement;
-  $("detail-material").textContent = "Material: " + selected.material;
-  $("detail-warranty").textContent = "Warranty: " + selected.warranty;
+
+  const specs = $("detail-specs");
+  specs.replaceChildren();
+  [
+    ["Movement", selected.movement],
+    ["Case / Material", selected.material],
+    ["Case size", selected.caseSize],
+    ["Water resistance", selected.water],
+    ["Warranty", selected.warranty]
+  ].filter(([label, value]) => value).forEach(([label, value]) => {
+    const li = document.createElement("li");
+    const b = document.createElement("strong");
+    b.textContent = label + ": ";
+    li.append(b, value);
+    specs.appendChild(li);
+  });
 
   updateFavoriteButton();
   openDialog("product-dialog");
@@ -297,8 +320,13 @@ function updateCart() {
     return sum + getProduct(card).amount;
   }, 0);
 
+  const unpriced = cart.filter(card => !getProduct(card).amount).length;
+
   $("cart-total").textContent =
-    cart.length ? "Total: USD " + total.toLocaleString() : "";
+    cart.length
+      ? "Total: PKR " + total.toLocaleString() +
+        (unpriced ? " (" + unpriced + " item(s) price on request, not included)" : "")
+      : "";
 
   $("checkout").disabled = cart.length === 0;
 }
@@ -354,7 +382,7 @@ $("order-form").addEventListener("submit", event => {
     "\nPhone: " + data.phone +
     "\nEmail: " + (data.email || "Not provided") +
     "\nAddress: " + data.address +
-    "\nTotal: USD " + total.toLocaleString() +
+    "\nTotal: PKR " + total.toLocaleString() +
     "\n\nDemo order summary. No order was sent to a server.";
 
   cart = [];
