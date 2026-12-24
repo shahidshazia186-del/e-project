@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ALBERTO CLOCK | Online Store</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site-updates.css">
+<link rel="stylesheet" href="page-transition.css">
+<script defer src="page-transition.js"></script>
+</head>
+
+<body>
+<div class="site-shell">
+
+  <div class="top-strip">
+    <span>✦ Free Worldwide Shipping</span>dz
+    <span>✓ 100% Authentic Products</span>
+    <span>◷ Easy 30-Day Returns</span>
+    <span>◇ 2-Year Warranty</span>
+    <div class="visitor-widget">
+      <img src="logo.png" alt="" width="28" height="28">
+      <span>Visitors <strong id="visitor-count">—</strong></span>
+    </div>
+  </div>
+
+  <header class="header">
+    <a class="logo" href="#home">
+      <img src="logo.png" alt="Alberto Clock">
+    </a>
+
+    <button id="menu-button" class="menu-button" type="button"
+      aria-label="Open menu" aria-expanded="false">☰</button>
+
+    <nav id="main-nav" class="nav" aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#products">Products</a>
+      <a href="#story">Technology</a><a href="store-locator.html">Store Locator</a>
+      <a href="#gallery">Gallery</a><a href="#about">About Us</a>
+      <a href="#contact">Contact Us</a><a href="#site-map">Site Map</a>
+    </nav>
+
+    <div class="header-icons">
+      <button id="search-open" type="button" aria-label="Search">⌕</button>
+      <button id="favorites-open" type="button" aria-label="Favorites">♡ <span class="nav-count" id="favorite-count">0</span></button>
+      <button id="cart-open" type="button" aria-label="Shopping bag">
+        🛍 <span id="cart-count">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    
+    <div id="home-page">
+      <section class="banner-slider" id="home" aria-label="Watch collections">
+      <div class="banner-slide active">
+        <img src="banner.png" alt="Luxury watch collection">
+        <div class="banner-copy"><h1>Luxury Collection</h1><p>Discover elegant timepieces for every occasion.</p>
+          <a class="button" href="#brands-luxury">EXPLORE LUXURY →</a></div>
+      </div>
+      <div class="banner-slide" inert>
+        <img src="banner2.png" alt="Smart watch collection">
+        <div class="banner-copy">
+          <h2>Smart Collection</h2><p>Discover smart watches for everyday life.</p>
+          <a class="button" href="#brands-smart">EXPLORE SMART →</a></div>
+      </div>
+      <div class="banner-slide" inert>
+        <img src="banner3.png" alt="Classic quartz watch collection">
+        <div class="banner-copy">
+          <h2>Vintage Collection</h2><p>Explore timeless vintage watch styles.</p>
+          <a class="button" href="#products">EXPLORE WATCHES →</a></div>
+      </div>
+    </section>
+
+      <section class="trust-row">
+        <article><b>♟</b><strong>250K+</strong><small>Trusted Customers</small></article>
+        <article><b>◇</b><strong>100%</strong><small>Original Products</small></article>
+        <article><b>☆</b><strong>4.9/5</strong><small>Average Rating</small></article>
+        <article><b>◎</b><strong>50+</strong><small>Countries Worldwide</small></article>
+      </section>
+
+      <section class="benefit-row">
+        <span>Free Worldwide Shipping<small>On all orders</small></span>
+        <span>Secure Payments<small>Your data is safe</small></span>
+        <span>100% Authentic<small>Guaranteed original</small></span>
+        <span>Easy 30-Day Returns<small>Hassle-free process</small></span>
+      </section>
+
+      <section class="section" id="collections">
+        <div class="section-title">
+          <p class="eyebrow">EXPLORE OUR COLLECTIONS</p>
+          <h2>Collections. Find your timepiece.</h2>
+          <p>Choose a collection to explore its brands.</p>
+        </div>
+
+        <div class="collection-grid">
+          <a class="collection-card" href="#brands-luxury">
+            <img src="luxury.png" alt="Luxury Collection">
+            <h3>Luxury Collection</h3>
+            <small>EXPLORE BRANDS ↓</small>
+          </a>
+
+          <a class="collection-card" href="#brands-vintage">
+            <img src="vintage.png" alt="Vintage Collection">
+            <h3>Vintage Collection</h3>
+            <small>EXPLORE BRANDS ↓</small>
+          </a>
+
+          <a class="collection-card" href="#brands-smart">
+            <img src="smart.png" alt="Smart Collection">
+            <h3>Smart Collection</h3>
+            <small>EXPLORE BRANDS ↓</small>
+          </a>
+        </div>
+      </section>
+
+      <section class="section brands-section" id="collection-brands">
+        <div class="section-title">
+          <p class="eyebrow">OUR WATCH BRANDS</p>
+          <h2>Explore Our Brands</h2>
+        </div>
+
+        <section class="brand-group" id="brands-luxury">
+          <div class="section-title">
+            <p class="eyebrow">LUXURY COLLECTION</p>
+            <h2>Luxury Brands</h2>
+          </div>
+
+          <div class="brand-grid">
+            <a class="brand-card" href="#products/luxury/rolex">
+              <strong>Rolex</strong><small>VIEW 15 WATCHES →</small>
+            </a>
+            <a class="brand-card" href="#products/luxury/techno">
+              <strong>Techno</strong><small>VIEW 15 WATCHES →</small>
+            </a>
+            <a class="brand-card" href="#products/luxury/Rado">
+              <strong>Rado</strong><small>VIEW 15 WATCHES →</small>
+            </a>
+            <a class="brand-card" href="#products/luxury/tag-heuer">
+              <strong>Tag Heuer</strong><small>VIEW 15 WATCHES →</small>
+            </a>
+          </div>
+        </section>
+
+        <section class="brand-group" id="brands-vintage">
+          <div class="section-title">
+            <p class="eyebrow">VINTAGE COLLECTION</p>
+            <h2>Vintage Brands</h2>
+          </div>
+
+          <div class="brand-grid">
+            <a class="brand-card" href="#products/vintage/seiko">
+              <strong>Seiko</strong><small>VIEW 15 WATCHES →</small>
+            </a>
+            <a class="brand-card" href="#products/vintage/tissot">
+              <strong>Tissot</strong><small>VIEW 15 WATCHES →</small>
+            </a>
+            <a class="brand-card" href="#products/vintage/longines">
+              <strong>Longines</strong><small>VIEW 15 WATCHES →</small>
+            </a>
+            <a class="brand-card" href="#products/vintage/omega">
+              <strong>Omega</strong><small>VIEW 15 WATCHES →</small>
+            </a>
+          </div>
+        </section>
+
+        <section class="brand-group" id="brands-smart">
+          <div class="section-title">
+            <p class="eyebrow">SMART COLLECTION</p>
+            <h2>Smart Brands</h2>
+          </div>
+
+          <div class="brand-grid">
+            <a class="brand-card" href="#products/smart/samsung">
+              <strong>Samsung </strong><small>VIEW 15 WATCHES →</small>
+            </a>
+            <a class="brand-card" href="#products/smart/garmin">
+              <strong>Garmin</strong><small>VIEW 15 WATCHES →</small>
+            </a>
+            <a class="brand-card" href="#products/smart/apple-watch">
+              <strong>Apple</strong><small>VIEW 15 WATCHES →</small>
+            </a>
+            <a class="brand-card" href="#products/smart/huawei">
+              <strong>Huawei</strong><small>VIEW 15 WATCHES →</small>
+            </a>
+          </div>
+        </section>
+      </section>
+
+      <section class="story reveal" id="story">
+        <div class="story-image">
+          <video src="WhatsApp Video 2026-12-20 at 18.07.00.mp4" autoplay muted loop playsinline></video>
+        </div>
+        <div class="story-copy">
+          <p class="eyebrow">OUR STORY</p>
+          <h2>A story worth sharing.</h2>
+          <p>Welcome to Alberto Clock. Explore our selection of classic, luxury and smart watches, and discover the technologies behind timekeeping.</p>
+          <a href="technology.html" class="button">EXPLORE WATCH TECHNOLOGY →</a>
+        </div>
+      </section>
+
+      <section class="section gallery-section" id="gallery">
+        <div class="section-title"><p class="eyebrow">OUR GALLERY</p>
+          <h2>Watch Gallery</h2><p>Explore watches from all collections.</p></div>
+        <div class="gallery-slider"><div class="gallery-track" id="gallery-track" tabindex="0" aria-label="Watch gallery"></div></div>
+      </section>
+    </div>
+
+    <section class="section technology-page" id="technology-page" hidden>
+      <a class="back-home" href="#home">← Back to Home</a>
+      <div class="section-title">
+        <p class="eyebrow">ALBERTO CLOCK</p>
+        <h2>Explore Watch Technology</h2>
+        <p>Discover the mechanisms and features found across different types of watches.</p>
+      </div>
+      <div class="technology-grid">
+        <article><h3>Mechanical Movement</h3><p>A wound mainspring stores energy and gears transfer it to the hands. An escapement regulates the release of energy.</p></article>
+        <article><h3>Automatic Movement</h3><p>A rotating rotor uses wrist motion to wind the mainspring in many automatic mechanical watches.</p></article>
+        <article><h3>Quartz Technology</h3><p>A battery powers a circuit that uses the regular vibrations of a quartz crystal to keep time.</p></article>
+        <article><h3>Solar Charging</h3><p>Solar-powered watches use light to charge a rechargeable energy cell that powers the movement.</p></article>
+        <article><h3>Smart Sensors</h3><p>Some smartwatches use motion and optical sensors for activity tracking and heart-rate estimates.</p></article>
+        <article><h3>Wireless Connectivity</h3><p>Compatible smartwatches can connect to a phone through Bluetooth for notifications and data syncing.</p></article>
+        <article><h3>Protective Materials</h3><p>Watch cases and crystals may use materials such as stainless steel, mineral glass or sapphire. Materials vary by model.</p></article>
+        <article><h3>Water Resistance</h3><p>Seals and case construction help resist water entry. Always check the specific model's rating and care instructions.</p></article>
+      </div>
+      <p class="technology-note">Features vary by model. Check the manufacturer's specifications before choosing a watch.</p>
+      <div class="bottom-back"><a class="button" href="#products">BROWSE WATCHES →</a></div>
+    </section>
+
+    <section class="section products-page" id="products-page" hidden>
+      <a class="back-home" href="#home">← Back to Home</a>
+
+      <div class="section-title">
+        <p class="eyebrow" id="products-label">THE WATCH EDIT</p>
+        <h2 id="products-title">Shop All Watches</h2>
+        <p>Select a watch to view its details.</p>
+      </div>
+
+      <!-- ROLEX: 15 PRODUCTS -->
+      <div class="product-grid" data-group="luxury/rolex">
+        <button type="button" class="product" data-name="Rolex Day-Date 36 – Blue Diamond Dial" data-model="Day-Date 36" data-description="President bracelet Day-Date in white gold with a blue dial, diamond hour markers and fluted bezel." data-movement="Automatic" data-material="White gold, President bracelet" data-case="36 mm" data-water="100 m" data-warranty=""><img src="ROLEX LUXURY (1).jpg" alt="Rolex Day-Date 36 – Blue Diamond Dial" loading="lazy"><strong>Rolex Day-Date 36 – Blue Diamond Dial</strong><small>PKR 13,690,000</small></button>
+        <button type="button" class="product" data-name="Rolex Datejust – Green Ombré Dial" data-model="Datejust 36" data-description="Datejust with green ombré dial, fluted bezel and Oyster bracelet." data-movement="Automatic" data-material="Oystersteel and white gold" data-case="36 mm" data-water="100 m" data-warranty=""><img src="ROLEX LUXURY  (2).jpg" alt="Rolex Datejust – Green Ombré Dial" loading="lazy"><strong>Rolex Datejust – Green Ombré Dial</strong><small>PKR 2,249,000</small></button>
+        <button type="button" class="product" data-name="Rolex Sky-Dweller – Everose Gold" data-model="Sky-Dweller 42" data-description="Everose gold Sky-Dweller with slate dial, annual calendar and second time zone, on a Jubilee bracelet." data-movement="Automatic (Cal. 9002)" data-material="18k Everose gold, Jubilee bracelet" data-case="42 mm" data-water="100 m" data-warranty=""><img src="ROLEX LUXURY  (3).jpg" alt="Rolex Sky-Dweller – Everose Gold" loading="lazy"><strong>Rolex Sky-Dweller – Everose Gold</strong><small>PKR 17,084,000</small></button>
+        <button type="button" class="product" data-name="Rolex Submariner Date – Black" data-model="Submariner Date" data-description="Dive watch with black dial, ceramic bezel and date window." data-movement="Automatic" data-material="Oystersteel, Oyster bracelet" data-case="40–41 mm" data-water="300 m" data-warranty=""><img src="ROLEX LUXURY  (4).jpg" alt="Rolex Submariner Date – Black" loading="lazy"><strong>Rolex Submariner Date – Black</strong><small>PKR 3,284,000</small></button>
+        <button type="button" class="product" data-name="Rolex Cosmograph Daytona – Meteorite Dial" data-model="Cosmograph Daytona" data-description="Everose gold Daytona with meteorite dial, black Cerachrom bezel and Oysterflex strap." data-movement="Automatic chronograph" data-material="18k Everose gold, Oysterflex strap" data-case="40 mm" data-water="100 m" data-warranty=""><img src="ROLEX LUXURY  (5).jpg" alt="Rolex Cosmograph Daytona – Meteorite Dial" loading="lazy"><strong>Rolex Cosmograph Daytona – Meteorite Dial</strong><small>PKR 12,365,000</small></button>
+        <button type="button" class="product" data-name="Rolex Day-Date – Vintage Gold" data-model="Day-Date (pre-owned)" data-description="Vintage gold Day-Date with fluted bezel and President bracelet." data-movement="Automatic" data-material="Gold, President bracelet" data-case="" data-water="" data-warranty=""><img src="ROLEX LUXURY  (6).jpg" alt="Rolex Day-Date – Vintage Gold" loading="lazy"><strong>Rolex Day-Date – Vintage Gold</strong><small>PKR 5,796,000</small></button>
+        <button type="button" class="product" data-name="Rolex Cosmograph Daytona – Panda Dial" data-model="Cosmograph Daytona" data-description="Steel Daytona with white 'panda' dial and black Cerachrom bezel." data-movement="Automatic chronograph" data-material="Oystersteel, Oyster bracelet" data-case="40 mm" data-water="100 m" data-warranty=""><img src="ROLEX LUXURY  (7).jpg" alt="Rolex Cosmograph Daytona – Panda Dial" loading="lazy"><strong>Rolex Cosmograph Daytona – Panda Dial</strong><small>PKR 4,664,000</small></button>
+        <button type="button" class="product" data-name="Rolex Submariner – No Date" data-model="Submariner" data-description="Date-free Submariner with black dial and Cerachrom bezel." data-movement="Automatic" data-material="Oystersteel, Oyster bracelet" data-case="41 mm" data-water="300 m" data-warranty=""><img src="ROLEX LUXURY  (8).jpg" alt="Rolex Submariner – No Date" loading="lazy"><strong>Rolex Submariner – No Date</strong><small>PKR 2,774,000</small></button>
+        <button type="button" class="product" data-name="Rolex Datejust – Two-Tone Silver Dial" data-model="Datejust 36 Rolesor" data-description="Two-tone Datejust with silver dial, fluted gold bezel and Jubilee bracelet." data-movement="Automatic" data-material="Oystersteel and yellow gold" data-case="36 mm" data-water="100 m" data-warranty=""><img src="ROLEX LUXURY  (9).jpg" alt="Rolex Datejust – Two-Tone Silver Dial" loading="lazy"><strong>Rolex Datejust – Two-Tone Silver Dial</strong><small>PKR 4,154,000</small></button>
+        <button type="button" class="product" data-name="Rolex Day-Date – Yellow Gold Champagne" data-model="Day-Date" data-description="Yellow gold Day-Date with champagne dial and President bracelet." data-movement="Automatic" data-material="18k yellow gold, President bracelet" data-case="" data-water="100 m" data-warranty=""><img src="ROLEX LUXURY  (10).jpg" alt="Rolex Day-Date – Yellow Gold Champagne" loading="lazy"><strong>Rolex Day-Date – Yellow Gold Champagne</strong><small>PKR 12,668,000</small></button>
+        <button type="button" class="product" data-name="Rolex Collection AC-RLX-11" data-model="AC-RLX-11 (catalog design)" data-description="Rolex collection, item 11. Catalog design reference. Manufacturer model and specifications require confirmation." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="ROLEX LUXURY  (11).jpg" alt="Rolex Collection AC-RLX-11" loading="lazy"><strong>Rolex Collection AC-RLX-11</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Rolex Datejust – Green Dial, Jubilee" data-model="Datejust 36" data-description="Datejust with green ombré dial, fluted bezel and Jubilee bracelet." data-movement="Automatic" data-material="Oystersteel and white gold" data-case="36 mm" data-water="100 m" data-warranty=""><img src="ROLEX LUXURY  (12).jpg" alt="Rolex Datejust – Green Dial, Jubilee" loading="lazy"><strong>Rolex Datejust – Green Dial, Jubilee</strong><small>PKR 2,249,000</small></button>
+        <button type="button" class="product" data-name="Rolex Collection AC-RLX-13" data-model="AC-RLX-13 (catalog design)" data-description="Rolex collection, item 13. Catalog design reference. Manufacturer model and specifications require confirmation." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="ROLEX LUXURY  (13).jpg" alt="Rolex Collection AC-RLX-13" loading="lazy"><strong>Rolex Collection AC-RLX-13</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Rolex Submariner Date – Previous Generation" data-model="Submariner Date (pre-owned)" data-description="Older Submariner Date with black dial and bezel, now discontinued." data-movement="Automatic" data-material="Stainless steel, Oyster bracelet" data-case="40 mm" data-water="300 m" data-warranty=""><img src="ROLEX LUXURY  (14).jpg" alt="Rolex Submariner Date – Previous Generation" loading="lazy"><strong>Rolex Submariner Date – Previous Generation</strong><small>PKR 2,719,000</small></button>
+        <button type="button" class="product" data-name="Rolex Day-Date – Platinum Ice Blue" data-model="Day-Date Platinum" data-description="Platinum Day-Date with ice-blue dial and President bracelet." data-movement="Automatic" data-material="950 platinum, President bracelet" data-case="" data-water="100 m" data-warranty=""><img src="ROLEX LUXURY  (15).avif" alt="Rolex Day-Date – Platinum Ice Blue" loading="lazy"><strong>Rolex Day-Date – Platinum Ice Blue</strong><small>PKR 17,692,000</small></button>
+      </div>
+
+      <!-- TECHNO: 15 PRODUCTS -->
+      <div class="product-grid" data-group="luxury/techno">
+        <button type="button" class="product" data-name="Techno Gold Dress Watch – White Dial" data-model="AC-TEC-01 (catalog design)" data-description="Gold-tone dress watch with clean white dial, small seconds sub-dial and slim bracelet." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="TECHNO LUXURY (1).jpg" alt="Techno Gold Dress Watch – White Dial" loading="lazy"><strong>Techno Gold Dress Watch – White Dial</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Techno Steel Classic – Textured Silver Dial" data-model="AC-TEC-02 (catalog design)" data-description="Bold stainless steel watch with a textured silver dial and solid link bracelet." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="TECHNO LUXURY (2).jpg" alt="Techno Steel Classic – Textured Silver Dial" loading="lazy"><strong>Techno Steel Classic – Textured Silver Dial</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Techno Skeleton – Leather Strap" data-model="AC-TEC-03 (catalog design)" data-description="Open-heart skeleton dial in a steel case with black leather strap. A showpiece for watch lovers." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="TECHNO LUXURY (3).jpg" alt="Techno Skeleton – Leather Strap" loading="lazy"><strong>Techno Skeleton – Leather Strap</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Techno Gold Classic – Brown Dial" data-model="AC-TEC-04 (catalog design)" data-description="Gold-tone steel watch with brown sunray dial, date window and bracelet." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="TECHNO LUXURY (4).jpg" alt="Techno Gold Classic – Brown Dial" loading="lazy"><strong>Techno Gold Classic – Brown Dial</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Techno Black Chronograph – Rose Gold" data-model="AC-TEC-05 (catalog design)" data-description="All-black steel chronograph look with rose gold markers and date window." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="TECHNO LUXURY (5).jpg" alt="Techno Black Chronograph – Rose Gold" loading="lazy"><strong>Techno Black Chronograph – Rose Gold</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Techno Ladies Crystal – Blue Bezel" data-model="AC-TEC-06 (catalog design)" data-description="Ladies' watch with blue crystal bezel, mother-of-pearl dial and stone-set bracelet." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="TECHNO LUXURY (6).jpg" alt="Techno Ladies Crystal – Blue Bezel" loading="lazy"><strong>Techno Ladies Crystal – Blue Bezel</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Techno Collection AC-TEC-07" data-model="AC-TEC-07 (catalog design)" data-description="Techno collection, item 7. Catalog design reference. Manufacturer model and specifications require confirmation." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="TECHNO LUXURY (7).jpg" alt="Techno Collection AC-TEC-07" loading="lazy"><strong>Techno Collection AC-TEC-07</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Techno Collection AC-TEC-08" data-model="AC-TEC-08 (catalog design)" data-description="Techno collection, item 8. Catalog design reference. Manufacturer model and specifications require confirmation." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="TECHNO LUXURY (8).jpg" alt="Techno Collection AC-TEC-08" loading="lazy"><strong>Techno Collection AC-TEC-08</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Techno Digital-Analog Multi-Dial" data-model="AC-TEC-09 (catalog design)" data-description="Steel sports watch with analog dials plus digital display, alarm and dual time." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="TECHNO LUXURY (9).jpg" alt="Techno Digital-Analog Multi-Dial" loading="lazy"><strong>Techno Digital-Analog Multi-Dial</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Techno Ladies Rectangular – Two-Tone" data-model="AC-TEC-10 (catalog design)" data-description="Slim rectangular ladies' watch with silver dial and two-tone steel bracelet." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="TECHNO LUXURY (10).jpg" alt="Techno Ladies Rectangular – Two-Tone" loading="lazy"><strong>Techno Ladies Rectangular – Two-Tone</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Techno Ladies Two-Tone Chronograph Style" data-model="AC-TEC-11 (catalog design)" data-description="Two-tone gold and silver ladies' watch with chronograph-style sub-dials." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="TECHNO LUXURY (11).jpg" alt="Techno Ladies Two-Tone Chronograph Style" loading="lazy"><strong>Techno Ladies Two-Tone Chronograph Style</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Techno Classic Steel – Arabic Dial" data-model="AC-TEC-12 (catalog design)" data-description="Traditional steel watch with white Arabic numeral dial, small seconds and date." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="TECHNO LUXURY (12).jpg" alt="Techno Classic Steel – Arabic Dial" loading="lazy"><strong>Techno Classic Steel – Arabic Dial</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Techno Rose Gold Day-Date – Brown Dial" data-model="AC-TEC-13 (catalog design)" data-description="Rose gold-tone president-style bracelet watch with brown gradient dial, day and date display." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="TECHNO LUXURY (13).jpg" alt="Techno Rose Gold Day-Date – Brown Dial" loading="lazy"><strong>Techno Rose Gold Day-Date – Brown Dial</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Techno Gold Fluted Bezel – Diamond Markers" data-model="AC-TEC-14 (catalog design)" data-description="Gold-tone watch with fluted bezel, silver dial with crystal markers and quartz movement." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="TECHNO LUXURY (14).jpg" alt="Techno Gold Fluted Bezel – Diamond Markers" loading="lazy"><strong>Techno Gold Fluted Bezel – Diamond Markers</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Techno Silicone Square – White" data-model="AC-TEC-15 (catalog design)" data-description="Casual square watch with soft white silicone strap and gold-tone hands." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="TECHNO LUXURY (15).png" alt="Techno Silicone Square – White" loading="lazy"><strong>Techno Silicone Square – White</strong><small>Price on request</small></button>
+      </div>
+
+      <!-- Rado: 15 PRODUCTS -->
+      <div class="product-grid" data-group="luxury/Rado">
+        <button type="button" class="product" data-name="Rado The Original – Gold Crystal Dial" data-model="The Original (DiaStar)" data-description="Gold-tone DiaStar Original with crystal-textured dial and scratch-resistant case, a Rado design icon." data-movement="Automatic (approx. 80h power reserve)" data-material="Gold PVD-coated steel, scratch-resistant bezel" data-case="Approx. 35 mm" data-water="30 m" data-warranty=""><img src="RADO LUXURY (1).jpg" alt="Rado The Original – Gold Crystal Dial" loading="lazy"><strong>Rado The Original – Gold Crystal Dial</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Rado Centrix Automatic – Black &amp; Gold" data-model="Centrix Automatic" data-description="Black high-tech ceramic watch with gold-tone accents, jubilé bracelet and date." data-movement="Automatic, Powermatic 80 (approx. 80h)" data-material="High-tech ceramic and gold PVD steel" data-case="39.5 mm" data-water="30 m" data-warranty=""><img src="RADO LUXURY (2).jpg" alt="Rado Centrix Automatic – Black &amp; Gold" loading="lazy"><strong>Rado Centrix Automatic – Black &amp; Gold</strong><small>PKR 497,000</small></button>
+        <button type="button" class="product" data-name="Rado Vintage Gold Octagonal" data-model="Rado Vintage (pre-owned)" data-description="Vintage Rado with octagonal gold case, champagne dial and ribbed gold bracelet." data-movement="Quartz / vintage (confirm)" data-material="Gold-plated, ribbed bracelet" data-case="Approx. 30 mm" data-water="Not water resistant, avoid wet use" data-warranty=""><img src="RADO LUXURY (3).jpg" alt="Rado Vintage Gold Octagonal" loading="lazy"><strong>Rado Vintage Gold Octagonal</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Rado True Thinline – Green Ceramic" data-model="True Thinline" data-description="Ultra-thin (5 mm) watch in green high-tech ceramic with a minimalist dial." data-movement="Quartz" data-material="High-tech ceramic, ceramic bracelet" data-case="39 mm (approx. 5 mm thick)" data-water="30 m" data-warranty=""><img src="RADO LUXURY (4).jpg" alt="Rado True Thinline – Green Ceramic" loading="lazy"><strong>Rado True Thinline – Green Ceramic</strong><small>PKR 580,000</small></button>
+        <button type="button" class="product" data-name="Rado Integral – Steel &amp; Ceramic" data-model="Integral" data-description="Rectangular Integral with black dial, ceramic and steel links and sapphire crystal." data-movement="Quartz" data-material="High-tech ceramic and stainless steel" data-case="Approx. 22.8 x 33.5 mm" data-water="30 m" data-warranty=""><img src="RADO LUXURY (5).jpg" alt="Rado Integral – Steel &amp; Ceramic" loading="lazy"><strong>Rado Integral – Steel &amp; Ceramic</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Rado Vintage Automatic – Green Dial" data-model="Rado Vintage Automatic" data-description="Heritage-style Rado automatic with green gradient dial, date and steel beads-of-rice bracelet." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="RADO LUXURY (6).jpg" alt="Rado Vintage Automatic – Green Dial" loading="lazy"><strong>Rado Vintage Automatic – Green Dial</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Rado Rectangular Automatic – Black Ceramic" data-model="Anatom Automatic" data-description="Tall rectangular black ceramic watch with textured dial and fully ceramic bracelet." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="RADO LUXURY (7).jpg" alt="Rado Rectangular Automatic – Black Ceramic" loading="lazy"><strong>Rado Rectangular Automatic – Black Ceramic</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Rado DiaStar Original – Silver Dial" data-model="DiaStar Original Day-Date" data-description="Silver DiaStar Original with textured dial, day and date, in the classic oval case." data-movement="Automatic" data-material="Stainless steel, scratch-resistant bezel" data-case="Approx. 35 mm" data-water="30 m" data-warranty=""><img src="RADO LUXURY (8).jpg" alt="Rado DiaStar Original – Silver Dial" loading="lazy"><strong>Rado DiaStar Original – Silver Dial</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Rado Centrix Chronograph – Brown" data-model="Centrix Chronograph" data-description="Brown ceramic chronograph with rose gold-tone accents and contrast sub-dials." data-movement="Quartz chronograph" data-material="High-tech ceramic and rose gold PVD" data-case="Approx. 40 mm" data-water="30 m" data-warranty=""><img src="RADO LUXURY (9).jpg" alt="Rado Centrix Chronograph – Brown" loading="lazy"><strong>Rado Centrix Chronograph – Brown</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Rado Florence Classic – Green Dial" data-model="Florence Classic" data-description="Slim, elegant watch with green dial, diamond markers, date and steel bracelet." data-movement="Quartz" data-material="Stainless steel" data-case="Approx. 38 mm" data-water="30 m" data-warranty=""><img src="RADO LUXURY (10).jpg" alt="Rado Florence Classic – Green Dial" loading="lazy"><strong>Rado Florence Classic – Green Dial</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Rado Captain Cook – Gold &amp; Green" data-model="Captain Cook Automatic" data-description="Diver-style Captain Cook in gold PVD steel with green dial and bezel." data-movement="Automatic, Powermatic 80 (approx. 80h)" data-material="Gold PVD stainless steel" data-case="42 mm" data-water="300 m" data-warranty=""><img src="RADO LUXURY (11).jpg" alt="Rado Captain Cook – Gold &amp; Green" loading="lazy"><strong>Rado Captain Cook – Gold &amp; Green</strong><small>PKR 690,000</small></button>
+        <button type="button" class="product" data-name="Rado True Square Automatic – Black" data-model="True Square Automatic" data-description="Square-case watch in black high-tech ceramic with diamond markers and date." data-movement="Automatic, Powermatic 80 (approx. 80h)" data-material="High-tech ceramic" data-case="38 mm" data-water="30 m" data-warranty=""><img src="RADO LUXURY (12).jpg" alt="Rado True Square Automatic – Black" loading="lazy"><strong>Rado True Square Automatic – Black</strong><small>PKR 552,000</small></button>
+        <button type="button" class="product" data-name="Rado Centrix Open Heart – Brown &amp; Rose Gold" data-model="Centrix Open Heart" data-description="Brown dial with open-heart balance wheel window, ceramic and rose gold-tone bracelet." data-movement="Automatic, Powermatic 80 (approx. 80h)" data-material="High-tech ceramic and rose gold PVD" data-case="39.5 mm" data-water="30 m" data-warranty=""><img src="RADO LUXURY (13).jpg" alt="Rado Centrix Open Heart – Brown &amp; Rose Gold" loading="lazy"><strong>Rado Centrix Open Heart – Brown &amp; Rose Gold</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Rado Integral – Gold Black Dial" data-model="Integral Gold" data-description="Gold-tone rectangular Integral with black dial, sapphire crystal and solid links." data-movement="Quartz" data-material="Gold PVD-coated ceramic / steel" data-case="Approx. 22.8 x 33.5 mm" data-water="30 m" data-warranty=""><img src="RADO LUXURY (14).jpg" alt="Rado Integral – Gold Black Dial" loading="lazy"><strong>Rado Integral – Gold Black Dial</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Rado Centrix Diamonds – White &amp; Rose Gold" data-model="Centrix Diamonds Automatic" data-description="Ladies' white ceramic watch with diamond-set bezel, mother-of-pearl dial and rose gold-tone details." data-movement="Automatic, Powermatic 80 (approx. 80h)" data-material="High-tech ceramic and rose gold PVD, diamonds" data-case="Approx. 30.5 mm" data-water="30 m" data-warranty=""><img src="RADO LUXURY (15).jpg" alt="Rado Centrix Diamonds – White &amp; Rose Gold" loading="lazy"><strong>Rado Centrix Diamonds – White &amp; Rose Gold</strong><small>Price on request</small></button>
+      </div>
+      <!-- TAG HEUER: 15 PRODUCTS -->
+      <div class="product-grid" data-group="luxury/tag-heuer">
+        <button type="button" class="product" data-name="TAG Heuer Formula 1 Chronograph – Blue Rubber" data-model="Formula 1 Quartz Chronograph" data-description="Sporty Formula 1 chronograph with grey dial, ceramic tachymeter bezel and perforated blue rubber strap." data-movement="Quartz chronograph" data-material="Stainless steel, rubber strap" data-case="43 mm" data-water="200 m" data-warranty=""><img src="TAG HEUER (1).jpg" alt="TAG Heuer Formula 1 Chronograph – Blue Rubber" loading="lazy"><strong>TAG Heuer Formula 1 Chronograph – Blue Rubber</strong><small>PKR 621,000</small></button>
+        <button type="button" class="product" data-name="TAG Heuer Aquaracer Professional 300 – Green" data-model="Aquaracer Professional 300" data-description="Diver's watch with green wave-pattern dial, green ceramic bezel and steel bracelet." data-movement="Automatic (Calibre 5)" data-material="Stainless steel, ceramic bezel" data-case="43 mm" data-water="300 m" data-warranty=""><img src="TAG HEUER (2).jpg" alt="TAG Heuer Aquaracer Professional 300 – Green" loading="lazy"><strong>TAG Heuer Aquaracer Professional 300 – Green</strong><small>PKR 1,228,000</small></button>
+        <button type="button" class="product" data-name="TAG Heuer Carrera Skeleton Chronograph – Rose Gold" data-model="Carrera Skeleton Chronograph" data-description="Skeletonised chronograph with rose gold-tone bezel and black rubber strap. Premium Carrera line." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="TAG HEUER (3).jpg" alt="TAG Heuer Carrera Skeleton Chronograph – Rose Gold" loading="lazy"><strong>TAG Heuer Carrera Skeleton Chronograph – Rose Gold</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="TAG Heuer Carrera Day-Date – Blue Dial" data-model="Carrera Day-Date 41" data-description="Carrera with blue sunray dial, day-date display and steel bracelet." data-movement="Automatic (Calibre 5)" data-material="Stainless steel" data-case="41 mm" data-water="100 m" data-warranty=""><img src="TAG HEUER (4).jpg" alt="TAG Heuer Carrera Day-Date – Blue Dial" loading="lazy"><strong>TAG Heuer Carrera Day-Date – Blue Dial</strong><small>PKR 1,228,000</small></button>
+        <button type="button" class="product" data-name="TAG Heuer Carrera Chronograph Glassbox – Beige" data-model="Carrera Chronograph Glassbox" data-description="Vintage-inspired glassbox chronograph with beige dial and brown perforated leather strap." data-movement="Automatic chronograph, Heuer 02" data-material="Stainless steel, leather strap" data-case="39 mm" data-water="100 m" data-warranty=""><img src="TAG HEUER (5).jpg" alt="TAG Heuer Carrera Chronograph Glassbox – Beige" loading="lazy"><strong>TAG Heuer Carrera Chronograph Glassbox – Beige</strong><small>PKR 2,084,000</small></button>
+        <button type="button" class="product" data-name="TAG Heuer Carrera Day-Date – Ice Blue" data-model="Carrera Day-Date 41 Ice Blue" data-description="Ice-blue dial Carrera with day-date window and steel bracelet." data-movement="Automatic (Calibre 5)" data-material="Stainless steel" data-case="41 mm" data-water="100 m" data-warranty=""><img src="TAG HEUER (6).jpg" alt="TAG Heuer Carrera Day-Date – Ice Blue" loading="lazy"><strong>TAG Heuer Carrera Day-Date – Ice Blue</strong><small>PKR 1,228,000</small></button>
+        <button type="button" class="product" data-name="TAG Heuer Aquaracer Lady – Two-Tone Diamonds" data-model="Aquaracer Lady 27" data-description="Ladies' two-tone steel and gold watch with mother-of-pearl dial and diamond bezel." data-movement="Quartz" data-material="Steel and gold-tone, diamonds" data-case="27 mm" data-water="300 m" data-warranty=""><img src="TAG HEUER (7).jpg" alt="TAG Heuer Aquaracer Lady – Two-Tone Diamonds" loading="lazy"><strong>TAG Heuer Aquaracer Lady – Two-Tone Diamonds</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="TAG Heuer Formula 1 Senna Special Edition" data-model="Formula 1 Senna Edition" data-description="Black Formula 1 chronograph with Senna-inspired yellow accents and yellow rubber strap." data-movement="Quartz chronograph (confirm)" data-material="Black-coated steel, rubber strap" data-case="43 mm" data-water="200 m" data-warranty=""><img src="TAG HEUER (8).jpg" alt="TAG Heuer Formula 1 Senna Special Edition" loading="lazy"><strong>TAG Heuer Formula 1 Senna Special Edition</strong><small>PKR 524,000</small></button>
+        <button type="button" class="product" data-name="TAG Heuer Connected Calibre E4 – Sport Edition" data-model="Connected Calibre E4 45mm" data-description="Luxury smartwatch with OLED display and striped fabric strap. Tracks fitness and sports data." data-movement="Smartwatch (Wear OS)" data-material="Steel / titanium, fabric strap" data-case="45 mm" data-water="50 m" data-warranty=""><img src="TAG HEUER (9).jpg" alt="TAG Heuer Connected Calibre E4 – Sport Edition" loading="lazy"><strong>TAG Heuer Connected Calibre E4 – Sport Edition</strong><small>PKR 373,000</small></button>
+        <button type="button" class="product" data-name="TAG Heuer Carrera Date – Green Diamond Dial" data-model="Carrera Date 36" data-description="Green dial Carrera with diamond hour markers and date, in a 36 mm steel case." data-movement="Automatic (Calibre 5)" data-material="Stainless steel" data-case="36 mm" data-water="100 m" data-warranty=""><img src="TAG HEUER (10).jpg" alt="TAG Heuer Carrera Date – Green Diamond Dial" loading="lazy"><strong>TAG Heuer Carrera Date – Green Diamond Dial</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="TAG Heuer Carrera Day-Date – Steel &amp; Rose Gold" data-model="Carrera Day-Date 41 Two-Tone" data-description="Silver dial Carrera with rose gold-tone bezel and day-date display." data-movement="Automatic (Calibre 5)" data-material="Steel with rose gold-tone bezel" data-case="41 mm" data-water="100 m" data-warranty=""><img src="TAG HEUER (11).jpg" alt="TAG Heuer Carrera Day-Date – Steel &amp; Rose Gold" loading="lazy"><strong>TAG Heuer Carrera Day-Date – Steel &amp; Rose Gold</strong><small>PKR 1,228,000</small></button>
+        <button type="button" class="product" data-name="TAG Heuer Aquaracer Professional 200 – Blue Rubber" data-model="Aquaracer Professional 200 Date" data-description="Blue dial dive watch with ceramic bezel and blue rubber strap." data-movement="Automatic (Calibre 5)" data-material="Stainless steel, rubber strap" data-case="40 mm" data-water="200 m" data-warranty=""><img src="TAG HEUER (12).jpg" alt="TAG Heuer Aquaracer Professional 200 – Blue Rubber" loading="lazy"><strong>TAG Heuer Aquaracer Professional 200 – Blue Rubber</strong><small>PKR 856,000</small></button>
+        <button type="button" class="product" data-name="TAG Heuer Monaco Skeleton Chronograph – Blue" data-model="Monaco Skeleton Chronograph" data-description="Square skeleton Monaco with open dial, blue sub-dials and textile strap. High-complication luxury piece; confirm exact model and price." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="TAG HEUER (13).jpg" alt="TAG Heuer Monaco Skeleton Chronograph – Blue" loading="lazy"><strong>TAG Heuer Monaco Skeleton Chronograph – Blue</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="TAG Heuer Connected Calibre E4 – Golf Edition" data-model="Connected Calibre E4 45mm Golf" data-description="Smartwatch with golf mode (yardage, scoring) and blue rubber / fabric strap." data-movement="Smartwatch (Wear OS)" data-material="Steel / titanium, rubber strap" data-case="45 mm" data-water="50 m" data-warranty=""><img src="TAG HEUER (14).jpg" alt="TAG Heuer Connected Calibre E4 – Golf Edition" loading="lazy"><strong>TAG Heuer Connected Calibre E4 – Golf Edition</strong><small>PKR 455,000</small></button>
+        <button type="button" class="product" data-name="TAG Heuer Formula 1 Chronograph – Blue Dial" data-model="Formula 1 Chronograph Automatic" data-description="Steel chronograph with blue dial and bold speed scale, on a steel bracelet." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="TAG HEUER (15).jpg" alt="TAG Heuer Formula 1 Chronograph – Blue Dial" loading="lazy"><strong>TAG Heuer Formula 1 Chronograph – Blue Dial</strong><small>Price on request</small></button>
+      </div>
+
+      <!-- SEIKO: 15 PRODUCTS -->
+      <div class="product-grid" data-group="vintage/seiko">
+        <button type="button" class="product" data-name="Seiko Vintage Quartz – Tonneau Champagne Dial" data-model="AC-SEI-01 (catalog design)" data-description="Retro tonneau-case Seiko Quartz with champagne dial and two-tone woven bracelet." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="SEIKO VINTAGE (1).webp" alt="Seiko Vintage Quartz – Tonneau Champagne Dial" loading="lazy"><strong>Seiko Vintage Quartz – Tonneau Champagne Dial</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Seiko Octagon Quartz – Day-Date" data-model="AC-SEI-02 (catalog design)" data-description="Angular octagonal case with dark grey dial, day-date display and integrated bracelet. Very 80s design." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="SEIKO VINTAGE (2).jpg" alt="Seiko Octagon Quartz – Day-Date" loading="lazy"><strong>Seiko Octagon Quartz – Day-Date</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Seiko Vintage Gold Ladies – Wave Bracelet" data-model="AC-SEI-03 (catalog design)" data-description="Sculptural gold-tone ladies' bracelet watch with a triangular dial." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="SEIKO VINTAGE (3).jpg" alt="Seiko Vintage Gold Ladies – Wave Bracelet" loading="lazy"><strong>Seiko Vintage Gold Ladies – Wave Bracelet</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Seiko Vintage Gold Dress Watch – Date" data-model="AC-SEI-04 (catalog design)" data-description="Slim gold-cap dress watch with champagne dial, date window and tan leather strap." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="SEIKO VINTAGE (4).jpg" alt="Seiko Vintage Gold Dress Watch – Date" loading="lazy"><strong>Seiko Vintage Gold Dress Watch – Date</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Seiko Vintage Ladies – Black Dial Rope Bezel" data-model="AC-SEI-05 (catalog design)" data-description="Ladies' cushion-shape watch with black dial, gold rope-style bezel and black strap." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="SEIKO VINTAGE (5).jpg" alt="Seiko Vintage Ladies – Black Dial Rope Bezel" loading="lazy"><strong>Seiko Vintage Ladies – Black Dial Rope Bezel</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Seiko Two-Tone Day-Date – Blue Dial" data-model="AC-SEI-06 (catalog design)" data-description="Two-tone steel and gold-tone watch with blue dial and day-date window." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="SEIKO VINTAGE (6).jpg" alt="Seiko Two-Tone Day-Date – Blue Dial" loading="lazy"><strong>Seiko Two-Tone Day-Date – Blue Dial</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Seiko 5 Sports Automatic – Yellow Dial" data-model="AC-SEI-07 (catalog design)" data-description="Modern Seiko 5 with bold yellow dial, big Arabic numerals, red accents and day-date." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="SEIKO VINTAGE (7).jpg" alt="Seiko 5 Sports Automatic – Yellow Dial" loading="lazy"><strong>Seiko 5 Sports Automatic – Yellow Dial</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Vintage Grand Seiko Hi-Beat 36000" data-model="AC-VIN-01 (catalog design)" data-description="Collectible vintage Grand Seiko with textured white dial, gold-cap case and brown leather strap." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="SEIKO VINTAGE (8).jpg" alt="Vintage Grand Seiko Hi-Beat 36000" loading="lazy"><strong>Vintage Grand Seiko Hi-Beat 36000</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Seiko Vintage Automatic – Silver Dial Cushion" data-model="AC-SEI-08 (catalog design)" data-description="1970s cushion-case automatic with silver dial, date and steel bracelet." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="SEIKO VINTAGE (9).jpg" alt="Seiko Vintage Automatic – Silver Dial Cushion" loading="lazy"><strong>Seiko Vintage Automatic – Silver Dial Cushion</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Seiko Automatic Day-Date – Green Dial" data-model="AC-SEI-09 (catalog design)" data-description="Rare green sunburst dial in a vintage automatic day-date case." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="SEIKO VINTAGE (10).jpg" alt="Seiko Automatic Day-Date – Green Dial" loading="lazy"><strong>Seiko Automatic Day-Date – Green Dial</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Vintage Grand Seiko Style Dress – White Dial" data-model="AC-VIN-02 (catalog design)" data-description="Clean white-dial dress watch with polished case and black leather strap." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="SEIKO VINTAGE (11).jpg" alt="Vintage Grand Seiko Style Dress – White Dial" loading="lazy"><strong>Vintage Grand Seiko Style Dress – White Dial</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Seiko Ladies Tonneau – Green Strap" data-model="AC-SEI-10 (catalog design)" data-description="Slim tonneau ladies' dress watch with Arabic numerals and dark green leather strap." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="SEIKO VINTAGE (12).jpg" alt="Seiko Ladies Tonneau – Green Strap" loading="lazy"><strong>Seiko Ladies Tonneau – Green Strap</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Seiko 5 Automatic – Luminous Dial" data-model="AC-SEI-11 (catalog design)" data-description="Classic Seiko 5 with strong lume, day-date and steel bracelet." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="SEIKO VINTAGE (13).jpg" alt="Seiko 5 Automatic – Luminous Dial" loading="lazy"><strong>Seiko 5 Automatic – Luminous Dial</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Seiko Quartz SQ – Gold Textured Dial" data-model="AC-SEI-12 (catalog design)" data-description="Gold textured dial with day-date display and gold-tone bracelet." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="SEIKO VINTAGE (14).jpg" alt="Seiko Quartz SQ – Gold Textured Dial" loading="lazy"><strong>Seiko Quartz SQ – Gold Textured Dial</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Seiko Ladies Automatic Day-Date" data-model="AC-SEI-13 (catalog design)" data-description="Ladies' automatic with white dial, dark grey case and day-date window." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="SEIKO VINTAGE (15).jpg" alt="Seiko Ladies Automatic Day-Date" loading="lazy"><strong>Seiko Ladies Automatic Day-Date</strong><small>Price on request</small></button>
+      </div>
+
+      <!-- TISSOT: 15 PRODUCTS -->
+      <div class="product-grid" data-group="vintage/tissot">
+        <button type="button" class="product" data-name="Tissot Fascination – Rectangular Gold" data-model="AC-TIS-01 (catalog design)" data-description="Gold-tone rectangular dress watch with champagne dial, date and brown leather strap." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="TISSSOT VINTAGE  (1).jpg" alt="Tissot Fascination – Rectangular Gold" loading="lazy"><strong>Tissot Fascination – Rectangular Gold</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Tissot Antimagnétique – Vintage Steel" data-model="AC-TIS-02 (catalog design)" data-description="Collector's military-style Tissot with Arabic numerals, small seconds and a tan perforated strap." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="TISSSOT VINTAGE  (2).jpg" alt="Tissot Antimagnétique – Vintage Steel" loading="lazy"><strong>Tissot Antimagnétique – Vintage Steel</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Tissot Vintage Cushion – Rally Strap" data-model="AC-TIS-03 (catalog design)" data-description="Gold-tone cushion-case watch with brushed silver dial and brown perforated rally strap." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="TISSSOT VINTAGE  (3).jpg" alt="Tissot Vintage Cushion – Rally Strap" loading="lazy"><strong>Tissot Vintage Cushion – Rally Strap</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Tissot Vintage Ladies – Black Strap" data-model="AC-TIS-04 (catalog design)" data-description="Small gold ladies' dress watch with champagne dial on a black strap." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="TISSSOT VINTAGE  (4).jpg" alt="Tissot Vintage Ladies – Black Strap" loading="lazy"><strong>Tissot Vintage Ladies – Black Strap</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Tissot Vintage Gold Cushion – Black Dial" data-model="AC-TIS-05 (catalog design)" data-description="Square cushion case with black dial, date window and matching gold-tone bracelet." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="TISSSOT VINTAGE  (5).jpg" alt="Tissot Vintage Gold Cushion – Black Dial" loading="lazy"><strong>Tissot Vintage Gold Cushion – Black Dial</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Tissot Chrono XL – Black PVD" data-model="Chrono XL Classic" data-description="Black PVD chronograph with Arabic numerals and black leather strap. Everyday sporty look." data-movement="Quartz chronograph" data-material="PVD-coated stainless steel, leather strap" data-case="45 mm" data-water="100 m" data-warranty=""><img src="TISSSOT VINTAGE  (6).jpg" alt="Tissot Chrono XL – Black PVD" loading="lazy"><strong>Tissot Chrono XL – Black PVD</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Tissot Classic – Rose Gold Gradient Dial" data-model="Tissot T-Classic" data-description="Rose gold-tone dress watch with smoked gradient dial, date and brown croc-pattern strap." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="TISSSOT VINTAGE  (7).jpg" alt="Tissot Classic – Rose Gold Gradient Dial" loading="lazy"><strong>Tissot Classic – Rose Gold Gradient Dial</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Tissot PRX Chronograph – Blue Dial" data-model="PRX Quartz Chronograph" data-description="Retro 70s-inspired integrated bracelet watch with blue dial and chronograph." data-movement="Quartz chronograph" data-material="Stainless steel" data-case="41 mm" data-water="100 m" data-warranty=""><img src="TISSSOT VINTAGE  (8).jpg" alt="Tissot PRX Chronograph – Blue Dial" loading="lazy"><strong>Tissot PRX Chronograph – Blue Dial</strong><small>PKR 145,000</small></button>
+        <button type="button" class="product" data-name="Tissot Vintage Ladies – Braided Gold Bracelet" data-model="AC-TIS-09 (catalog design)" data-description="Delicate oval ladies' watch on a woven gold-tone bracelet." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="TISSSOT VINTAGE  (9).jpg" alt="Tissot Vintage Ladies – Braided Gold Bracelet" loading="lazy"><strong>Tissot Vintage Ladies – Braided Gold Bracelet</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Tissot Chrono XL – Blue Dial" data-model="Chrono XL Classic Blue" data-description="Blue dial chronograph with steel case and brown leather strap." data-movement="Quartz chronograph" data-material="Stainless steel, leather strap" data-case="45 mm" data-water="100 m" data-warranty=""><img src="TISSSOT VINTAGE  (10).jpg" alt="Tissot Chrono XL – Blue Dial" loading="lazy"><strong>Tissot Chrono XL – Blue Dial</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Tissot Vintage Ladies – Oval Gold" data-model="AC-TIS-11 (catalog design)" data-description="Oval gold ladies' watch with textured dial and woven bracelet." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="TISSSOT VINTAGE  (11).jpg" alt="Tissot Vintage Ladies – Oval Gold" loading="lazy"><strong>Tissot Vintage Ladies – Oval Gold</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Tissot Stylist – Vintage Silver Dial" data-model="AC-TIS-12 (catalog design)" data-description="Tonneau-shape Stylist with silver sunburst dial and black leather strap." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="TISSSOT VINTAGE  (12).jpg" alt="Tissot Stylist – Vintage Silver Dial" loading="lazy"><strong>Tissot Stylist – Vintage Silver Dial</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Tissot Odaci-T – Blue Dial" data-model="Odaci-T" data-description="Rectangular steel watch with blue gradient dial and slim bracelet." data-movement="Quartz" data-material="Stainless steel" data-case="Approx. 23 x 29 mm" data-water="30 m" data-warranty=""><img src="TISSSOT VINTAGE  (13).jpg" alt="Tissot Odaci-T – Blue Dial" loading="lazy"><strong>Tissot Odaci-T – Blue Dial</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Tissot Vintage Automatic – Champagne Dial" data-model="AC-TIS-14 (catalog design)" data-description="Gold-tone automatic with champagne dial, date and black strap." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="TISSSOT VINTAGE  (14).jpg" alt="Tissot Vintage Automatic – Champagne Dial" loading="lazy"><strong>Tissot Vintage Automatic – Champagne Dial</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Tissot Stylist – Roman Numeral Dial" data-model="AC-TIS-15 (catalog design)" data-description="Tonneau case with bronze-green gradient dial and Roman numerals on a teal strap." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="TISSSOT VINTAGE  (15).png" alt="Tissot Stylist – Roman Numeral Dial" loading="lazy"><strong>Tissot Stylist – Roman Numeral Dial</strong><small>Price on request</small></button>
+      </div>
+
+      <!-- LONGINES: 15 PRODUCTS -->
+      <div class="product-grid" data-group="vintage/longines">
+        <button type="button" class="product" data-name="Longines Vintage Ladies Diamond Bracelet" data-model="AC-LON-01 (catalog design)" data-description="Vintage ladies' cocktail watch set with diamonds on a diamond bracelet. A jewellery piece first, watch second." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="LONGINES VINTAGE (1).jpg" alt="Longines Vintage Ladies Diamond Bracelet" loading="lazy"><strong>Longines Vintage Ladies Diamond Bracelet</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Longines Vintage Automatic – Date Steel" data-model="AC-LON-02 (catalog design)" data-description="Vintage Longines automatic with silver sunburst dial, date window and beads-of-rice bracelet." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="LONGINES VINTAGE (2).jpg" alt="Longines Vintage Automatic – Date Steel" loading="lazy"><strong>Longines Vintage Automatic – Date Steel</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Longines Vintage Rose Gold – Rectangular" data-model="AC-LON-03 (catalog design)" data-description="1940s-style rectangular dress watch in rose gold with fancy lugs and black strap." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="LONGINES VINTAGE (3).jpg" alt="Longines Vintage Rose Gold – Rectangular" loading="lazy"><strong>Longines Vintage Rose Gold – Rectangular</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Longines Vintage Steel – Small Seconds" data-model="AC-LON-04 (catalog design)" data-description="Classic steel dress watch with Arabic numerals, small seconds and black leather strap." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="LONGINES VINTAGE (4).jpg" alt="Longines Vintage Steel – Small Seconds" loading="lazy"><strong>Longines Vintage Steel – Small Seconds</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Longines Conquest Heritage – Silver Dial" data-model="Conquest Heritage" data-description="Heritage-inspired automatic with silver sunray dial, gold-tone hands and brown leather strap." data-movement="Automatic, L888 (approx. 72h)" data-material="Stainless steel, leather strap" data-case="38 mm" data-water="30 m" data-warranty=""><img src="LONGINES VINTAGE (5).jpg" alt="Longines Conquest Heritage – Silver Dial" loading="lazy"><strong>Longines Conquest Heritage – Silver Dial</strong><small>PKR 938,000</small></button>
+        <button type="button" class="product" data-name="Longines Vintage Gold – Date Cushion" data-model="AC-LON-06 (catalog design)" data-description="Gold-cap cushion case with silver dial, date and black strap." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="LONGINES VINTAGE (6).jpg" alt="Longines Vintage Gold – Date Cushion" loading="lazy"><strong>Longines Vintage Gold – Date Cushion</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Longines Vintage Gold – Small Seconds" data-model="AC-LON-07 (catalog design)" data-description="1950s gold dress watch with champagne dial, small seconds and tan leather strap." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="LONGINES VINTAGE (7).jpg" alt="Longines Vintage Gold – Small Seconds" loading="lazy"><strong>Longines Vintage Gold – Small Seconds</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Longines Vintage Square – Gold" data-model="AC-LON-08 (catalog design)" data-description="Square gold case with champagne dial and brown croc-pattern strap." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="LONGINES VINTAGE (8).jpg" alt="Longines Vintage Square – Gold" loading="lazy"><strong>Longines Vintage Square – Gold</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Longines Heritage Rectangular – Small Seconds" data-model="Longines Heritage Rectangular" data-description="Art Deco rectangular watch with silver dial, Arabic numerals, blue hands and small seconds." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="LONGINES VINTAGE (9).jpg" alt="Longines Heritage Rectangular – Small Seconds" loading="lazy"><strong>Longines Heritage Rectangular – Small Seconds</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Longines Conquest Heritage – Brown Dial" data-model="Conquest Heritage Brown" data-description="Conquest Heritage with brown sunray dial and dark croc-pattern leather strap." data-movement="Automatic, L888 (approx. 72h)" data-material="Stainless steel, leather strap" data-case="38 mm" data-water="30 m" data-warranty=""><img src="LONGINES VINTAGE (10).jpg" alt="Longines Conquest Heritage – Brown Dial" loading="lazy"><strong>Longines Conquest Heritage – Brown Dial</strong><small>PKR 938,000</small></button>
+        <button type="button" class="product" data-name="Longines Conquest Heritage – Steel Bracelet" data-model="Conquest Heritage Bracelet" data-description="Silver dial Conquest Heritage on a steel bracelet." data-movement="Automatic, L888 (approx. 72h)" data-material="Stainless steel" data-case="38 mm" data-water="30 m" data-warranty=""><img src="LONGINES VINTAGE (11).jpg" alt="Longines Conquest Heritage – Steel Bracelet" loading="lazy"><strong>Longines Conquest Heritage – Steel Bracelet</strong><small>PKR 938,000</small></button>
+        <button type="button" class="product" data-name="Longines Vintage Automatic – Silver Dial (II)" data-model="AC-LON-12 (catalog design)" data-description="Vintage Longines automatic with silver dial, date and beads-of-rice bracelet." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="LONGINES VINTAGE (12).jpg" alt="Longines Vintage Automatic – Silver Dial (II)" loading="lazy"><strong>Longines Vintage Automatic – Silver Dial (II)</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Longines Vintage Ladies – Mesh Bracelet" data-model="AC-LON-13 (catalog design)" data-description="Slim ladies' dress watch with white dial and steel mesh bracelet." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="LONGINES VINTAGE (13).jpg" alt="Longines Vintage Ladies – Mesh Bracelet" loading="lazy"><strong>Longines Vintage Ladies – Mesh Bracelet</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Longines Vintage Tonneau – Mesh Bracelet" data-model="AC-LON-14 (catalog design)" data-description="Cushion-shaped vintage Longines with grey dial and steel mesh bracelet." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="LONGINES VINTAGE (14).jpg" alt="Longines Vintage Tonneau – Mesh Bracelet" loading="lazy"><strong>Longines Vintage Tonneau – Mesh Bracelet</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Longines DolceVita – Diamond Bezel" data-model="DolceVita Quartz" data-description="Elegant rectangular DolceVita with silver dial, small seconds and diamond-set bezel." data-movement="Quartz" data-material="Stainless steel, diamonds" data-case="Approx. 23 x 37 mm" data-water="30 m" data-warranty=""><img src="LONGINES VINTAGE (15).jpg" alt="Longines DolceVita – Diamond Bezel" loading="lazy"><strong>Longines DolceVita – Diamond Bezel</strong><small>PKR 822,000</small></button>
+      </div>
+
+      <!-- Omega: 15 PRODUCTS -->
+      <div class="product-grid" data-group="vintage/omega">
+        <button type="button" class="product" data-name="Omega Seamaster Automatic – Date, Turquoise Strap" data-model="AC-OMG-01 (catalog design)" data-description="Vintage steel Seamaster with silver dial, date window and a fresh turquoise leather strap." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="OMEGA VINTAGE (1).avif" alt="Omega Seamaster Automatic – Date, Turquoise Strap" loading="lazy"><strong>Omega Seamaster Automatic – Date, Turquoise Strap</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Omega Vintage Dress Watch – Steel" data-model="AC-OMG-02 (catalog design)" data-description="Slim vintage Omega dress watch with silver dial and baton markers on a black strap." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="OMEGA VINTAGE (2).avif" alt="Omega Vintage Dress Watch – Steel" loading="lazy"><strong>Omega Vintage Dress Watch – Steel</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Omega Seamaster – Beads-of-Rice Bracelet" data-model="AC-OMG-03 (catalog design)" data-description="Vintage Seamaster with cream dial, date and a classic beads-of-rice steel bracelet." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="OMEGA VINTAGE (4).jpg" alt="Omega Seamaster – Beads-of-Rice Bracelet" loading="lazy"><strong>Omega Seamaster – Beads-of-Rice Bracelet</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Omega Seamaster Gold Cap – Date" data-model="AC-OMG-04 (catalog design)" data-description="Gold-capped Seamaster with champagne dial, date window and brown leather strap." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="OMEGA VINTAGE (5).jpg" alt="Omega Seamaster Gold Cap – Date" loading="lazy"><strong>Omega Seamaster Gold Cap – Date</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Omega Seamaster Automatic – Steel Bracelet" data-model="AC-OMG-05 (catalog design)" data-description="Steel Seamaster with silver dial and date on its matching bracelet." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="OMEGA VINTAGE (6).jpg" alt="Omega Seamaster Automatic – Steel Bracelet" loading="lazy"><strong>Omega Seamaster Automatic – Steel Bracelet</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Omega Seamaster – Black Dial Gold" data-model="AC-OMG-06 (catalog design)" data-description="Gold case with a dark black dial, gold markers and date, on a suede strap." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="OMEGA VINTAGE (7).jpg" alt="Omega Seamaster – Black Dial Gold" loading="lazy"><strong>Omega Seamaster – Black Dial Gold</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Omega Seamaster De Ville – Gold, Date" data-model="AC-OMG-07 (catalog design)" data-description="Gold-tone De Ville with silver dial, gold baton markers, date and tan leather strap." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="OMEGA VINTAGE (3).avif" alt="Omega Seamaster De Ville – Gold, Date" loading="lazy"><strong>Omega Seamaster De Ville – Gold, Date</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Omega Seamaster 600 – Steel, Black Strap" data-model="AC-OMG-08 (catalog design)" data-description="Steel Seamaster 600 with silver dial, date and black leather strap." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="OMEGA VINTAGE (8).jpg" alt="Omega Seamaster 600 – Steel, Black Strap" loading="lazy"><strong>Omega Seamaster 600 – Steel, Black Strap</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Omega Seamaster – Blue Dial, Steel Bracelet" data-model="AC-OMG-09 (catalog design)" data-description="Sporty steel Omega with sunburst blue dial, date and steel bracelet." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="OMEGA VINTAGE (9).jpg" alt="Omega Seamaster – Blue Dial, Steel Bracelet" loading="lazy"><strong>Omega Seamaster – Blue Dial, Steel Bracelet</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Omega De Ville Quartz – Black &amp; Gold" data-model="AC-OMG-10 (catalog design)" data-description="1980s De Ville with black dial, gold-tone bezel and black and gold link bracelet." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="OMEGA VINTAGE (10).jpg" alt="Omega De Ville Quartz – Black &amp; Gold" loading="lazy"><strong>Omega De Ville Quartz – Black &amp; Gold</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Omega Genève – Day-Date Steel" data-model="AC-OMG-11 (catalog design)" data-description="1970s Omega Genève with silver dial, day-date window and steel bracelet." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="OMEGA VINTAGE (11).jpg" alt="Omega Genève – Day-Date Steel" loading="lazy"><strong>Omega Genève – Day-Date Steel</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Omega Seamaster – Blue Dial (1970s)" data-model="AC-OMG-12 (catalog design)" data-description="1970s cushion-case Seamaster with blue sunburst dial and date." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="OMEGA VINTAGE (12).jpg" alt="Omega Seamaster – Blue Dial (1970s)" loading="lazy"><strong>Omega Seamaster – Blue Dial (1970s)</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Omega Seamaster De Ville – Gold Mesh" data-model="AC-OMG-13 (catalog design)" data-description="Gold De Ville with silver dial and a gold mesh bracelet." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="OMEGA VINTAGE (13).jpg" alt="Omega Seamaster De Ville – Gold Mesh" loading="lazy"><strong>Omega Seamaster De Ville – Gold Mesh</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Omega Vintage Black Dial Automatic" data-model="AC-OMG-14 (catalog design)" data-description="Black dial dress-sport watch with Arabic 12-3-9 numerals and luminous hands." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="OMEGA VINTAGE (14).jpg" alt="Omega Vintage Black Dial Automatic" loading="lazy"><strong>Omega Vintage Black Dial Automatic</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Omega Seamaster Gold Cap – Black Dial" data-model="AC-OMG-15 (catalog design)" data-description="Gold-capped Seamaster with black dial, gold baton markers and burgundy leather strap." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="OMEGA VINTAGE (15).jpg" alt="Omega Seamaster Gold Cap – Black Dial" loading="lazy"><strong>Omega Seamaster Gold Cap – Black Dial</strong><small>Price on request</small></button>
+      </div>
+
+      <!-- CASIO: 15 PRODUCTS -->
+      <div class="product-grid" data-group="smart/samsung">
+        <button type="button" class="product" data-name="Samsung Galaxy Watch Ultra – White" data-model="Galaxy Watch Ultra 47mm" data-description="Samsung's rugged flagship with titanium case, bright AMOLED display, GPS and advanced health and sports tracking." data-movement="Smartwatch, Wear OS (One UI Watch), Exynos W1000" data-material="Titanium case, sapphire glass, ocean-style band" data-case="47 mm" data-water="10 ATM + IP68, MIL-STD-810H" data-warranty=""><img src="SAMS smart 1.png" alt="Samsung Galaxy Watch Ultra – White" loading="lazy"><strong>Samsung Galaxy Watch Ultra – White</strong><small>PKR 179,000</small></button>
+        <button type="button" class="product" data-name="Samsung Galaxy Watch7 – Black" data-model="Galaxy Watch7 44mm" data-description="Fast, slim smartwatch with AMOLED display, BioActive sensor and sleep, heart and body composition tracking." data-movement="Smartwatch, Wear OS (One UI Watch), Exynos W1000" data-material="Aluminium case, sport band" data-case="44 mm" data-water="5 ATM + IP68" data-warranty=""><img src="SAMS smart 2.png" alt="Samsung Galaxy Watch7 – Black" loading="lazy"><strong>Samsung Galaxy Watch7 – Black</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Samsung Galaxy Watch – Graphite" data-model="Galaxy Watch6 44mm" data-description="Round Galaxy Watch with AMOLED display, health tracking and Wear OS apps (verify exact generation)." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="SAMS smart 3.png" alt="Samsung Galaxy Watch – Graphite" loading="lazy"><strong>Samsung Galaxy Watch – Graphite</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Samsung Galaxy Watch – White" data-model="Galaxy Watch6 40mm" data-description="Compact Galaxy Watch in white with AMOLED display and health tracking (verify exact generation)." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="SAMS smart 4.png" alt="Samsung Galaxy Watch – White" loading="lazy"><strong>Samsung Galaxy Watch – White</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Samsung Galaxy Watch Ultra – Navy Blue" data-model="Galaxy Watch Ultra 47mm Blue" data-description="Ultra with navy ocean-style band, built for outdoor sports, diving and long battery life." data-movement="Smartwatch, Wear OS (One UI Watch), Exynos W1000" data-material="Titanium case, sapphire glass, ocean-style band" data-case="47 mm" data-water="10 ATM + IP68, MIL-STD-810H" data-warranty=""><img src="SAMS smart 5.png" alt="Samsung Galaxy Watch Ultra – Navy Blue" loading="lazy"><strong>Samsung Galaxy Watch Ultra – Navy Blue</strong><small>PKR 179,000</small></button>
+        <button type="button" class="product" data-name="Samsung Galaxy Watch4 Classic – Silver" data-model="Galaxy Watch4 Classic 46mm" data-description="Rotating physical bezel with stainless steel case. A classic watch feel with smart features." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="SAMS smart 6.png" alt="Samsung Galaxy Watch4 Classic – Silver" loading="lazy"><strong>Samsung Galaxy Watch4 Classic – Silver</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Samsung Collection AC-SAM-07" data-model="AC-SAM-07 (catalog design)" data-description="Samsung collection, item 7. Catalog design reference. Manufacturer model and specifications require confirmation." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="SAMS smart 7.png" alt="Samsung Collection AC-SAM-07" loading="lazy"><strong>Samsung Collection AC-SAM-07</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Samsung Galaxy Watch5 – Sapphire Blue" data-model="Galaxy Watch5 44mm" data-description="Galaxy Watch5 with sapphire crystal display, long battery life and health sensors." data-movement="Smartwatch, Wear OS (One UI Watch) (Wear OS 3)" data-material="Armor aluminium, sport band" data-case="44 mm" data-water="5 ATM + IP68" data-warranty=""><img src="SAMS smart 8.png" alt="Samsung Galaxy Watch5 – Sapphire Blue" loading="lazy"><strong>Samsung Galaxy Watch5 – Sapphire Blue</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Samsung Galaxy Fit3 – Pink" data-model="Galaxy Fit3" data-description="Light fitness band with large 1.6&quot; AMOLED display, sleep and heart-rate tracking and long battery life." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="SAMS smart 9.png" alt="Samsung Galaxy Fit3 – Pink" loading="lazy"><strong>Samsung Galaxy Fit3 – Pink</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Samsung Collection AC-SAM-10" data-model="AC-SAM-10 (catalog design)" data-description="Samsung collection, item 10. Catalog design reference. Manufacturer model and specifications require confirmation." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="SAMS smart 10.png" alt="Samsung Collection AC-SAM-10" loading="lazy"><strong>Samsung Collection AC-SAM-10</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Samsung Galaxy Watch FE – Light Blue" data-model="Galaxy Watch FE 40mm" data-description="Affordable Galaxy Watch with sleep, heart rate and fitness tracking and a bright AMOLED screen." data-movement="Smartwatch, Wear OS (One UI Watch)" data-material="Aluminium case, sport band" data-case="40 mm" data-water="5 ATM + IP68" data-warranty=""><img src="SAMS smart 11.png" alt="Samsung Galaxy Watch FE – Light Blue" loading="lazy"><strong>Samsung Galaxy Watch FE – Light Blue</strong><small>PKR 55,000</small></button>
+        <button type="button" class="product" data-name="Samsung Collection AC-SAM-12" data-model="AC-SAM-12 (catalog design)" data-description="Samsung collection, item 12. Catalog design reference. Manufacturer model and specifications require confirmation." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="SAMS smart 12.png" alt="Samsung Collection AC-SAM-12" loading="lazy"><strong>Samsung Collection AC-SAM-12</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Samsung Galaxy Watch4 – Green" data-model="Galaxy Watch4 44mm" data-description="Galaxy Watch4 in green with AMOLED display, body composition and sleep tracking." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="SAMS smart 13.png" alt="Samsung Galaxy Watch4 – Green" loading="lazy"><strong>Samsung Galaxy Watch4 – Green</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Samsung Galaxy Watch (2018) – 46mm Silver" data-model="Galaxy Watch 46mm (2018)" data-description="Original Galaxy Watch with rotating bezel and long battery life." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="SAMS smart 14.png" alt="Samsung Galaxy Watch (2018) – 46mm Silver" loading="lazy"><strong>Samsung Galaxy Watch (2018) – 46mm Silver</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Samsung Collection AC-SAM-15" data-model="AC-SAM-15 (catalog design)" data-description="Samsung collection, item 15. Catalog design reference. Manufacturer model and specifications require confirmation." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="SAMS smart 15.png" alt="Samsung Collection AC-SAM-15" loading="lazy"><strong>Samsung Collection AC-SAM-15</strong><small>Price on request</small></button>
+      </div>
+
+      <!-- GARMIN: 15 PRODUCTS -->
+      <div class="product-grid" data-group="smart/garmin">
+        <button type="button" class="product" data-name="Garmin Venu 3 – Black" data-model="Venu 3 45mm" data-description="AMOLED smartwatch with sleep coach, energy monitor, built-in GPS and phone calls via Bluetooth. Battery up to about 14 days." data-movement="GPS smartwatch (Garmin OS)" data-material="Stainless steel bezel, silicone band" data-case="45 mm" data-water="5 ATM" data-warranty=""><img src="GARMIN SMART (1).jpg" alt="Garmin Venu 3 – Black" loading="lazy"><strong>Garmin Venu 3 – Black</strong><small>PKR 83,000</small></button>
+        <button type="button" class="product" data-name="Garmin Forerunner 265S – White &amp; Mint" data-model="Forerunner 265S" data-description="Running watch with AMOLED display, training readiness, multi-band GPS and detailed run metrics. Battery up to about 15 days (smart mode)." data-movement="GPS smartwatch (Garmin OS)" data-material="Fibre-reinforced polymer case, silicone band" data-case="42 mm" data-water="5 ATM" data-warranty=""><img src="GARMIN SMART (2).jpg" alt="Garmin Forerunner 265S – White &amp; Mint" loading="lazy"><strong>Garmin Forerunner 265S – White &amp; Mint</strong><small>PKR 83,000</small></button>
+        <button type="button" class="product" data-name="Garmin Forerunner 265 – Blue" data-model="Forerunner 265" data-description="AMOLED running and triathlon watch with training readiness, music and GPS. Battery up to about 13 days." data-movement="GPS smartwatch (Garmin OS)" data-material="Fibre-reinforced polymer case, silicone band" data-case="46 mm" data-water="5 ATM" data-warranty=""><img src="GARMIN SMART (3).jpg" alt="Garmin Forerunner 265 – Blue" loading="lazy"><strong>Garmin Forerunner 265 – Blue</strong><small>PKR 83,000</small></button>
+        <button type="button" class="product" data-name="Garmin Venu 3S – Soft Gold &amp; Sand" data-model="Venu 3S 41mm" data-description="Smaller Venu 3 with AMOLED display, health and sleep tracking and GPS." data-movement="GPS smartwatch (Garmin OS)" data-material="Stainless steel bezel, silicone band" data-case="41 mm" data-water="5 ATM" data-warranty=""><img src="GARMIN SMART (4).jpg" alt="Garmin Venu 3S – Soft Gold &amp; Sand" loading="lazy"><strong>Garmin Venu 3S – Soft Gold &amp; Sand</strong><small>PKR 97,000</small></button>
+        <button type="button" class="product" data-name="Garmin Forerunner 45 – Black" data-model="Forerunner 45" data-description="Entry-level GPS running watch with heart-rate tracking, activity tracking and smart notifications. Battery up to about 7 days." data-movement="GPS running watch" data-material="Polymer case, silicone band" data-case="42 mm" data-water="5 ATM" data-warranty=""><img src="GARMIN SMART (5).jpg" alt="Garmin Forerunner 45 – Black" loading="lazy"><strong>Garmin Forerunner 45 – Black</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Garmin Vivoactive 4 – Black Slate" data-model="Vivoactive 4 45mm" data-description="Smartwatch with GPS, Garmin Pay, music storage and health tracking. Battery up to about 8 days." data-movement="GPS smartwatch (Garmin OS)" data-material="Stainless steel bezel, silicone band" data-case="45 mm" data-water="5 ATM" data-warranty=""><img src="GARMIN SMART (6).jpg" alt="Garmin Vivoactive 4 – Black Slate" loading="lazy"><strong>Garmin Vivoactive 4 – Black Slate</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Garmin Fenix 5 – Slate Grey" data-model="Fenix 5 47mm" data-description="Rugged multisport GPS watch with topographic maps option, wrist heart rate and long battery life. Older model, price depends on condition." data-movement="Multisport GPS watch" data-material="Stainless steel bezel, silicone band" data-case="47 mm" data-water="10 ATM" data-warranty=""><img src="GARMIN SMART (7).jpg" alt="Garmin Fenix 5 – Slate Grey" loading="lazy"><strong>Garmin Fenix 5 – Slate Grey</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Garmin Venu 3S – Peach Gold" data-model="Venu 3S Peach Gold" data-description="Compact AMOLED smartwatch in a soft peach and gold finish, with GPS, sleep coach and health tracking." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="GARMIN SMART (8).jpg" alt="Garmin Venu 3S – Peach Gold" loading="lazy"><strong>Garmin Venu 3S – Peach Gold</strong><small>PKR 97,000</small></button>
+        <button type="button" class="product" data-name="Garmin Vivomove Style – Cream Gold" data-model="Vivomove Style" data-description="Hybrid smartwatch with real hands and a hidden touchscreen. Tracks steps, sleep and heart rate. Battery up to about 5 days." data-movement="Hybrid smartwatch" data-material="Stainless steel, woven nylon band" data-case="42 mm" data-water="5 ATM" data-warranty=""><img src="GARMIN SMART (9).jpg" alt="Garmin Vivomove Style – Cream Gold" loading="lazy"><strong>Garmin Vivomove Style – Cream Gold</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Garmin Vivoactive 5 – Orchid" data-model="Vivoactive 5" data-description="Slim AMOLED smartwatch with GPS, sleep coach and 30+ sports apps. Battery up to about 11 days." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="GARMIN SMART (10).jpg" alt="Garmin Vivoactive 5 – Orchid" loading="lazy"><strong>Garmin Vivoactive 5 – Orchid</strong><small>PKR 59,000</small></button>
+        <button type="button" class="product" data-name="Garmin Lily 2 Classic – Dark Bronze" data-model="Lily 2 Classic" data-description="Small, stylish smartwatch with a hidden display and leather strap, made for women. Battery up to about 5 days." data-movement="Smartwatch (Garmin OS)" data-material="Stainless steel, leather band" data-case="35 mm" data-water="5 ATM" data-warranty=""><img src="GARMIN SMART (11).jpg" alt="Garmin Lily 2 Classic – Dark Bronze" loading="lazy"><strong>Garmin Lily 2 Classic – Dark Bronze</strong><small>PKR 69,000</small></button>
+        <button type="button" class="product" data-name="Garmin Vivomove Sport – Ivory" data-model="Vivomove Sport" data-description="Hybrid smartwatch with analog hands and touchscreen display for health and notifications." data-movement="Hybrid smartwatch" data-material="Polymer case, silicone band" data-case="40 mm" data-water="5 ATM" data-warranty=""><img src="GARMIN SMART (12).jpg" alt="Garmin Vivomove Sport – Ivory" loading="lazy"><strong>Garmin Vivomove Sport – Ivory</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Garmin Forerunner 255 – Aqua" data-model="Forerunner 255" data-description="Running watch with training readiness, multi-band GPS and long battery life up to about 14 days." data-movement="GPS smartwatch (Garmin OS)" data-material="Fibre-reinforced polymer case, silicone band" data-case="46 mm" data-water="5 ATM" data-warranty=""><img src="GARMIN SMART (13).jpg" alt="Garmin Forerunner 255 – Aqua" loading="lazy"><strong>Garmin Forerunner 255 – Aqua</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Garmin Vivoactive 6 – Cream Gold" data-model="Vivoactive 6" data-description="Slim AMOLED smartwatch with sleep coach, GPS and daily workout suggestions." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="GARMIN SMART (14).jpg" alt="Garmin Vivoactive 6 – Cream Gold" loading="lazy"><strong>Garmin Vivoactive 6 – Cream Gold</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Garmin Fenix 8 AMOLED – Orange" data-model="Fenix 8 AMOLED 47mm" data-description="Premium multisport watch with AMOLED display, dive-ready build, built-in flashlight option and very long battery life." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="GARMIN SMART (15).jpg" alt="Garmin Fenix 8 AMOLED – Orange" loading="lazy"><strong>Garmin Fenix 8 AMOLED – Orange</strong><small>PKR 207,000</small></button>
+      </div>
+
+      <!-- APPLE WATCH: 15 PRODUCTS -->
+      <div class="product-grid" data-group="smart/apple-watch">
+        <button type="button" class="product" data-name="Apple Watch Series 9 – Stainless Gold, Milanese Loop" data-model="Apple Watch Series 9 Stainless Steel" data-description="Gold stainless steel Apple Watch with sapphire glass, always-on Retina display, ECG, blood oxygen and GPS + Cellular." data-movement="Smartwatch, watchOS (Apple S-series chip)" data-material="Gold stainless steel case, Milanese Loop" data-case="41 / 45 mm" data-water="50 m" data-warranty=""><img src="APPLE SMART 1 (1).jpg" alt="Apple Watch Series 9 – Stainless Gold, Milanese Loop" loading="lazy"><strong>Apple Watch Series 9 – Stainless Gold, Milanese Loop</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Apple Watch Series 9 – Graphite Steel, Link Bracelet" data-model="Apple Watch Series 9 Stainless Steel" data-description="Graphite stainless steel Apple Watch with black metal link bracelet, sapphire glass and cellular option." data-movement="Smartwatch, watchOS (Apple S-series chip)" data-material="Graphite stainless steel, link bracelet" data-case="41 / 45 mm" data-water="50 m" data-warranty=""><img src="APPLE SMART 1 (2).jpg" alt="Apple Watch Series 9 – Graphite Steel, Link Bracelet" loading="lazy"><strong>Apple Watch Series 9 – Graphite Steel, Link Bracelet</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Apple Watch Series 10 – Starlight, Magnetic Band" data-model="Apple Watch Series 10" data-description="Thin Apple Watch with a large wide-angle display, fast charging, sleep apnea notifications and fitness tracking." data-movement="Smartwatch, watchOS (Apple S-series chip)" data-material="Aluminium case, magnetic link band" data-case="42 / 46 mm" data-water="50 m" data-warranty=""><img src="APPLE SMART 1 (3).jpg" alt="Apple Watch Series 10 – Starlight, Magnetic Band" loading="lazy"><strong>Apple Watch Series 10 – Starlight, Magnetic Band</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Apple Watch Series 9 – Pink, Milanese Loop" data-model="Apple Watch Series 9" data-description="Pink aluminium Apple Watch with pink Milanese mesh loop, double tap gesture and bright always-on display." data-movement="Smartwatch, watchOS (Apple S-series chip)" data-material="Aluminium case, Milanese loop" data-case="41 / 45 mm" data-water="50 m" data-warranty=""><img src="APPLE SMART 1 (4).jpg" alt="Apple Watch Series 9 – Pink, Milanese Loop" loading="lazy"><strong>Apple Watch Series 9 – Pink, Milanese Loop</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Apple Watch – Silver Steel Link Band" data-model="Apple Watch Series (silver, verify)" data-description="Silver Apple Watch with metal link bracelet. Confirm the exact series and case size before listing." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="APPLE SMART 1 (5).jpg" alt="Apple Watch – Silver Steel Link Band" loading="lazy"><strong>Apple Watch – Silver Steel Link Band</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Apple Watch Ultra 2 – Orange Alpine Loop" data-model="Apple Watch Ultra 2" data-description="Apple's most rugged watch with 49 mm titanium case, dual-frequency GPS, up to 36 hours battery and a bright 3000-nit display." data-movement="Smartwatch, watchOS (Apple S-series chip)" data-material="Titanium case, Alpine Loop" data-case="49 mm" data-water="100 m (dive rated to 40 m)" data-warranty=""><img src="APPLE SMART 1 (6).jpg" alt="Apple Watch Ultra 2 – Orange Alpine Loop" loading="lazy"><strong>Apple Watch Ultra 2 – Orange Alpine Loop</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Apple Watch Ultra 2 – Titanium Milanese Loop" data-model="Apple Watch Ultra 2" data-description="Natural titanium Ultra 2 with titanium Milanese Loop, action button and precision GPS." data-movement="Smartwatch, watchOS (Apple S-series chip)" data-material="Titanium case, titanium Milanese Loop" data-case="49 mm" data-water="100 m (dive rated to 40 m)" data-warranty=""><img src="APPLE SMART 1 (7).jpg" alt="Apple Watch Ultra 2 – Titanium Milanese Loop" loading="lazy"><strong>Apple Watch Ultra 2 – Titanium Milanese Loop</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Apple Watch Ultra 2 – Titanium Link Bracelet" data-model="Apple Watch Ultra 2" data-description="Rugged Ultra 2 with titanium link bracelet, built for sport, diving and outdoor use." data-movement="Smartwatch, watchOS (Apple S-series chip)" data-material="Titanium case, titanium bracelet" data-case="49 mm" data-water="100 m (dive rated to 40 m)" data-warranty=""><img src="APPLE SMART 1 (8).jpg" alt="Apple Watch Ultra 2 – Titanium Link Bracelet" loading="lazy"><strong>Apple Watch Ultra 2 – Titanium Link Bracelet</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Apple Watch Series 10 – Purple Magnetic Band" data-model="Apple Watch Series 10" data-description="Purple aluminium Apple Watch with matching magnetic link band and large display." data-movement="Smartwatch, watchOS (Apple S-series chip)" data-material="Aluminium case, magnetic link band" data-case="42 / 46 mm" data-water="50 m" data-warranty=""><img src="APPLE SMART 1 (9).jpg" alt="Apple Watch Series 10 – Purple Magnetic Band" loading="lazy"><strong>Apple Watch Series 10 – Purple Magnetic Band</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Apple Watch (1st Generation) – Stainless Link Bracelet" data-model="Apple Watch (2015) Stainless Steel" data-description="Original Apple Watch with stainless steel case and link bracelet. A collector's piece; works with older iPhones only." data-movement="Smartwatch, early watchOS (S1)" data-material="Stainless steel, link bracelet" data-case="38 / 42 mm" data-water="IPX7 (splash only)" data-warranty=""><img src="APPLE SMART 1 (10).jpg" alt="Apple Watch (1st Generation) – Stainless Link Bracelet" loading="lazy"><strong>Apple Watch (1st Generation) – Stainless Link Bracelet</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Apple Watch Series 9 – Silver, Red Band" data-model="Apple Watch Series 9" data-description="Silver aluminium Apple Watch with red silicone band, fitness tracking and GPS." data-movement="Smartwatch, watchOS (Apple S-series chip)" data-material="Aluminium case, silicone band" data-case="41 / 45 mm" data-water="50 m" data-warranty=""><img src="APPLE SMART 1 (11).jpg" alt="Apple Watch Series 9 – Silver, Red Band" loading="lazy"><strong>Apple Watch Series 9 – Silver, Red Band</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Apple Watch Series 9 – Midnight, Blue Braided Loop" data-model="Apple Watch Series 9" data-description="Midnight aluminium Apple Watch with blue braided Solo Loop." data-movement="Smartwatch, watchOS (Apple S-series chip)" data-material="Aluminium case, braided Solo Loop" data-case="41 / 45 mm" data-water="50 m" data-warranty=""><img src="APPLE SMART 1 (12).jpg" alt="Apple Watch Series 9 – Midnight, Blue Braided Loop" loading="lazy"><strong>Apple Watch Series 9 – Midnight, Blue Braided Loop</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Apple Watch Ultra 2 – Black Titanium, Link Bracelet" data-model="Apple Watch Ultra 2 Black Titanium" data-description="Black titanium Ultra with link bracelet and dark display for sport and outdoor use." data-movement="Smartwatch, watchOS (Apple S-series chip)" data-material="Black titanium, link bracelet" data-case="49 mm" data-water="100 m (dive rated to 40 m)" data-warranty=""><img src="APPLE SMART 1 (13).jpg" alt="Apple Watch Ultra 2 – Black Titanium, Link Bracelet" loading="lazy"><strong>Apple Watch Ultra 2 – Black Titanium, Link Bracelet</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Apple Watch Series 9 – Midnight, Brown Loop" data-model="Apple Watch Series 9" data-description="Midnight aluminium Apple Watch with brown elastic band." data-movement="Smartwatch, watchOS (Apple S-series chip)" data-material="Aluminium case, elastic band" data-case="41 / 45 mm" data-water="50 m" data-warranty=""><img src="APPLE SMART 1 (14).jpg" alt="Apple Watch Series 9 – Midnight, Brown Loop" loading="lazy"><strong>Apple Watch Series 9 – Midnight, Brown Loop</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Apple Watch – Gold Aluminium, Pink Band" data-model="Apple Watch Series (gold, verify generation)" data-description="Gold aluminium Apple Watch with pink silicone band. Confirm the series generation before listing." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="APPLE SMART 1 (15).jpg" alt="Apple Watch – Gold Aluminium, Pink Band" loading="lazy"><strong>Apple Watch – Gold Aluminium, Pink Band</strong><small>Price on request</small></button>
+      </div>
+
+      <!-- h: 15 PRODUCTS -->
+      <div class="product-grid" data-group="smart/huawei">
+        <button type="button" class="product" data-name="Huawei Watch Fit 3 – Lavender" data-model="Watch Fit 3" data-description="Slim square AMOLED smartwatch with fitness and sleep tracking. Battery up to about 10 days." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="HUAWEI SMART  (1).jpg" alt="Huawei Watch Fit 3 – Lavender" loading="lazy"><strong>Huawei Watch Fit 3 – Lavender</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Huawei Watch Ultimate – Blue &amp; White" data-model="Watch Ultimate Voyage Blue" data-description="Premium rugged watch with liquid metal case, sapphire glass and dive mode. Built for outdoor and diving use." data-movement="Smartwatch, HarmonyOS" data-material="Liquid metal case, ceramic bezel, fluoroelastomer band" data-case="48.5 mm" data-water="100 m, dive-certified to 30 m" data-warranty=""><img src="HUAWEI SMART  (2).jpg" alt="Huawei Watch Ultimate – Blue &amp; White" loading="lazy"><strong>Huawei Watch Ultimate – Blue &amp; White</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Huawei Watch GT 2 Pro – Nebula Grey" data-model="Watch GT 2 Pro" data-description="Titanium watch with sapphire glass and grey leather strap. Battery up to about 2 weeks." data-movement="Smartwatch, Huawei LiteOS" data-material="Titanium case, leather strap" data-case="46.7 mm" data-water="5 ATM" data-warranty=""><img src="HUAWEI SMART  (3).jpg" alt="Huawei Watch GT 2 Pro – Nebula Grey" loading="lazy"><strong>Huawei Watch GT 2 Pro – Nebula Grey</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Huawei Watch GT 3 – Rose Gold Mesh" data-model="Watch GT 3 42mm Elegant" data-description="Slim 42 mm watch with rose gold stainless steel mesh strap, AMOLED display and health tracking." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="HUAWEI SMART  (4).jpg" alt="Huawei Watch GT 3 – Rose Gold Mesh" loading="lazy"><strong>Huawei Watch GT 3 – Rose Gold Mesh</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Huawei Watch GT 4 – Black, 46mm" data-model="Watch GT 4 46mm" data-description="Round AMOLED watch with stainless steel case, running and sleep tracking, up to about 14 days battery." data-movement="Smartwatch, HarmonyOS" data-material="Stainless steel case, fluoroelastomer strap" data-case="46 mm" data-water="5 ATM" data-warranty=""><img src="HUAWEI SMART  (5).jpg" alt="Huawei Watch GT 4 – Black, 46mm" loading="lazy"><strong>Huawei Watch GT 4 – Black, 46mm</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Huawei Band 9 – Rose Gold" data-model="Band 9" data-description="Slim fitness band with AMOLED display, sleep and heart-rate tracking. Battery up to about 14 days." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="HUAWEI SMART  (6).jpg" alt="Huawei Band 9 – Rose Gold" loading="lazy"><strong>Huawei Band 9 – Rose Gold</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Huawei Watch GT 3 – Night Black, 42mm" data-model="Watch GT 3 42mm Active" data-description="Compact round smartwatch with AMOLED display and workout tracking." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="HUAWEI SMART  (7).jpg" alt="Huawei Watch GT 3 – Night Black, 42mm" loading="lazy"><strong>Huawei Watch GT 3 – Night Black, 42mm</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Huawei Watch GT Cyber – Green" data-model="Watch GT Cyber" data-description="Sporty smartwatch with changeable bezel design and green sport strap." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="HUAWEI SMART  (8).jpg" alt="Huawei Watch GT Cyber – Green" loading="lazy"><strong>Huawei Watch GT Cyber – Green</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Huawei Watch Fit 4 – Black" data-model="Watch Fit 4" data-description="Rounded square AMOLED smartwatch with sports modes and long battery life." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="HUAWEI SMART  (9).jpg" alt="Huawei Watch Fit 4 – Black" loading="lazy"><strong>Huawei Watch Fit 4 – Black</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Huawei Watch D2 – Gold (Blood Pressure)" data-model="Watch D2" data-description="Health-focused smartwatch with a built-in mini cuff for blood pressure checks, ECG and 24-hour monitoring." data-movement="Smartwatch, HarmonyOS" data-material="Stainless steel case, soft loop band" data-case="42 mm" data-water="3 ATM" data-warranty=""><img src="HUAWEI SMART  (10).jpg" alt="Huawei Watch D2 – Gold (Blood Pressure)" loading="lazy"><strong>Huawei Watch D2 – Gold (Blood Pressure)</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Huawei Watch Fit 4 Pro – Silver Mesh" data-model="Watch Fit 4 Pro" data-description="Premium Fit with sapphire glass, metal case and silver Milanese mesh band." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="HUAWEI SMART  (11).jpg" alt="Huawei Watch Fit 4 Pro – Silver Mesh" loading="lazy"><strong>Huawei Watch Fit 4 Pro – Silver Mesh</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Huawei Watch GT 5 Pro – Titanium Gold" data-model="Watch GT 5 Pro" data-description="Titanium luxury smartwatch with sapphire glass and metal bracelet, long battery life." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="HUAWEI SMART  (12).jpg" alt="Huawei Watch GT 5 Pro – Titanium Gold" loading="lazy"><strong>Huawei Watch GT 5 Pro – Titanium Gold</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Huawei Watch GT 5 – Black, Sport Strap" data-model="Watch GT 5 46mm" data-description="Round smartwatch with stainless steel bezel, running tools and up to about 14 days battery." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="HUAWEI SMART  (13).jpg" alt="Huawei Watch GT 5 – Black, Sport Strap" loading="lazy"><strong>Huawei Watch GT 5 – Black, Sport Strap</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Huawei Watch GT 3 Pro – Titanium, Navy Band" data-model="Watch GT 3 Pro 46mm" data-description="Titanium and ceramic watch with sapphire glass, moon-phase face and navy strap." data-movement="Smartwatch, HarmonyOS" data-material="Titanium case, fluoroelastomer strap" data-case="46.6 mm" data-water="5 ATM" data-warranty=""><img src="HUAWEI SMART  (14).jpg" alt="Huawei Watch GT 3 Pro – Titanium, Navy Band" loading="lazy"><strong>Huawei Watch GT 3 Pro – Titanium, Navy Band</strong><small>Price on request</small></button>
+        <button type="button" class="product" data-name="Huawei Watch Fit 3 – Pink" data-model="Watch Fit 3 Pink" data-description="Slim pink smartwatch with AMOLED display, fitness and sleep tracking." data-movement="" data-material="" data-case="" data-water="" data-warranty=""><img src="HUAWEI SMART  (15).jpg" alt="Huawei Watch Fit 3 – Pink" loading="lazy"><strong>Huawei Watch Fit 3 – Pink</strong><small>Price on request</small></button>
+      </div>
+
+      <div class="bottom-back">
+        <a class="back-home" href="#home">← Back to Home</a>
+      </div>
+    </section>
+
+    <section class="section information-page" id="about-page" hidden>
+      <a class="back-home" href="#home">← Back to Home</a>
+      <div class="section-title"><p class="eyebrow">ALBERTO CLOCK</p><h2>About Us</h2></div>
+      <div class="information-grid"><article class="info-card"><h3>Our Organization</h3>
+        <p>Alberto Clock offers a selection of luxury, classic and smart watches.</p>
+        <h3>Contact Information</h3><p>Email: your@email.com</p>
+        <p>Phone: +92 300 0000000</p><p>Address: Your store address, Karachi, Pakistan</p>
+      </article><article class="info-card"><h3>Share Your Feedback</h3>
+        <form id="feedback-form" class="information-form">
+          <label>Your Name<input name="name" required></label>
+          <label>Email<input name="email" type="email" required></label>
+          <label>Rating<select name="rating" required><option value="">Select rating</option>
+            <option>5</option><option>4</option><option>3</option><option>2</option><option>1</option></select></label>
+          <label>Feedback<textarea name="feedback" rows="4" required></textarea></label>
+          <button class="button" type="submit">SUBMIT FEEDBACK →</button>
+          <p class="note">Demo form. Feedback is displayed here only.</p>
+          <p class="form-status" id="feedback-status" role="status"></p>
+        </form></article></div>
+    </section>
+    <section class="section information-page" id="contact-page" hidden>
+      <a class="back-home" href="#home">← Back to Home</a>
+      <div class="section-title"><p class="eyebrow">GET IN TOUCH</p><h2>Contact Us</h2></div>
+      <div class="information-grid"><article class="info-card"><h3>Contact Information</h3>
+        <p>Email: <a href="mailto:your@email.com">your@email.com</a></p>
+        <p>Phone: <a href="tel:+923000000000">+92 300 0000000</a></p>
+        <p>Address: Your store address, Karachi, Pakistan</p>
+      </article><article class="info-card"><h3>Send a Message</h3>
+        <form id="contact-form" class="information-form">
+          <label>Your Name<input name="name" required></label>
+          <label>Email<input name="email" type="email" required></label>
+          <label>Phone<input name="phone" type="tel"></label>
+          <label>Message<textarea name="message" rows="5" required></textarea></label>
+          <button class="button" type="submit">SEND MESSAGE →</button>
+          <p class="note">Demo form. Messages are displayed here only.</p>
+          <p class="form-status" id="contact-status" role="status"></p>
+        </form></article></div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="site-map">
+    <div class="footer-columns">
+      <div class="footer-column"><a class="logo" href="#home"><img src="logo.png" alt="Alberto Clock"></a>
+        <p>Explore luxury, classic and smart watches at Alberto Clock.</p></div>
+      <div class="footer-column"><h3>Quick Links</h3><a href="#home">Home</a><a href="#products">Products</a>
+        <a href="#collections">Collections</a><a href="#gallery">Gallery</a></div>
+      <div class="footer-column"><h3>Collections</h3><a href="#brands-luxury">Luxury</a>
+        <a href="#brands-vintage">Vintage</a><a href="#brands-smart">Smart</a><a href="#story">Technology</a></div>
+      <div class="footer-column"><h3>Information</h3><a href="#about">About Us</a>
+        <a href="#contact">Contact Us</a><a href="store-locator.html">Store Locator</a><a href="#site-map">Site Map</a></div>
+      <div class="footer-column" ><h3>Contact</h3>
+        <a href="mailto:your@email.com">your@email.com</a><a href="tel:+923000000000">+92 300 0000000</a>
+        <p>Your store address<br>Karachi, Pakistan</p></div>
+    </div><div class="footer-bottom"><span>© 2026 Alberto Clock. All rights reserved.</span>
+      <span>Timeless watches for every wrist.</span></div>
+  </footer>
+
+  <!-- PRODUCT POPUP -->
+  <dialog id="product-dialog">
+    <button class="close" type="button" aria-label="Close">×</button>
+    <div class="detail-layout">
+      <img id="detail-image" alt="">
+      <div>
+        <p class="eyebrow">WATCH DETAILS</p>
+        <h2 id="detail-name"></h2>
+        <p id="detail-price"></p>
+        <p id="detail-model"></p>
+        <p id="detail-description"></p>
+        <ul id="detail-specs"></ul>
+        <button class="button" id="add-cart" type="button">ADD TO SHOPPING BAG →</button>
+        <button class="button secondary" id="save-favorite" type="button">♡ FAVORITE</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- SEARCH POPUP -->
+  <dialog id="search-dialog">
+    <button class="close" type="button" aria-label="Close">×</button>
+    <h2>Search Watches</h2>
+    <input id="search-input" type="search" placeholder="Search brand or watch">
+    <div id="search-results"></div>
+  </dialog>
+
+  <!-- FAVORITES POPUP -->
+  <dialog id="favorites-dialog">
+    <button class="close" type="button" aria-label="Close">×</button>
+    <h2>Favorites</h2>
+    <div id="favorites-list"></div>
+  </dialog>
+
+  <!-- CART POPUP -->
+  <dialog id="cart-dialog">
+    <button class="close" type="button" aria-label="Close">×</button>
+    <h2>Shopping Bag</h2>
+    <div id="cart-items"></div>
+    <p id="cart-total"></p>
+    <button class="button" id="checkout" type="button">CONTINUE TO ORDER →</button>
+  </dialog>
+
+  <!-- ORDER FORM -->
+  <dialog id="order-dialog">
+    <button class="close" type="button" aria-label="Close">×</button>
+    <h2>Complete Your Order</h2>
+    <div id="order-summary"></div>
+
+    <form id="order-form">
+      <label>Your Name
+        <input name="name" required placeholder="Enter your name">
+      </label>
+
+      <label>Phone Number
+        <input name="phone" type="tel" required placeholder="Enter phone number">
+      </label>
+
+      <label>Email
+        <input name="email" type="email" placeholder="Enter email">
+      </label>
+
+      <label>Delivery Address
+        <textarea name="address" required placeholder="Enter address"></textarea>
+      </label>
+
+      <button class="button" type="submit">CONFIRM ORDER →</button>
+    </form>
+
+    <p class="note">Demo checkout. Orders are displayed on this device only.</p>
+  </dialog>
+
+  <!-- CONFIRMATION -->
+  <dialog id="confirmation-dialog">
+    <button class="close" type="button" aria-label="Close">×</button>
+    <h2>Your Order Summary</h2>
+    <div id="confirmation"></div>
+    <button class="button close" type="button">DONE</button>
+  </dialog>
+
+
+  <div class="bottom-ticker" aria-label="Date, time and location">
+    <div class="ticker-window"><div class="ticker-belt">
+      <div class="ticker-line"><span>ALBERTO CLOCK</span><span class="ticker-date"></span>
+        <span class="ticker-time"></span><span class="ticker-location"></span></div>
+      <div class="ticker-line" aria-hidden="true"><span>ALBERTO CLOCK</span><span class="ticker-date"></span>
+        <span class="ticker-time"></span><span class="ticker-location"></span></div>
+    </div></div>
+    <button id="locate-button" type="button">Use location</button>
+  </div>
+  <div id="store-toast" class="store-toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</div>
+</body>
+</html>

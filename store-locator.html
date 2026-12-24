@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Store Locator | Alberto Clock</title>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="site-updates.css"><link rel="stylesheet" href="page-transition.css">
+<script defer src="page-transition.js"></script>
+</head>
+<body class="standalone-page"><div class="site-shell">
+  <div class="top-strip">
+    <span>✦ Free Worldwide Shipping</span>
+    <span>✓ 100% Authentic Products</span>
+    <span>◷ Easy 30-Day Returns</span>
+    <span>◇ 2-Year Warranty</span>
+    <div class="visitor-widget">
+      <img src="logo.png" alt="" width="28" height="28">
+      <span>Visitors <strong id="visitor-count">—</strong></span>
+    </div>
+  </div>
+  <header class="header">
+    <a class="logo" href="index.html#home">
+      <img src="logo.png" alt="Alberto Clock">
+    </a>
+
+    <button id="page-menu" class="menu-button" type="button"
+      aria-label="Open menu" aria-expanded="false">☰</button>
+
+    <nav id="page-nav" class="nav" aria-label="Main navigation">
+      <a href="index.html#home">Home</a><a href="index.html#products">Products</a>
+      <a href="index.html#story">Technology</a><a href="store-locator.html" class="current" aria-current="page">Store Locator</a>
+      <a href="index.html#gallery">Gallery</a><a href="index.html#about">About Us</a>
+      <a href="index.html#contact">Contact Us</a><a href="index.html#site-map">Site Map</a>
+    </nav>
+
+    <div class="header-icons">
+      <button data-open="search-open" type="button" aria-label="Search">⌕</button>
+      <button data-open="favorites-open" type="button" aria-label="Favorites">♡ <span class="nav-count" id="favorite-count">0</span></button>
+      <button data-open="cart-open" type="button" aria-label="Shopping bag">
+        🛍 <span id="cart-count">0</span>
+      </button>
+    </div>
+  </header>
+<main><section class="section locator-page">
+<a class="back-home" href="index.html#home">← Back to Home</a>
+<div class="section-title"><p class="eyebrow">VISIT ALBERTO CLOCK</p><h1>Store Locator</h1>
+<p>Find store information and plan your visit.</p></div>
+<div class="locator-layout">
+<div class="locator-panel"><label for="store-search">Search by city or store</label>
+<input type="search" id="store-search" placeholder="Enter city or store name">
+<div id="store-list" aria-live="polite"></div></div>
+<div class="locator-map"><h2 id="map-title">City preview</h2>
+<iframe id="store-map" title="Map preview" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+<a id="map-link" class="button" target="_blank" rel="noopener noreferrer">OPEN IN GOOGLE MAPS ↗</a>
+<p class="note" id="map-note"></p></div></div></section>
+<script src="stores.js"></script><script src="locator.js"></script></main>
+<footer class="footer"><div class="footer-bottom"><span>© 2026 Alberto Clock</span><a href="index.html#home">Back to Home</a></div></footer>
+</div><script src="page-nav.js"></script></body></html>
